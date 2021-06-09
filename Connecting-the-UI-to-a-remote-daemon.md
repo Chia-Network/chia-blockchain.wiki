@@ -1,14 +1,14 @@
 # Security Considerations
 
-Exposing a chia daemon to the network is an advanced configuration. It allows other computers to communicate with the chia daemon, including the ability to create transactions and send XCH.
+Exposing a Chia daemon to the network is an advanced configuration. This allows other computers to communicate with the Chia daemon, including the ability to create transactions and send XCH.
 
-If you do not know how configure and properly secure a computer network _do not_ use a remote daemon.
+**If you do not know how to configure and properly secure a computer network _do not_ use a remote daemon.**
 
 *Never* expose the chia daemon to the internet.
 
 # Setup
 
-For a Linux based farmer and Windows GUI. The same concept apply for other OS combinations.
+The following instructions are for a Linux-based farmer (daemon host) and Windows GUI (main node). The same concept applies to other OS combinations.
 
 ## On the daemon host
 
@@ -24,16 +24,17 @@ sudo ufw allow from <IP of UI machine> to any port 55400 proto tcp
 
 ### Copy the daemon's cert files
 
-To secure their connection, the UI will need the daemon's certificates. Copy these files to the UI machine:
+To secure their connection, the GUI will need the daemon's certificates. Copy these files to the Windows machine:
 
 ````bash
 ~/.chia/mainnet/config/ssl/daemon/private_daemon.crt
 ~/.chia/mainnet/config/ssl/daemon/private_daemon.key
 ````
 
-## On the UI host
+## On the GUI host
 
-### Set the CHIA_ROOT environment variable
+### Set the `CHIA_ROOT`cccccclvjccfhidhuchgdgjghrtiiublugducdtlvucf
+ environment variable
 
 [Set the `CHIA_ROOT` environment variable](https://www.alphr.com/environment-variables-windows-10/) to the correct location of your mainnent settings folder. Typically `C:\Users\<user>\.chia\mainnet` on Windows.
 
@@ -78,7 +79,7 @@ Double check that in the `ui` section the crt and key paths are correct. It _sho
 
 On the daemon host run `sudo netstat -tulpn | grep 55400` or your OS's equivalent. It should show something similar to `tcp        0    0 0.0.0.0:55400    0.0.0.0:*    LISTEN    2925/chia_daemon`.
 
-If you see `127.0.0.1` it means you haven't changed the daemon's bind IP address. The loopback address is not routable on the network. Double check that `self_hostname: 0.0.0.0` is correct in the config. Also make sure you have fully restarted the daemon:
+If you see `127.0.0.1` it means you haven't changed the daemon's bind IP address. The loopback address is not routable on the network. Double check that `self_hostname: 0.0.0.0` is correct in the config. Also, make sure you have fully restarted the daemon:
 
 ````bash
 chia stop all -d

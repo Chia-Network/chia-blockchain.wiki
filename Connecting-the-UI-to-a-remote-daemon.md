@@ -33,8 +33,7 @@ To secure their connection, the GUI will need the daemon's certificates. Copy th
 
 ## On the GUI host
 
-### Set the `CHIA_ROOT`cccccclvjccfhidhuchgdgjghrtiiublugducdtlvucf
- environment variable
+### Set the `CHIA_ROOT` environment variable
 
 [Set the `CHIA_ROOT` environment variable](https://www.alphr.com/environment-variables-windows-10/) to the correct location of your mainnent settings folder. Typically `C:\Users\<user>\.chia\mainnet` on Windows.
 

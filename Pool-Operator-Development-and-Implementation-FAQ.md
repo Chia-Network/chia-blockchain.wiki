@@ -14,3 +14,7 @@ The target for partials on mainnet is 10 partials per k32 per day.
 
 Look at the [win simulation tests](https://github.com/Chia-Network/pool-reference/blob/main/tests/win_simulation.py)
 
+### Can I use testnet pooling plots on mainnet?
+
+No. You can use "regular" plots on testnet and mainnet. But plots that support pooling are tied to one network.
+

@@ -1,3 +1,7 @@
+### How do I get started?
+
+Read the [Chia Pool Protocol Specification](https://github.com/Chia-Network/pool-reference/blob/main/SPECIFICATION.md)
+
 ### How can I tell if the server is getting enough partials from a particular client?
 
 The target for partials on mainnet is 10 partials per k32 per day.

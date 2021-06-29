@@ -16,5 +16,5 @@ Look at the [win simulation tests](https://github.com/Chia-Network/pool-referenc
 
 ### Can I use testnet pooling plots on mainnet?
 
-No. You can use "regular" plots on testnet and mainnet. But plots that support pooling are tied to one network.
+No. You can use "regular" plots on both testnet and mainnet (At the same time!). But plots that support pooling are tied to one network.
 

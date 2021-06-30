@@ -9,7 +9,7 @@
 
 ## When will Chia official pooling software be released?
 
-Launch of pools is continuing to move forward steadily. We first need to launch it on testnet for integration testing. Afterwards, pool operators will need time to adapt their pooling code to use Chia's method to calculate farmer's share, collect to pool wallet, and distribute XCH to pool participants. For non-developers, reference code is just that, a reference to use when building your own solution. It is not a turn-key solution someone can immediately deploy and run without the right skillset, time, and effort to make the modifications needed for your own use.
+Testing has been performed on testnet, and the launch will happen soon. 
 
 ## How can I participate in testnet?
 testnet is specifically designed for only programmers and technical testers to participate in. When we do release Chia official pooling software to testnet, we will provide enough instructions that experienced technical testers can do it. It won't be easily accessible for the average consumer and we will not provide support.
@@ -18,16 +18,19 @@ testnet is specifically designed for only programmers and technical testers to p
 Yes. Anyone who wants to join a pool will need to create new K32 or above portable plots. This new plot format allows you to switch between pools and self-pooling with a cooldown of ~30 minutes (100 blocks) between each switch. Each switch between pools will require a transaction with a smart contract on the blockchain. Our recommendation is to slowly replace your existing plots with portable plots one by one, so you still have a chance to win XCH while you convert to all portable plots.
 
 ## When can I start creating portable plots?
-Support for portable plots will be released sometime in June on testnet. Testnet portable plots are focused on finding bugs and cannot be used in mainnet. Using testnet code to create mainnet portable plots carries huge risk that bugs in the smart contract will make the plots non-viable and require replotting. We recommend you wait for mainnet launch before plotting portable plots.
+Portable (pooling) plots can be created as soon as the pool release happens on mainnet.
 
 ## Will I need pay XCH to create a Pool NFT or switch pools?
 Each Pool NFT you create will require a minimum of 1 mojo (1 trillionth of a XCH) + transaction fee. For switching pools, you need to pay only a transaction fee. to switch pools. On the first few days of pool launch on mainnet, it's likely you can use 0 transaction fee. For those who don't have any XCH, you can get 100 mojos from Chia's official faucet: https://faucet.chia.net/
 
 ## Can I farm with both OG (original) plots and portable plots?
-Yes. The farmer will support both OG plots and portable plots on one machine.
+Yes. The farmer will support both OG plots and portable plots on one machine. For OG plots, the 0.25XCH and 1.75XCH will both be sent to the farmer.
 
 ## How do I assign portable plots to a pool?
-First you will create a Plot NFT (devs call this singleton in their code) in the new pools tab in the GUI. When you create a new portable plot, you must assign it a specific Plot NFT (for those using CLI, this replaces the Pool Public Key `-p` with a Pool Contract Address `-c`). All plots created with the same Plot NFT can then be assigned to a pool for farming.
+First you will create a Plot NFT (devs call this singleton in their code) in the new pools tab in the GUI. When you create a new portable plot, you must assign it a specific Plot NFT (for those using CLI, this replaces the Pool Public Key `-p` with a Pool Contract Address `-c`). All plots created with the same Plot NFT can then be assigned to a pool for farming. You can have many plot NFTs on the same key.
+
+## What is the difference between a "Key" and a "Wallet" in the Chia GUI and CLI?
+A user can have one or more keys on a machine running Chia. A key is represented by the private information (24 words) and the public identifier called the `fingerprint`. When using the GUI or the CLI, you can only log in to one key at a time. Each key must be synced separately, and you can check if it is synced by clicking on the "wallet" tab. Each key can also have 1 or more wallets associated with it. The standard wallet, which controls your Chia, is created by default. You can also create as many Plot NFTs as you want, which are also wallets, and each have their own "wallet id" as well, and they are tied to the key that you used to create them. In the CLI, you use both `fingerprint` and `wallet_id` to perform operations on Plot NFTs, which represent the key and wallet ID for that Plot NFT.
 
 ## How is Chia pooling different from other cryptos?
 Chia has three major differences from most other crypto pooling protocol: 1) Joining pools are permissionless. You do not need to sign up to an account on a pool server before joining. 2) Farmers receive 1/8th of XCH rewards plus transaction fees, while the pool receives 7/8th of XCH rewards to redistribute (minus pool fees) amongst all pool participants. 3) The farmer with the winning proof will farm the block, not the pool server.
@@ -133,77 +136,16 @@ which `reserves` a singleton by providing the `launcher_id`, and launcher spend 
 the code can automatically assign this singleton to the user who submitted it.
 
 ## What are the API methods a pool server needs to support Chia clients?
-There are two API methods that the pool HTTP server has to support: get-pool-info and submit-partial
-
-```
-@dataclass(frozen=True)
-@streamable
-class PoolInfo(Streamable):
-    name: str
-    logo_url: str
-    minimum_difficulty: uint64
-    relative_lock_height: uint32
-    protocol_version: str
-    fee: str
-    description: str
-    pool_puzzle_hash: bytes32
-
-
-@dataclass(frozen=True)
-@streamable
-class PartialPayload(Streamable):
-    proof_of_space: ProofOfSpace
-    sp_hash: bytes32
-    end_of_sub_slot: bool
-    suggested_difficulty: uint64  # This is suggested the difficulty threshold for this account
-    singleton_genesis: bytes32  # This is what identifies the farmer's account for the pool
-    owner_public_key: G1Element  # Current public key specified in the singleton
-    rewards_target: bytes  # The farmer can choose where to send the rewards. This can take a few minutes
-
-
-@dataclass(frozen=True)
-@streamable
-class SubmitPartial(Streamable):
-    payload: PartialPayload
-    rewards_and_partial_aggregate_signature: G2Element  # Signature of rewards by singleton key, and partial by plot key
-
-
-@dataclass(frozen=True)
-@streamable
-class RespondSubmitPartial(Streamable):
-    error_code: uint16
-    error_message: Optional[str]
-    points_balance: uint64
-    difficulty: uint64  # Current difficulty that the pool is using to give credit to this farmer
-```
+There are a few API methods that a pool needs to support. They are documented here:
+https://github.com/Chia-Network/pool-reference/blob/main/SPECIFICATION.md
 
 ## Where can I see the Chia Pool Reference Code?
-Note: this is a work in progress draft, not fully functional and likely to change before 1.0 release.
-
 You can find it here: https://github.com/Chia-Network/pool-reference
-
-## Why don't we give documentation or support dev preview of pooling code?
-We don't support dev preview of pooling code for a few reasons: 1) it's work in progress, and will continue to change as we get closer to launch; 2) we need devs focused on completing the 1.0 version of pooling code, and every question that they take time to answer increases the chances we will slip; 3) pooling is a very complicated set of software not meant for inexperienced coders to get involved with. The pooling code is not a turn-key solution without additional  development efforts from the pool operator, and generally speaking, if this question is relevant to you then odds are you do not have the existing experience needed to successfully (and securely) run a pool unassisted at this time.
 
 ## Where can I see the video Technical Q&A on Chia Pooling:
 For those interested in the Chia Pools for Pool Operators video and presentation, you can find it here: 
 https://youtu.be/XzSZwxowPzw
 https://www.chia.net/assets/presentations/2021-06-02_Pooling_for_Pool_Operators.pdf
-
-# Features Requests to Devs
-
-No new feature requests taken at this time.
-
-# Outstanding Questions to Devs
-
-
-chris222 - keybase://chat/chia_network.public#pools/12180
-- how the pooling harvester will work
-- how the pooling singleton will work
-- Why is the escape time something a pool can define? Why not a fixed value?
-
-xch_pool - keybase://chat/chia_network.public#pools/12947
-Q: is there any kind of estimate how many partials the current reference code can check per second on a single CPU thread on lets say a recent i7?
 
 # Draft FAQ Items
 

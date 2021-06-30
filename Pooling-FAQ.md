@@ -105,10 +105,35 @@ There are a few things you can do to the singleton:
 - The pool will send a request to claim rewards to the winning Farmer's singleton.
 - Farmer's singleton will send pool rewards XCH to pool_puzzle_hash.
 
+## How can I tell if the server is receiving enough partials from a particular client? 
+The number of partials received is the only thing the pool is aware of, the pool does not know the exact total space
+of the farmer. The space can be computed using the fact that each k32 plot will earn on average 10 points a day, on 
+mainnet. That means if the difficulty is set to 1, that's 10 partials per day, if the difficulty is 10, 1 partial per 
+day per k32 plot.
+
+## Why am I receiving more points in testnet than mainnet?
+The 10 points per day per k32 plot only applies to mainnet, which has a `DIFFICULTY_CONSTANT_FACTOR` of 2^67. To get
+the points per day per k32 on testnet, divide 2^67 by the testnet `DIFFICULTY_CONSTANT_FACTOR`, found in `config.yaml`, and
+multiply by 10. This allows participating easily with k25s on testnet.
+
+## What is the expected ratio between a k32 and a k25? 
+Look at the file `win_simulation.py` on this repo. This uses the function `_expected_plot_size` from chia blockchain,
+which uses the formula:  `((2 * k) + 1) * (2 ** (k - 1))` to compute plot size. Plug in your k values and divide.
+
+## How to calculate how many partials with X difficulty a certain plot with Y size can get in Z time?
+Look at the `win_simulation.py` file.
+
+## Can I use testnet pooling plots on mainnet?
+No, you can only use plots created for mainnet in mainnet, and same for testnet.
+
+## Does that mean that forks of Chia cannot use these pooling plots?
+Forks of Chia can easily use these pooling plots by sending the 1.75XCH to the farmer target address, making them
+all solo plots. If the alternate blockchain wants to do pooling as well, they need to create a special transaction
+which `reserves` a singleton by providing the `launcher_id`, and launcher spend (including owner signature). Then
+the code can automatically assign this singleton to the user who submitted it.
+
 ## What are the API methods a pool server needs to support Chia clients?
 There are two API methods that the pool HTTP server has to support: get-pool-info and submit-partial
-
-Note: this is a work in progress draft and likely to change before 1.0 release.
 
 ```
 @dataclass(frozen=True)

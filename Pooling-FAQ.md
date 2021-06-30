@@ -63,10 +63,9 @@ Friendly reminder: do NOT at `@` or Direct Message (DM) developers or mods. Just
 
 # Technical FAQ
 
-## Why isn't the pool reference code working?
-Currently the Pool Reference Code isn't fully functional, as there are a lot pieces that need to be checked in all Chia-Network repos. Devs are being transparent in providing early preview of what's going on. While all the pieces are being built out and you see progress, please be patient.
-
-We feel being able to give you early access allows you to start framing your thinking about the work that needs to be done. It's likely the code will change many times before it becomes 1.0.
+## Where can I see the Chia Pool Reference Code?
+You can find it here: https://github.com/Chia-Network/pool-reference.
+The README contains an explanation of how it works, and the specification contains details of how to implement it.
 
 ## What programming language is the reference pool code written in?
 Python
@@ -138,9 +137,6 @@ the code can automatically assign this singleton to the user who submitted it.
 ## What are the API methods a pool server needs to support Chia clients?
 There are a few API methods that a pool needs to support. They are documented here:
 https://github.com/Chia-Network/pool-reference/blob/main/SPECIFICATION.md
-
-## Where can I see the Chia Pool Reference Code?
-You can find it here: https://github.com/Chia-Network/pool-reference
 
 ## Where can I see the video Technical Q&A on Chia Pooling:
 For those interested in the Chia Pools for Pool Operators video and presentation, you can find it here: 

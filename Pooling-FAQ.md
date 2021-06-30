@@ -1,7 +1,5 @@
 - [General FAQ](#general-faq)
 - [Technical FAQ](#technical-faq)
-- [Features Requests to Devs](#features-requests-to-devs)
-- [Outstanding Questions to Devs](#outstanding-questions-to-devs)
 - [Draft FAQ Items](#draft-faq-items)
 ***
 

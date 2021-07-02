@@ -75,9 +75,9 @@ If you've written pool code before, the reference pool code will be easy to unde
 If it's your first time writing pool code, we recommend you look at established BTC or ETH pools source code and features they provide users. You are likely going to compete with big time pool operators from those crypto communities who will provide feature rich pools for Chia on day one. Examples of features: leaderboards, wallet explorer, random prizes, tiered pool fees, etc.
 
 ## Variable names used in pooling code
-- puzzlehash: an address but in a different format. Addresses are human readable.
+- puzzl_ehash: an address but in a different format. Addresses are human readable.
 - singleton: a smart coin (contract) that guaranteed to be unique and controlled by the user.
-- singleton_genesis: unique ID of the singleton.
+- launcher_id: unique ID of the singleton.
 - points: represent the amount of farming that a farmer has done. It is calculated by number of proofs submitted, weighted by difficulty. One k32 farms 10 points per day. To accumulate 1000 points you need 10 TiB farming for a day. This is equivalent to shares in PoW pools.
 
 ## How does one calculate a farmer's netspace?
@@ -85,13 +85,13 @@ A farmer's netspace can be estimated by the number of points submitted over each
 For example for 340 points in 6 hours, use `P=340, T=21600, L=1.088e-15`, `S = 340/(21600*1.088e-15) = 14465621651619 bytes`. Dividing by `1024^4` we get `13.15 TiB`. 
 
 ## How does difficulty affect farmer's netspace calculation?
-Difficulty is linear. Imagine this scenario: Obtaining 10 proofs a day with difficulty 1 for a k32, is equivalent to obtaining 1 proof a day with difficulty 10. As a pool server, you prefer to receive 1 proof a day per K32 with difficulty 10. This is why we allow pool servers to set a minimum difficulty level to reduce the number of proofs each farmer needs to send to prove their netspace.
+As difficulty goes up, a farmer does less lookups and finds less proofs, but does not receive more points per unit of time. Imagine this scenario: Obtaining 10 proofs a day with difficulty 1 for a k32, is equivalent to obtaining 1 proof a day with difficulty 10. As a pool server, you prefer to receive 1 proof a day per K32 with difficulty 10. This is why we allow pool servers to set a minimum difficulty level to reduce the number of proofs each farmer needs to send to prove their netspace.
 
 ## How do you identify the farmer that submitted partial proofs?
-The farmer will provide their singleton_genesis which is the ID of that farmer's pool group. They will also provide their Farmer Public Key, so the pool server can validate the proof and verify the farmer signed it properly.
+The farmer will provide their launcher_id which is the ID of that farmer's pool group. The pool also verifies the proof of space and the farmer's signature, to make sure that only real farmers are compensated.
 
 ## Will pool servers need to keep track of all farmers and their share of rewards?
-Yes, the pool operator will need to write code to keep track of all farmers and their share of rewards. Chia's pool protocol assumes no registration is needed to join a pool, so every singelton_genesis that submits a valid partial proof needs to be tracked by the pool server.
+Yes, the pool operator will need to write code to keep track of all farmers and their share of rewards. Chia's pool protocol assumes no registration is needed to join a pool, so every launcher_id that submits a valid partial proof needs to be tracked by the pool server.
 
 ## What actions can singleton take?
 There are a few things you can do to the singleton:
@@ -105,6 +105,7 @@ There are a few things you can do to the singleton:
 - Pool will scan blockchain to find new rewards sent to Farmer's singletons.
 - The pool will send a request to claim rewards to the winning Farmer's singleton.
 - Farmer's singleton will send pool rewards XCH to pool_puzzle_hash.
+- Pool will periodically distribute rewards to farmers that have points
 
 ## How can I tell if the server is receiving enough partials from a particular client? 
 The number of partials received is the only thing the pool is aware of, the pool does not know the exact total space

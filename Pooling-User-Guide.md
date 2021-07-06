@@ -2,22 +2,20 @@ NOTE: Official application has not been released yet, so this guide is for the n
 
 [Link to Frequently Asked Questions](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-FAQ)
 
-Due to the increasing network space (netspace), winning blocks in Chia is a very difficulty task, and can take months even years for
-users with multiple hard drives farming Chia. Pooling can allow you to win consistently, in small amounts. For example
+Due to the increasing network space (netspace), winning blocks in Chia is a very difficult task, and can take months even years for
+users with multiple hard drives farming Chia. Pooling can allow you to win consistently, in small amounts. For example,
 a user earning 2XCH per 20 weeks while solo farming, can instead earn 0.1XCH per week, in a much more consistent schedule.
 
 The Chia pooling protocol allows you to assign plots to a "Plot NFT", which is kind of like a contract on the blockchain
 which you control, and in which you can set your currently assigned pool. You can also change the pool that the Plot NFT
 is assigned to at any time.
 
-With the pooling protocol, your farmer will communicate with a specific pool server, and send proofs of space very 
-often to that pool, in order to prove how much plotted space you have. Therefore the pool can keep track of the space of
-each of it's members (the farmers), and whenever one of the members wins a block, the pool can distribute rewards proportional to
+With the pooling protocol, your farmer will communicate with a specific pool server, and send proofs of space very often to that pool, in order to prove how much plotted space you have. Therefore the pool can keep track of the space of
+each of its members (the farmers), and whenever one of the members wins a block, the pool can distribute rewards proportional to
 the amount of space that each farmer contributed.
 
 Therefore, pooling is kind of like lottery insurance: all of the members participate in the Chia "lottery", and whenever
-one member wins, the pool gets the reward and distributes it to all of the members, minus a small fee. 1.75 XCH is 
-divided between the pool members, and 0.25 XCH goes directly to the farmer that won that block. As the winner of the block, you would also earn a small piece of that 1.75, based on how much space you have, and how the pool decides to distribute rewards.
+one member wins, the pool gets the reward and distributes it to all of the members, minus a small fee. 1.75 XCH is divided between the pool members, and 0.25 XCH goes directly to the farmer that won that block. As the winner of the block, you would also earn a small piece of that 1.75, based on how much space you have, and how the pool decides to distribute rewards.
 
 ## How to Start Pooling in 6 Steps
 
@@ -25,7 +23,7 @@ Old plots that were made for solo farming cannot be used with the new portable p
 pooling, you will have to create new plots.
 
 ### Step 1:  Sync your full node and wallet
-To start, first you need to sync up your Chia full node and wallet. In the full node tab, the status should be "Synced",
+To start, you need to sync up your Chia full node and wallet. In the full node tab, the status should be "Synced",
 and in the wallet tab in the top right, it should say `Synced` as well.
 
 ![wallet_sync](images/wallet_sync.png)
@@ -42,13 +40,13 @@ Once you have some XCH in your wallet, go to the pool tab, and click on "Add a P
 2. Connect to pool: join a pool, and immediately start pooling, as soon as you make some plots.
 
 Note that even if you choose 1, you can join a pool later, and you can switch your pool at any moment. If you decide
-to join a pool, enter the url (must start with https://), and look at the description. If you agree, create the Plot
+to join a pool, enter the url (must start with _https://_), and look at the description. If you agree, create the Plot
 NFT, and wait for it to be confirmed. It can take several minutes for it to be confirmed and to show up in the Pools tab.
 
 ![join_pool](images/join_pool.png)
 
 ### Step 4: Add Plots
-You can now start creating plots for this Plot NFT, which means these plots will be "pooling", and can earn rewards
+You can now start creating plots for this Plot NFT, which means these plots will be "pooling" and can earn rewards
 more often. Click on the 3 dots in the Plot NFT that you want to create plots for, and select "Add a Plot".
 This will select this Plot NFT in the plotting screen.
 
@@ -67,7 +65,7 @@ for those plots. This will get set automatically so that your plots find proofs 
 Each proof found will award you with `difficulty` points. Farmers with many plots will have a higher difficulty, to keep disk usage low.
 
 Points are a way to count how many proofs your plots found. Each k32 plot will get on average 10 points per day,
-independent of what the difficulty is. Points are NOT the same as Chia (XCH). Points are just a value that reflects how much farming you have done. It is the responsibility of the pool to periodically reward you with XCH based on how many points you obtain, and then reset your points back to 0. 
+independent of what the difficulty is. Points are NOT the same as Chia (XCH). Points are just a value that reflects how much farming you have done. Think of it as an accounting tool. It is the responsibility of the pool to periodically reward you with XCH based on how many points you obtain, and then reset your points back to 0. 
 
 To change pools, click on the "CHANGE POOL" button and enter the new pool URL. Note that changing pools has a waiting
 period that can be from a few minutes to an hour or so. Please do not shut down your application while this is happening. You can change pools as many times as you want, and there is no penalty or registration required for doing so. Be aware that if you change pools, your old pool is not obligated to pay you anymore, more than they already have.
@@ -102,9 +100,8 @@ Fees are currently 0, but they are likely to rise as the blockchain gets more us
 pay small amounts of Chia to join or change pools. The user interface will be updated to include fields for fee amounts.
 
 ### Invalid State
-If you enter into an invalid state, you need to re-join or change to self pooling again. This can happen if you close
-the GUI before a pool switching operation has finalized. Please click "change pool", and re-enter the pool URL, or 
-switch to self pooling. Sometimes you might need to wait a bit for the pool switching timeout to finish.
+If you enter into an invalid state, you need to re-join or change to self-pooling again. This can happen if you close
+the GUI before a pool switching operation has finalized. Please click "change pool", and re-enter the pool URL, or switch to self pooling. Sometimes you might need to wait a bit for the pool switching timeout to finish.
 
 
 ### Payout addresses
@@ -113,7 +110,7 @@ The 1.75XCH gets paid out to the pool, and the payout instructions that the pool
 
 
 ### Self Pooling
-If you are self pooling, you will additionally need to claim your rewards after winning a block. This can be done from the GUI or CLI as well. There is no time limit for this, but if you do not claim your rewards before switching to a pool, the pool will be able to claim those rewards, and you will lose these funds.
+If you are self-pooling, you will additionally need to claim your rewards after winning a block. This can be done from the GUI or CLI as well. There is no time limit for this, but if you do not claim your rewards before switching to a pool, the pool will be able to claim those rewards, and you will lose these funds.
 
 ### Command Line Interface
 Using the CLI, you can perform the same operations as with the GUI. There is a new command, called `chia plotnft`. Type `chia plotnft -h` to see all the available sub-commands:

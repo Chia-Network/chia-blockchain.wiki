@@ -113,7 +113,7 @@ The 1.75XCH gets paid out to the pool, and the payout instructions that the pool
 
 
 ### Self Pooling
-If you are self pooling, you will additionally need to claim your rewards after winning a block. This can be done from the GUI or CLI as well.
+If you are self pooling, you will additionally need to claim your rewards after winning a block. This can be done from the GUI or CLI as well. There is no time limit for this, but if you do not claim your rewards before switching to a pool, the pool will be able to claim those rewards, and you will lose these funds.
 
 ### Command Line Interface
 Using the CLI, you can perform the same operations as with the GUI. There is a new command, called `chia plotnft`. Type `chia plotnft -h` to see all the available sub-commands:

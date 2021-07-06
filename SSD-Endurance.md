@@ -9,7 +9,7 @@ A mixed use or high endurance data center or enterprise SSD is the best choice f
 Consumer NVMe SSDs are generally not recommended due to the lower endurance, and they often employ caching algorithms to faster media (SLC, or single level cell) for great bursty performance. They do not perform well under heavy workload sustained IO.
 There are very high performance consumer NVMe SSDs that will offer great plotting performance, but the lower rated endurance in TBW will result in a faster wearout. more details about [buying SSD for Chia](https://chiadecentral.com/chia-blockchain-ssd-buying-guide/)
 
-working model can be found [here](https://drive.google.com/file/d/1mNUYRWeJUaijEZXupwP5k6IuATZGj1FB/view?usp=sharing)
+working model can be found [here](https://docs.google.com/spreadsheets/d/1mNUYRWeJUaijEZXupwP5k6IuATZGj1FB/edit#gid=1857251151)
 
 | Vendor  | Model                  | Form Factor | Interface  | Class                | $ASP      | $/GB  | User Capacity (GB): | usable GiB in OS | Spec sheet rated TBW | total plots, worst, (TiB) | total plots, best, (TiB) | $/TiB, worst | $/TiB, best |
 |---------|------------------------|-------------|------------|----------------------|-----------|-------|---------------------|------------------|----------------------|-------------------------------------------------------|------------------------------------------------------|-------------------------------------|---------------------------------|

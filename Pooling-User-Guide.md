@@ -11,15 +11,15 @@ which you control, and in which you can set your currently assigned pool. You ca
 is assigned to at any time.
 
 With the pooling protocol, your farmer will communicate with a specific pool server, and send proofs of space very 
-often to that pool, in order to prove how much netspace you have. Therefore the pool can keep track of the space of
-each of it's members, and whenever one of the members wins a block, the pool can distribute rewards proportional to
+often to that pool, in order to prove how much plotted space you have. Therefore the pool can keep track of the space of
+each of it's members (the farmers), and whenever one of the members wins a block, the pool can distribute rewards proportional to
 the amount of space that each farmer contributed.
 
 Therefore, pooling is kind of like lottery insurance: all of the members participate in the Chia "lottery", and whenever
 one member wins, the pool gets the reward and distributes it to all of the members, minus a small fee. 1.75 XCH is 
-divided between the members, and 0.25 XCH goes directly to the farmer that won that block.
+divided between the pool members, and 0.25 XCH goes directly to the farmer that won that block.
 
-## How to start Pooling
+## How to Start Pooling
 
 Old plots that were made for solo farming cannot be used with the original pool protocol. In order to participate in 
 pooling, you will have to create new plots.
@@ -58,20 +58,21 @@ the `-f` argument like before.
 
 ### Step 5: Manage your Plot NFT
 You should see your plots in the Plot NFT interface. The status should say "Pooling". From here, you can see your
-difficulty, the number of points earned, and how many point the pool thinks you have. 
+difficulty, the number of points earned, and how many point the pool thinks you have (points balance). 
 
 The difficulty is a value that is different for each plot NFT, which determines how difficulty it is to find a proof
 for those plots. This will get set automatically so that your plots find proofs very often (every few minutes or hours).
+Each proof found will award you with `difficulty` points.
 
 Points are a way to count how many proofs your plots found. Each k32 plot will get on average 10 points per day,
 independent of what the difficulty is.
 
 To change pools, click on the "CHANGE POOL" button and enter the new pool URL. Note that changing pools has a waiting
-period that can be from a few minutes to an hour or so. Please do not shut down your application while this is happening.
+period that can be from a few minutes to an hour or so. Please do not shut down your application while this is happening. You can change pools as many times as you want, and there is no penalty or registration required for doing so. Be aware that if you change pools, your old pool is not obligated to pay you anymore, more than they already have.
 
 You should ensure that your points found in the last 24h are accurate. You should be obtaining around 10 points per day
 per k32, so if you have 100 k32 plots, you should be getting around 1000 points per day. Make sure your points balance
-is going up. After you get paid, the points balance will reset to zero.
+is going up. After you get paid, the points balance will reset to zero. Points will come at random times, since finding proofs is still random. Therefore expect a lot of variability and times of both good and bad luck.
 
 ### Step 6: Wait for Payouts
 You are now done. If your points balance is increasing, you are properly pooling, and you should check your pool to see 

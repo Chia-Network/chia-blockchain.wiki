@@ -65,7 +65,7 @@ for those plots. This will get set automatically so that your plots find proofs 
 Each proof found will award you with `difficulty` points.
 
 Points are a way to count how many proofs your plots found. Each k32 plot will get on average 10 points per day,
-independent of what the difficulty is.
+independent of what the difficulty is. Points are NOT the same as Chia (XCH). Points are just a value that reflects how much farming you have done. It is the responsibility of the pool to periodically reward you with XCH based on how many points you obtain, and then reset your points back to 0. 
 
 To change pools, click on the "CHANGE POOL" button and enter the new pool URL. Note that changing pools has a waiting
 period that can be from a few minutes to an hour or so. Please do not shut down your application while this is happening. You can change pools as many times as you want, and there is no penalty or registration required for doing so. Be aware that if you change pools, your old pool is not obligated to pay you anymore, more than they already have.

@@ -19,7 +19,7 @@ Therefore, pooling is kind of like lottery insurance: all of the members partici
 one member wins, the pool gets the reward and distributes it to all of the members, minus a small fee. 1.75 XCH is 
 divided between the pool members, and 0.25 XCH goes directly to the farmer that won that block.
 
-## How to Start Pooling
+## How to Start Pooling in 6 steps
 
 Old plots that were made for solo farming cannot be used with the original pool protocol. In order to participate in 
 pooling, you will have to create new plots.
@@ -77,6 +77,8 @@ is going up. After you get paid, the points balance will reset to zero. Points w
 ### Step 6: Wait for Payouts
 You are now done. If your points balance is increasing, you are properly pooling, and you should check your pool to see 
 how often payouts happen, and to optionally log in to a pool interface.
+
+## Additional Information
 
 ### Multiple Plot NFTs
 You can have multiple plot NFTs on the same key, and they can all be farmed at the same time. You can also farm

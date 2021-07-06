@@ -2,7 +2,7 @@ NOTE: Official application has not been released yet, so this guide is for the n
 
 [Link to Frequently Asked Questions](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-FAQ)
 
-Due to the increasing network space (netspace), winning blocks in Chia is a very difficulty task, and can take months even for
+Due to the increasing network space (netspace), winning blocks in Chia is a very difficulty task, and can take months even years for
 users with multiple hard drives farming Chia. Pooling can allow you to win consistently, in small amounts. For example
 a user earning 2XCH per 20 weeks while solo farming, can instead earn 0.1XCH per week, in a much more consistent schedule.
 

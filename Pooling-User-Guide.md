@@ -29,6 +29,7 @@ To start, first you need to sync up your Chia full node and wallet. In the full 
 and in the wallet tab in the top right, it should say `Synced` as well.
 
 ![wallet_sync](images/wallet_sync.png)
+IMPORTANT: If you are using the same key (24 words) on more than one computer, you should update both computers to the pool release before creating your plot NFT. If you have already created the plot NFT and the second computer is running an older version, it will not be able to see the plot NFT. This can be fixed by shutting down the application on the second computer, and deleting the `~/.chia/wallet/db` folder and all files inside of it.
 
 ### Step 2: Receive some XCH
 To start pooling, you first need a tiny amount of chia in your wallet. You can ask your friends to send you some mojos 
@@ -88,7 +89,7 @@ original (OG) plots as well.
 
 ### Multiple Computers
 You can take your 24 words and enter them into a different computer, and when it is synched, the current Plot NFTs and
-pool information will be automatically downloaded from the blockchain.
+pool information will be automatically downloaded from the blockchain. Make sure to read the important note on step 1, about updating to new version on all computers.
 
 ### Multiple Keys
 You can also have multiple keys farming at the same time, but be careful with this. Each key has to sync separately,

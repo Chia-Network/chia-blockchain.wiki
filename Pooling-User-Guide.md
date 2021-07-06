@@ -1,5 +1,3 @@
-# Pooling User Guide
-
 NOTE: Official application has not been released yet, so this guide is for the next (future) release.
 
 [Link to Frequently Asked Questions](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-FAQ)

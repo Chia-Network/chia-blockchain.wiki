@@ -32,7 +32,7 @@ and in the wallet tab in the top right, it should say `Synced` as well.
 
 ### Step 2: Receive some XCH
 To start pooling, you first need a tiny amount of chia in your wallet. You can ask your friends to send you some mojos 
-(1 mojo is 0.000000000001 XCH), or get some using  https://faucet.chia.net/.
+(1 mojo is 0.000000000001 XCH), or get some using  https://faucet.chia.net/. You can use the receive address on the "Wallet" page, and you can also create new receive addresses. Any of the receive addresses can be used, they are all part of the same wallet.
 
 ### Step 3: Create Plot NFT
 Once you have some XCH in your wallet, go to the pool tab, and click on "Add a Plot NFT". You now have two options:

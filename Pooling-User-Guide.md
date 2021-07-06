@@ -74,6 +74,8 @@ You should ensure that your points found in the last 24h are accurate. You shoul
 per k32, so if you have 100 k32 plots, you should be getting around 1000 points per day. Make sure your points balance
 is going up. After you get paid, the points balance will reset to zero. Points will come at random times, since finding proofs is still random. Therefore expect a lot of variability and times of both good and bad luck.
 
+![points](images/points.png)
+
 ### Step 6: Wait for Payouts
 You are now done. If your points balance is increasing, you are properly pooling, and you should check your pool to see 
 how often payouts happen, and to optionally log in to a pool interface.

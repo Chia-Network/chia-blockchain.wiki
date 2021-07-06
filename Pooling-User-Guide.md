@@ -21,7 +21,7 @@ divided between the pool members, and 0.25 XCH goes directly to the farmer that 
 
 ## How to Start Pooling in 6 Steps
 
-Old plots that were made for solo farming cannot be used with the original pool protocol. In order to participate in 
+Old plots that were made for solo farming cannot be used with the new portable pool protocol. In order to participate in 
 pooling, you will have to create new plots.
 
 ### Step 1:  Sync your full node and wallet

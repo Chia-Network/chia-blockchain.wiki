@@ -118,7 +118,7 @@ If you are self pooling, you will additionally need to claim your rewards after 
 ### Command Line Interface
 Using the CLI, you can perform the same operations as with the GUI. There is a new command, called `chia plotnft`. Type `chia plotnft -h` to see all the available sub-commands:
 
-```bash
+```
 » chia plotnft -h
 
 Options:

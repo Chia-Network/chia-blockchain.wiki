@@ -60,9 +60,9 @@ the `-f` argument like before.
 You should see your plots in the Plot NFT interface. The status should say "Pooling". From here, you can see your
 difficulty, the number of points earned, and how many point the pool thinks you have (points balance). 
 
-The difficulty is a value that is different for each plot NFT, which determines how difficulty it is to find a proof
+The difficulty is a value that is different for each plot NFT, which determines how hard it is to find a proof
 for those plots. This will get set automatically so that your plots find proofs very often (every few minutes or hours).
-Each proof found will award you with `difficulty` points.
+Each proof found will award you with `difficulty` points. Farmers with many plots will have a higher difficulty, to keep disk usage low.
 
 Points are a way to count how many proofs your plots found. Each k32 plot will get on average 10 points per day,
 independent of what the difficulty is. Points are NOT the same as Chia (XCH). Points are just a value that reflects how much farming you have done. It is the responsibility of the pool to periodically reward you with XCH based on how many points you obtain, and then reset your points back to 0. 

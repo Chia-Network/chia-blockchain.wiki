@@ -105,6 +105,10 @@ switch to self pooling. Sometimes you might need to wait a bit for the pool swit
 The block reward is divided into two components, the 1.75 XCH pool portion and the 0.25 XCH farmer portion. The 0.25 XCH will go to your farmer target address, which is the same as the OG plots. This is configurable in the Farm tab of the GUI, or in the `config.yaml` under farmer.xch_target_address.
 The 1.75XCH gets paid out to the pool, and the payout instructions that the pool will use to pay you can be set in the GUI as well. 
 
+
+### Self Pooling
+If you are self pooling, you will additionally need to claim your rewards after winning a block. This can be done from the GUI or CLI as well.
+
 ### Command Line Interface
 Using the CLI, you can perform the same operations as with the GUI. There is a new command, called `chia plotnft`. Type `chia plotnft -h` to see all the available sub-commands:
 
@@ -125,5 +129,5 @@ Commands:
 ```
 
 To create a Plot NFT, use `chia plotnft create -u https://poolnamehere.com`, entering the URL of the pool you want to use.
-To switchi pools, you can use `chia plotnft join`, and to leave a pool (switch to self farming), use `chia plotnft leave`.
+To switch pools, you can use `chia plotnft join`, and to leave a pool (switch to self farming), use `chia plotnft leave`.
 The `show` command can be used to check your current points balance. 

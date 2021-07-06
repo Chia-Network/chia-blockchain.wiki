@@ -17,7 +17,7 @@ the amount of space that each farmer contributed.
 
 Therefore, pooling is kind of like lottery insurance: all of the members participate in the Chia "lottery", and whenever
 one member wins, the pool gets the reward and distributes it to all of the members, minus a small fee. 1.75 XCH is 
-divided between the pool members, and 0.25 XCH goes directly to the farmer that won that block.
+divided between the pool members, and 0.25 XCH goes directly to the farmer that won that block. As the winner of the block, you would also earn a small piece of that 1.75, based on how much space you have, and how the pool decides to distribute rewards.
 
 ## How to Start Pooling in 6 Steps
 

@@ -1,4 +1,7 @@
-NOTE: Official application has not been released yet, so this guide is for the next (future) release.
+**NOTE: Official application has not been released yet, so this guide is for the next (future) release.**
+
+- [How to Start Pooling in 6 Steps](#how-to-start-pooling-in-6-steps)
+- [Additional Information](#additional-information)
 
 [Link to Frequently Asked Questions](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-FAQ)
 

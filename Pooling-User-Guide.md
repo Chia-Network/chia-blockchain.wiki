@@ -60,7 +60,7 @@ the `-f` argument like before.
 
 ### Step 5: Manage your Plot NFT
 You should see your plots in the Plot NFT interface. The status should say "Pooling". From here, you can see your
-difficulty, the number of points earned, and how many point the pool thinks you have (points balance). 
+difficulty, the number of points earned, and how many points the pool thinks you have (points balance). 
 
 The difficulty is a value that is different for each plot NFT, which determines how hard it is to find a proof
 for those plots. This will get set automatically so that your plots find proofs very often (every few minutes or hours).

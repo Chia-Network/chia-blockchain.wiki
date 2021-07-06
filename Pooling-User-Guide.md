@@ -19,7 +19,7 @@ Therefore, pooling is kind of like lottery insurance: all of the members partici
 one member wins, the pool gets the reward and distributes it to all of the members, minus a small fee. 1.75 XCH is 
 divided between the pool members, and 0.25 XCH goes directly to the farmer that won that block.
 
-## How to Start Pooling in 6 steps
+## How to Start Pooling in 6 Steps
 
 Old plots that were made for solo farming cannot be used with the original pool protocol. In order to participate in 
 pooling, you will have to create new plots.

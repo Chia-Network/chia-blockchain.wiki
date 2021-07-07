@@ -22,8 +22,8 @@ one member wins, the pool gets the reward and distributes it to all of the membe
 
 ## How to Start Pooling in 6 Steps
 
-Old plots that were made for solo farming cannot be used with the new portable pool protocol. In order to participate in 
-pooling, you will have to create new plots.
+Old plots that were made for solo farming (OG plots) cannot be used with the new portable pool protocol. In order to participate in 
+pooling, you will have to create new plots. However you can farm both OG and pooling plots on the same computer.
 
 ### Step 1:  Sync your full node and wallet
 To start, you need to sync up your Chia full node and wallet. In the full node tab, the status should be "Synced",

@@ -125,6 +125,7 @@ Using the CLI, you can perform the same operations as with the GUI. There is a n
 
 ```
 » chia plotnft -h
+Usage: chia plotnft [OPTIONS] COMMAND [ARGS]...
 
 Options:
   -h, --help  Show this message and exit.
@@ -132,10 +133,12 @@ Options:
 Commands:
   claim           Claim rewards from a plot NFT
   create          Create a plot NFT
-  get_login_link  Create a login link for a pool. To get the launcher id, use plotnft show.
+  get_login_link  Create a login link for a pool. To get the launcher id, use
+                  plotnft show.
+
   inspect         Get Detailed plotnft information as JSON
   join            Join a plot NFT to a Pool
-  leave           Make a plot NFT and return to self-farming
+  leave           Leave a pool and return to self-farming
   show            Show plotnft information
 ```
 

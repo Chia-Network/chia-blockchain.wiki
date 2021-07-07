@@ -39,7 +39,7 @@ To start pooling, you first need a tiny amount of chia in your wallet. You can a
 
 ### Step 3: Create Plot NFT
 Once you have some XCH in your wallet, go to the pool tab, and click on "Add a Plot NFT". You now have two options:
-1. Self pooling: this plot NFT will not be connected to any pools, and the 1.75 XCH will go directly into your wallet. 
+1. Self pooling: this plot NFT will not be connected to any pools, and the 1.75 XCH will go directly into your wallet. This is different than OG (original) plots, since OG plots are locked in to self farming forever.
 2. Connect to pool: join a pool, and immediately start pooling, as soon as you make some plots.
 
 Note that even if you choose 1, you can join a pool later, and you can switch your pool at any moment. If you decide

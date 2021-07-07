@@ -9,6 +9,9 @@
 
 Testing has been performed on testnet, and the launch will happen soon. 
 
+## How can I participate I start pooling?
+When Chia 1.2 is released, you can update and follow the instructions in the [Pooling User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide).
+
 ## How can I participate in testnet?
 testnet is specifically designed for only programmers and technical testers to participate in. When we do release Chia official pooling software to testnet, we will provide enough instructions that experienced technical testers can do it. It won't be easily accessible for the average consumer and we will not provide support.
 

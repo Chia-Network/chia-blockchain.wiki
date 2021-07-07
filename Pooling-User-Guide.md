@@ -51,12 +51,12 @@ NFT, and wait for it to be confirmed. It can take several minutes for it to be c
 ### Step 4: Add Plots
 You can now start creating plots for this Plot NFT, which means these plots will be "pooling" and can earn rewards
 more often. Click on the 3 dots in the Plot NFT that you want to create plots for, and select "Add a Plot".
-This will select this Plot NFT in the plotting screen.
+This will select this Plot NFT in the plotting screen. If you don't select anything or select "None", that will make an OG plot. The plot will be forever tied to the Plot NFT that you choose (or forever OG).
 
 If you are using the CLI or a 3rd party plotter, hover your mouse over the question mark in the Plot NFT page, and copy
 the Pool Contract Address. This is the address that you need to use while plotting, by specifying the `-c` argument.
 Note: When plotting using the CLI for pooling, do NOT use the `-p` argument anymore, only `-c`. You can still specify
-the `-f` argument like before.
+the `-f` argument like before, and other arguments have not changed. 
 
 
 ### Step 5: Manage your Plot NFT

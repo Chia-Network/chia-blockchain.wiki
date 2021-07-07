@@ -91,7 +91,8 @@ original (OG) plots as well.
 
 ### Multiple Computers
 You can take your 24 words and enter them into a different computer, and when it is synched, the current Plot NFTs and
-pool information will be automatically downloaded from the blockchain. Make sure to read the important note on step 1, about updating to new version on all computers.
+pool information will be automatically downloaded from the blockchain. All information about your pool, plot NFTs, and smart contract addresses is completely backed up on the blockchain, and can be recovered using the 24 words.
+Make sure to read the important note on step 1, about updating to new version on all computers.
 
 ### Multiple Keys
 You can also have multiple keys farming at the same time, but be careful with this. Each key has to sync separately,

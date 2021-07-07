@@ -101,7 +101,7 @@ it separately. If computer B has multiple keys, make sure to sync each key up to
 
 ### Fees
 Fees are currently 0, but they are likely to rise as the blockchain gets more usage. When fees rise, you might have to
-pay small amounts of Chia to join or change pools. The user interface will be updated to include fields for fee amounts.
+pay small amounts of Chia to make transactions. Sending XCH to an address is a blockchain transaction, but creating a plot NFT, or changing pools is also a transaction, which requires fees. These fees are paid to the creator of the block, to incentivize them to include your transaction. The user interface will be updated to include fields for fee amounts, and guidance will be provided here when fees become necessary.
 
 ### Invalid State
 If you enter into an invalid state, you need to re-join or change to self-pooling again. This can happen if you close

@@ -24,7 +24,7 @@ Old plots that were made for solo farming (OG plots) cannot be used with the new
 pooling, you will have to create new plots. However you can farm both OG and pooling plots on the same computer.
 
 ### Step 1:  Sync your full node and wallet
-To start, you need to sync up your Chia full node and wallet. In the full node tab, the status should be "Synced",
+To start, you need to update to Chia 1.2, and sync up your Chia full node and wallet. In the full node tab, the status should be "Synced",
 and in the wallet tab in the top right, it should say `Synced` as well.
 
 ![wallet_sync](images/wallet_sync.png)

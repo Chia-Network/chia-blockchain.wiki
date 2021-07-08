@@ -5,15 +5,9 @@
 
 # General FAQ
 
-## When will Chia official pooling software be released?
-
-Testing has been performed on testnet, and the launch will happen soon. 
-
 ## How can I start pooling?
-When Chia 1.2 is released, you can update and follow the instructions in the [Pooling User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide).
+You can update by installing Chia 1.2+ and follow the instructions in the [Pooling User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide).
 
-## How can I participate in testnet?
-testnet is specifically designed for only programmers and technical testers to participate in. When we do release Chia official pooling software to testnet, we will provide enough instructions that experienced technical testers can do it. It won't be easily accessible for the average consumer and we will not provide support.
 
 ## Will I need to replot to use the official pooling protocol?
 Yes. Anyone who wants to join a pool will need to create new K32 or above portable plots. This new plot format allows you to switch between pools and self-pooling with a cooldown of ~30 minutes (100 blocks) between each switch. Each switch between pools will require a transaction with a smart contract on the blockchain. Our recommendation is to slowly replace your existing plots with portable plots one by one, so you still have a chance to win XCH while you convert to all portable plots.

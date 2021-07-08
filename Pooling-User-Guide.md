@@ -1,5 +1,3 @@
-**NOTE: Official application has not been released yet, so this guide is for the next (future) release.**
-
 - [How to Start Pooling in 6 Steps](#how-to-start-pooling-in-6-steps)
 - [Additional Information](#additional-information)
 
@@ -31,7 +29,7 @@ and in the wallet tab in the top right, it should say `Synced` as well.
 
 ![wallet_sync](images/wallet_sync.png)
 
-IMPORTANT: If you are using the same key (24 words) on more than one computer, you should update both computers to the pool release before creating your plot NFT. If you have already created the plot NFT and the second computer is running an older version, it will not be able to see the plot NFT. This can be fixed by shutting down the application on the second computer, and deleting the `~/.chia/wallet/db` folder and all files inside of it.
+IMPORTANT: If you are using the same key (24 words) on more than one computer, you should update both computers to 1.2+ before creating your plot NFT. If you have already created the plot NFT and the second computer is running a version older than 1.2, it will not be able to see the plot NFT. This can be fixed by shutting down the application on the second computer, and deleting the `~/.chia/wallet/db` folder and all files inside of it.
 
 ### Step 2: Receive some XCH
 To start pooling, you first need a tiny amount of chia in your wallet. You can ask your friends to send you some mojos 

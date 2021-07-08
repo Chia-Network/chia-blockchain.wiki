@@ -44,7 +44,8 @@ From CLI: `chia plotnft create -s pool -u https://bar.examplepool.org`
 
 Note that even if you choose 1, you can join a pool later, and you can switch your pool at any moment. If you decide
 to join a pool, enter the url (must start with _https://_), and look at the description. If you agree, create the Plot
-NFT, and wait for it to be confirmed. It can take several minutes for it to be confirmed and to show up in the Pools tab.
+NFT, and wait for it to be confirmed (click only once). It can take several minutes for it to be confirmed and to show up in the Pools tab.
+You only need 1 plot NFT.
 
 ![join_pool](images/join_pool.png)
 

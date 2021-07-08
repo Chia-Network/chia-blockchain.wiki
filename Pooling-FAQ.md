@@ -9,7 +9,7 @@
 
 Testing has been performed on testnet, and the launch will happen soon. 
 
-## How can I participate I start pooling?
+## How can I start pooling?
 When Chia 1.2 is released, you can update and follow the instructions in the [Pooling User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide).
 
 ## How can I participate in testnet?

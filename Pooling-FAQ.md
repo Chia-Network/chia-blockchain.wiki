@@ -6,7 +6,7 @@
 # General FAQ
 
 ## How can I start pooling?
-You can update by installing Chia 1.2+ and follow the instructions in the [Pooling User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide).
+You can update by installing Chia 1.2+ and following the instructions in the [Pooling User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide).
 
 
 ## Will I need to replot to use the official pooling protocol?

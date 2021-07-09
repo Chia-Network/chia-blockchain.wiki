@@ -39,8 +39,8 @@ A crypto community site lists all upcoming Chia pools: https://miningpoolstats.s
 ## Can I advertise my pool in Keybase?
 You can only advertise your pool in Keybase @chia_network.public#pools once a day. If you're spammy, mods will warn you and then ban you if you persist.
 
-## Why shouldn't I join Hpool?
-Hpool has created their own version of Chia client that has no source code released with it. There is no telling what kind of malicious activity that client can do. Chia Network Inc discourages everyone from joining any pool that requires custom closed source clients.
+## Why shouldn't I join the original Hpool pool?
+Hpool initially created their own version of Chia client that has no source code released with it. There is no telling what kind of malicious activity that client can do. Chia Network Inc discourages everyone from joining any pool that requires custom closed source clients however Hpool has since opened a pool using the official pooling protocol and you should feel free to consider that as you look at which pool to use.
 
 ## Why doesn't Chia run their own official pool?
 We want there to be a healthy ecosystem of competing pools with no privileged official one having an unfair advantage over the others.

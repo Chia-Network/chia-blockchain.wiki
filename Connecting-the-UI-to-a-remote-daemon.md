@@ -33,10 +33,6 @@ To secure their connection, the GUI will need the daemon's certificates. Copy th
 
 ## On the GUI host
 
-### Set the `CHIA_ROOT` environment variable
-
-[Set the `CHIA_ROOT` environment variable](https://www.alphr.com/environment-variables-windows-10/) to the correct location of your mainnent settings folder. Typically `C:\Users\<user>\.chia\mainnet` on Windows.
-
 ### Reference the daemon's cert files
 
 Place the daemon's cert files, copied earlier, in the following location:
@@ -66,7 +62,7 @@ The first thing to check is that the daemon's websocket URI shows up on the titl
 
 ![image](https://user-images.githubusercontent.com/5160233/111890456-6ca97f00-89b7-11eb-8f20-a8dc80d0d138.png)
 
-If the title bar doesn't look like that ensure that the `CHIA_ROOT` environment variable is set to the path to your `mainnet` folder (`~/.chia/mainnet/` on Ubuntu; `C:\Users\<user>\.chia\mainnet` on Windows.). Also make sure there isn't a [syntax error](https://yamlchecker.com/) in config.yaml.
+Make sure there isn't a [syntax error](https://yamlchecker.com/) in config.yaml.
 
 ### Can the GUI find the remote daemon's certs?
 

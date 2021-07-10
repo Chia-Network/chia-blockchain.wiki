@@ -1,6 +1,5 @@
 - [General FAQ](#general-faq)
 - [Technical FAQ](#technical-faq)
-- [Draft FAQ Items](#draft-faq-items)
 ***
 
 # General FAQ
@@ -140,9 +139,3 @@ https://github.com/Chia-Network/pool-reference/blob/main/SPECIFICATION.md
 For those interested in the Chia Pools for Pool Operators video and presentation, you can find it here: 
 https://youtu.be/XzSZwxowPzw
 https://www.chia.net/assets/presentations/2021-06-02_Pooling_for_Pool_Operators.pdf
-
-# Draft FAQ Items
-
-Important Keybase conversations captured that needs to be converted to FAQ items. All items below will be cleaned up, this is just a place to temporarily cut and paste conversations in Keybase as a place holder:
-
-All caught up at the moment!

@@ -53,7 +53,10 @@ Since beta27, the CA files are copied to each harvester, as the daemon currently
 
 *Note:*
 
-Currently (mainnet), the GUI doesn't show harvester plots. The best way to see if it's working is shut down Chia full node and set your logging level to `DEBUG` in your `config.yaml` on your main machine and restart Chia farmer `chia start -r farmer`. Now you can check the log `~/.chia/mainnet/log/debug.log` and see if you get messages like the following:
+The GUI show harvester plots after running some minutes. The easiest way to see if it's working is to go the "Farm" tab, and check the "Last Attempted Proofs" pane. Here you should see the different harvesters reporting scans like 0/26 1/412 3/864, on an average of every 10~ second.
+
+From CLI `chia farm summary` will list remote harvesters after some minutes.
+If you need to debug, you can set the logging level to DEBUG, with `chia configure --log-level DEBUG`, or by setting your logging level to `DEBUG` in your `config.yaml` on your main machine and restart Chia farmer `chia start -r farmer`. Now you can check the log `~/.chia/mainnet/log/debug.log` and see if you get messages like the following:
  ```
 [time stamp] farmer farmer_server   : DEBUG   -> new_signage_point_harvester to peer [harvester IP address] [peer id - 64 char hexadecimal]
 [time stamp] farmer farmer_server   : DEBUG   <- farming_info from peer [peer id - 64 char hexadecimal] [harvester IP address]

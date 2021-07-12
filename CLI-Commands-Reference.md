@@ -127,6 +127,32 @@ Example 3 below will create five k32 plots (`-n 5`) one at a time using 4GB `-b 
 
 * Plotting is designed to be as efficient as possible. However, to prevent grinding attacks, farmers should not be able to create a plot within the average block interval. That's why the minimum k-size is k32 on mainnet.
 
+## plotnft
+Using the CLI, you can perform the same operations as with the GUI. There is a new command, called `chia plotnft`. Type `chia plotnft -h` to see all the available sub-commands:
+
+```
+» chia plotnft -h
+Usage: chia plotnft [OPTIONS] COMMAND [ARGS]...
+
+Options:
+  -h, --help  Show this message and exit.
+
+Commands:
+  claim           Claim rewards from a plot NFT
+  create          Create a plot NFT
+  get_login_link  Create a login link for a pool. To get the launcher id, use
+                  plotnft show.
+
+  inspect         Get Detailed plotnft information as JSON
+  join            Join a plot NFT to a Pool
+  leave           Leave a pool and return to self-farming
+  show            Show plotnft information
+```
+
+To create a Plot NFT, use `chia plotnft create -u https://poolnamehere.com`, entering the URL of the pool you want to use. To create a plot NFT in self-farming mode, do `chia plotnft create -s local`.
+To switch pools, you can use `chia plotnft join`, and to leave a pool (switch to self farming), use `chia plotnft leave`.
+The `show` command can be used to check your current points balance. CLI plotting with `create_plots` is the same as before, but the `-p` is replaced with `-c`, and the pool contract address from `chia plotnft show` should be used here.
+
 ## [check](https://github.com/Chia-Network/chia-blockchain/blob/master/src/plotting/check_plots.py)
 
 Command: `chia plots check -n [num checks] -l -g [substring]`

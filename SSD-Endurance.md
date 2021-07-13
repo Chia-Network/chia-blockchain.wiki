@@ -11,6 +11,8 @@ There are very high performance consumer NVMe SSDs that will offer great plottin
 
 working model can be found [here](https://docs.google.com/spreadsheets/d/1mNUYRWeJUaijEZXupwP5k6IuATZGj1FB/edit#gid=1857251151)
 
+You can learn more about SSD endurance from this SNIA whitepaper from JM [here](https://www.snia.org/forums/cmsi/ssd-endurance)
+
 | Vendor  | Model                  | Form Factor | Interface  | Class                | $ASP      | $/GB  | User Capacity (GB): | usable GiB in OS | Spec sheet rated TBW | total plots, worst, (TiB) | total plots, best, (TiB) | $/TiB, worst | $/TiB, best |
 |---------|------------------------|-------------|------------|----------------------|-----------|-------|---------------------|------------------|----------------------|-------------------------------------------------------|------------------------------------------------------|-------------------------------------|---------------------------------|
 | Intel   | P3700                  | U.2 & AIC   | NVMe       | enterprise mixed use | $250.00   | $0.16 | 1600                | 1455.5           | 43800                | 1953                                                  | 2930                                                 | $0.13                               | $0.09                           |

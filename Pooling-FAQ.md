@@ -72,7 +72,7 @@ If you've written pool code before, the reference pool code will be easy to unde
 If it's your first time writing pool code, we recommend you look at established BTC or ETH pools source code and features they provide users. You are likely going to compete with big time pool operators from those crypto communities who will provide feature rich pools for Chia on day one. Examples of features: leaderboards, wallet explorer, random prizes, tiered pool fees, etc.
 
 ## Variable names used in pooling code
-- puzzl_ehash: an address but in a different format. Addresses are human readable.
+- puzzle_hash: an address but in a different format. Addresses are human readable.
 - singleton: a smart coin (contract) that guaranteed to be unique and controlled by the user.
 - launcher_id: unique ID of the singleton.
 - points: represent the amount of farming that a farmer has done. It is calculated by number of proofs submitted, weighted by difficulty. One k32 farms 10 points per day. To accumulate 1000 points you need 10 TiB farming for a day. This is equivalent to shares in PoW pools.

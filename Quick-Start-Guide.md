@@ -108,7 +108,7 @@ chia start timelord &
 You can instead run the simulation, which runs all servers and multiple full nodes, locally. Note the the simulation is local only and requires installation of timelords and VDFs. The introducer will only know the local ips of the full nodes, so it cannot broadcast the correct ips to external peers. This should work on MacOS and Linux.
 
 ```bash
-chia start sim
+chia start simulator
 ```
 
 ## Tips

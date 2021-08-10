@@ -131,6 +131,8 @@ all solo plots. If the alternate blockchain wants to do pooling as well, they ne
 which `reserves` a singleton by providing the `launcher_id`, and launcher spend (including owner signature). Then
 the code can automatically assign this singleton to the user who submitted it.
 
+## Does the pooling system support all of the various payment methods used in other blockchain pools?
+Generally, speaking, yes, because the payment system is managed by the pool operator, not the blockchain. We recommend pool operators new to this space opt for something less risky, such a PPLNS, however on a technical level you can leverage any payment system you want, as the code to do so is managed on your side (this is assuming you are extensively adding on to the reference code or building your own from the ground up as is suggested).  However, if you want to opt for something like FPPS/PPS, you need to be aware of the fact that something like a "dead weight" attack, (which is possible on other chain protocols as well), can be executed in Chia by a malicious actor willing to sacrifice large sums of revenue in favor of harming your pool's variance ratio against vs standardized payout plan, potentially running you into the red. It is for this reason we advise against FPPS/PPS systems, unless you have extensive experience running these pools and how to build mitigations around it to help ensure your stability against variance.
 ## What are the API methods a pool server needs to support Chia clients?
 There are a few API methods that a pool needs to support. They are documented here:
 https://github.com/Chia-Network/pool-reference/blob/main/SPECIFICATION.md

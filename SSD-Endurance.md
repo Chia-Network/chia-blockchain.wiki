@@ -3,6 +3,7 @@
 There are various approaches to picking a great plotting SSD, and a lot will depend on the physical system it is going into for form factor and interface compatibility (NVMe/PCIe, SATA, or SAS). The one thing in common will be that you need high endurance, due to the fact that it takes almost ~1.3TiB of writes (post 1.0.4 version) per k-32 plot.
 
 Endurance with madMAx plotter is measured at
+
 -t & -2 on same drive: 1.43TB or 1.31TiB written per k=32 plot
 -t only (-2 in ramdisk): 396.3 GB, 369.1 GiB (0.36 TiB)
 

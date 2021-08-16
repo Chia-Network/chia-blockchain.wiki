@@ -2,6 +2,10 @@
 
 There are various approaches to picking a great plotting SSD, and a lot will depend on the physical system it is going into for form factor and interface compatibility (NVMe/PCIe, SATA, or SAS). The one thing in common will be that you need high endurance, due to the fact that it takes almost ~1.3TiB of writes (post 1.0.4 version) per k-32 plot.
 
+Endurance with madMAx plotter is measured at
+-t & -2 on same drive: 1.43TB or 1.31TiB written per k=32 plot
+-t only (-2 in ramdisk): 396.3 GB, 369.1 GiB (0.36 TiB)
+
 Endurance is how much data can be written to the SSD before it wears out. In Chia this is important because a plotting SSD will generally be at 100% duty cycle and writing all day. 
 
 A mixed use or high endurance data center or enterprise SSD is the best choice for plotting. Used SSDs with plenty of endurance can be found for a good value on eBay, Craigslist, or similar.

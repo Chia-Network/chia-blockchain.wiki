@@ -4,8 +4,8 @@ There are various approaches to picking a great plotting SSD, and a lot will dep
 
 Endurance with madMAx plotter is measured at
 
--t & -2 on same drive: 1.43TB or 1.31TiB written per k=32 plot
--t only (-2 in ramdisk): 396.3 GB, 369.1 GiB (0.36 TiB)
+* -t & -2 on same drive: 1.43TB or 1.31TiB written per k=32 plot
+* -t only (-2 in ramdisk): 396.3 GB, 369.1 GiB (0.36 TiB)
 
 Endurance is how much data can be written to the SSD before it wears out. In Chia this is important because a plotting SSD will generally be at 100% duty cycle and writing all day. 
 

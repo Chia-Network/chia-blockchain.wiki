@@ -292,6 +292,19 @@ curl --insecure --cert ~/.chia/mainnet/config/ssl/wallet/private_wallet.crt \
 > {"mempool_item": {...}}
 > ```
 
+### get_puzzle_and_solution
+> Retrieves a coin's spend record by its name/id.
+>
+> Params
+> ```
+> name: coin name
+> height: height that the coin was spent
+> ```
+> Response
+> ```json
+> {"coin_spend": {...}}
+> ```
+
 ## Wallet
 ### log_in
 > Sets a key to active.

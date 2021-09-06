@@ -17,6 +17,7 @@ For linux users `wget https://download.chia.net/testnet7/blockchain_v1_testnet7.
 Both windows and linux users need to run `chia keys generate` if you don't have keys already. Then you need to start your node by running `chia start farmer`. Once your node is started run `chia show -a testnet-node.chia.net:58444` Then Finally run `chia wallet show` And state that you don't have a backup
 ## Step 7. (Optional) Getting funds.
 Go to [Chia testnet faucet](https://chia-faucet.com/testnet) and input your address. If it sends you to the main page that means it worked. (You will see it once you are all synced)
+Should it some how reject your request, just paste your TXCH address in #testnet and ask for a few mojo's.
 
 # What to do if  your having trouble with setting up testnet.
 ###  Join Our [Keybase](https://keybase.io/team/chia_network.public) And join the #testnet channel for support

@@ -36,7 +36,18 @@ harvester:
     crt: config/ssl/ca/chia_ca.crt
     key: config/ssl/ca/chia_ca.key
   farmer_peer:
-    host: Main.Machine.IP
+    host: <Main.Machine.IP
+    port: 8447
+```
+
+For example, this section would look like:
+```
+harvester:
+  chia_ssl_ca:
+    crt: config/ssl/ca/chia_ca.crt
+    key: config/ssl/ca/chia_ca.key
+  farmer_peer:
+    host: 192.168.1.23
     port: 8447
 ```
 6. Launch the harvester by running CLI `chia start harvester -r` and you should see a new connection on your main machine in your INFO level logs.

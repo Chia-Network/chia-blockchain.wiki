@@ -36,7 +36,7 @@ harvester:
     crt: config/ssl/ca/chia_ca.crt
     key: config/ssl/ca/chia_ca.key
   farmer_peer:
-    host: <Main.Machine.IP
+    host: Main.Machine.IP
     port: 8447
 ```
 

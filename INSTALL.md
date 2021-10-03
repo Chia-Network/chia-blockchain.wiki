@@ -1,3 +1,8 @@
+**Make sure you are downloading Chia software from the _chia.net_ domain. Do not use any other download source.**
+
+Official installer links can be found on [chia.net/download](https://www.chia.net/download/) and this wiki page.
+
+---
 To install the chia-blockchain, follow the instructions according to your operating system.
 After installing, follow the remaining instructions in the [Quick Start Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Quick-Start-Guide) to run the software. You should read the [release notes](https://github.com/Chia-Network/chia-blockchain/releases) and the wiki/repository [FAQ](https://github.com/Chia-Network/chia-blockchain/wiki/FAQ).
 

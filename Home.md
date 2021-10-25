@@ -18,6 +18,7 @@
 * [Reference Farming Hardware](https://github.com/Chia-Network/chia-blockchain/wiki/Reference-Farming-Hardware)
 * [Farming on Many Machines](https://github.com/Chia-Network/chia-blockchain/wiki/Farming-on-many-machines)
 * [Good Security Practices on Many Machines](https://github.com/Chia-Network/chia-blockchain/wiki/Good-Security-Practices-on-Many-Machines)
+* [Passphrase Protected Chia Keys and Key Storage Migration](https://github.com/Chia-Network/chia-blockchain/wiki/Passphrase-Protected-Chia-Keys-and-Key-Storage-Migration)
 * [Chialisp Documentation (Official)](https://chialisp.com/)
 * [Chialisp Notes](https://github.com/Chia-Network/chia-blockchain/wiki/ChiaLisp/)
 * [Timelords and Cluster Timelords](https://github.com/Chia-Network/chia-blockchain/wiki/Timelords)

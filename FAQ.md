@@ -252,4 +252,4 @@ You should check out [CONTRIBUTING.md](https://github.com/Chia-Network/chia-bloc
 
 ## What microphone is Gene using? 
 
-The microphone he uses is an [Electro-Voice RE20](https://products.electrovoice.com/na/en/re20).
+Gene uses an [Electro-Voice RE20](https://products.electrovoice.com/na/en/re20).

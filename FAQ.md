@@ -249,3 +249,7 @@ This is the Repository FAQ which focuses on how to use the software.  We have re
 ## How can I contribute?
 
 You should check out [CONTRIBUTING.md](https://github.com/Chia-Network/chia-blockchain/blob/master/CONTRIBUTING.md) in the repository but the quick answer is to please base your pull requests off the dev branch. The dev branch will only accept rebase merges or squash merges. You can help [translate the application](https://crowdin.com/project/chia-blockchain/) as well. Translating the GUI is especially useful and pretty easy to do with our Crowdin [Chia-Blockchain-GUI](https://crowdin.com/project/chia-blockchain) tool.
+
+## What microphone is Gene using? 
+
+The microphone he uses is an [Electro-Voice RE20](https://products.electrovoice.com/na/en/re20).

@@ -2,12 +2,13 @@
 
 The Chia protocol is an asynchronous peer-to-peer protocol running on top of WebSockets on port 8444, where all nodes act as both clients and servers, and can maintain long-term connections with other peers.
 
-Every message in the Chia protocol is composed of bytes, using the Serialized format, and sent as a WebSocket message. Each message is composed of three parts. First of all, a field spanning 1 byte, representing the type of message being transmitted, and how to decode the data. Next, the data, which is a Streamable encoded representation of one of the protocol messages. Third comes the id, a 2 byte identifier which is used per connection to keep track of requests and responses.
+Every message in the Chia protocol is composed of bytes, using the Serialized format, and sent as a WebSocket message. Each message is composed of three parts. First of all, a field spanning 1 byte, representing the type of message being transmitted, and how to decode the data. Next, the data, which is a Streamable encoded representation of one of the protocol messages. Third comes an optional id, a 2 byte identifier which is used per connection to keep track of requests and responses.
 
 
 ```python
 class Message(Streamable):
-    type: uint8  # one of ProtocolMessageTypes
+    # one of ProtocolMessageTypes
+    type: uint8
     # message id
     id: Optional[uint16]
     # Message data for that type
@@ -19,7 +20,7 @@ Chia protocol messages have a max length of `(4 + 2^32 - 1) = 4294967299` bytes,
 
 
 ## Streamable Format
-The streamable format is designed to be deterministic and easy to implement, to prevent consensus issues.
+The streamable format is designed to be deterministic and easy to implement, so as to prevent consensus issues.
 
 The primitives are:
 * Sized ints serialized in big endian format, i.e uint64
@@ -42,15 +43,15 @@ A streamable is an ordered group of items.
 
 1. A streamable with fields 1..n is serialized by appending the serialization of each field.
 2. A List is serialized into a 4 byte size prefix (number of items) and the serialization of each item
-3. An Optional is serialized into a 1 byte prefix of 0x00 or 0x01, and if it's one, it's followed by the serialization of the item
+3. An Optional is serialized into a 1 byte prefix of 0x00 or 0x01, and if it's one, it is followed by the serialization of the item
 4. A tuple of x items is serialized by appending the serialization of each item.
-5. A bytes  object is serialized as a list, with a 4 byte size prefix and then the bytes.
+5. A bytes object is serialized as a list, with a 4 byte size prefix and then the bytes.
 6. A Program is serialized according to CLVM serialization
 
 This format can be implemented very easily, and allows us to hash objects like headers and proofs of space,
 without complex serialization logic.
 
-All objects in the Chia protocol are stored and trasmitted over the wire using the streamable format.
+All objects in the Chia protocol are stored and transmitted over the wire using the streamable format.
 
 ## Handshake
 

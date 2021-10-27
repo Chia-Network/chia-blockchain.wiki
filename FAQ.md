@@ -221,7 +221,7 @@ Known problem: After your wallet is resynced, any previous outgoing transaction 
 * XCH/USDT
 * XCH/ETH
 
-[MXC](https://www.mxc.com/)
+[MEXC](https://www.mexc.com/)
 * XCH/USDT
 
 

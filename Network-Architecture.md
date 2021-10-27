@@ -4,13 +4,13 @@
 The core of the system is composed of full nodes. Full nodes have several responsibilities:
 1. Maintain a copy of the blockchain
 2. Validate the blockchain
-3. Propagate new blocks, transactions, and proofs through the network, through the peer protocol
+3. Propagate new blocks, transactions, and proofs through the network, via the peer protocol
 4. (Optional) Serve light clients (wallets) through the wallet protocol
 5. (Optional) Communicate with farmers and timelords
 
-Full nodes earn no rewards or fees, but they are important to maintain the consensus rules
+Full nodes earn no reward or fee, but they are important to maintain the consensus rules
 and the security of the system. Running a full node allows a user to be confident about the
-full state of the blockchain, and avoid trusting others.
+full state of the blockchain, without having to trust others.
 
 Full nodes are always connected to another random set of full nodes in the network.
 
@@ -23,13 +23,13 @@ Farmers communicate with harvesters (individual machines that actually store the
 
 The full node and the farmer communicate through the farmer protocol.
 
-Users who want to solo farm can run the farmer, harvester and full node on the same machine.
+Users who want to solo farm (instead of joining a pool; more on this below) can run the farmer, harvester and full node on the same machine.
 
 Farmers operate by waiting for updates from a full node, which give them new challenge_hashes every time a new block is created.
 Farmers then ask all harvesters for proof of space qualities. These qualities, based on the iterations formula, result in an expected block time.
 The farmer can choose to fetch the full proofs of space, for those proofs which are expected to finish soon, from
 the harvesters.
-the full proofs can then be propagated to the full nodes, or sent to a pool as partials.
+The full proofs can then be propagated to the full nodes, or sent to a pool as partials.
 
 
 ## Harvesters

@@ -54,7 +54,7 @@ This private key is what actually signs the block, allowing farmers/harvesters (
 Timelords support the network by creating sequential proofs of time (using Verifiable Delay Functions) on top of unfinished blocks.
 Since this computation is sequential, very little energy is consumed, as opposed to proof of work systems where computation is parallelizable.
 Timelords are also connected to full nodes.
-Although timelords earn no rewards, there only needs to be one honest timelord online for the blockchain to move forward.
+Although timelords earn no reward, there only needs to be one honest timelord online for the blockchain to move forward.
 
 Someone who has a faster timelord can also earn more rewards from their space, since their blocks will finish slightly faster than those of other farmers.
 
@@ -75,9 +75,9 @@ Farmers periodically send partials, which contain a proof of space and a signatu
 
 Wallets can communicate with full nodes through the wallet protocol.
 This is similar to Bitcoin's SPV protocol, and allows verification of transactions and block weight, without the bandwidth and CPU requirements of full nodes.
-Wallet nodes are similar to full nodes, in that they are servers which communicate to other peers in the network. A common use case is to run a wallet locally along with a full node, where the wallet only connects to the full node.
+Wallet nodes are similar to full nodes, in that they are servers which communicate with other peers in the network. A common use case is to run a wallet locally along with a full node, where the wallet only connects to the full node.
 
-The wallet is also responsible for managing private keys, generating, storing and sending transactions. The wallet exposes an RPC HTTP websocket JSON API, which user interfaces can use to execute commands.
+The wallet is also responsible for managing private keys, generating, storing and sending transactions. The wallet exposes an RPC HTTP WebSocket JSON API, which user interfaces can use to execute commands.
 
 ## Electron GUI
 

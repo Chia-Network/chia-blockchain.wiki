@@ -68,12 +68,12 @@ class Handshake:
     node_type: uint8         # NodeType (full node, wallet, farmer, etc.)
 ```
 
-After the handshake is completed, both peers can send Chia protocol messages, and disconnect at any time by closing the Websocket.
+After the handshake is completed, both peers can send Chia protocol messages, and disconnect at any time by closing the WebSocket.
 
 ## Heartbeat
-Heartbeat messages are sent periodically by the Websocket libraries. Peers that are unresponsive will therefore be disconnected.
+Heartbeat messages are sent periodically by the WebSocket libraries. Peers that are unresponsive will therefore be disconnected.
 
-If a node does not receive any messages from a peer for a certain period of time, even if heartbeats are being received, then the node will disconnect and remove the peer from the active peer list.
+If a node does not receive any message from a peer for a certain period of time, even if heartbeats are being received, then the node will disconnect and remove the peer from the active peer list.
 
 ## Introducer
 
@@ -89,7 +89,7 @@ The introducer is only contacted if the peer database has no good peers.
 Aside from the Chia protocols described in the next page, there is also a local RPC protocol to allow simple control over a node or wallet through HTTP.
 All requests and responses for the RPC protocol are in JSON, to simplify the interface.
 This allows doing things like getting the tips of the chain, getting a specific block, adding connections, stopping the node, etc. The full node UI connects to the full node using the RPC. 
-The RPC apis are provided in both Websocket and HTTP format.
+The RPC APIs are provided in both WebSocket and HTTP format.
 
 
 The next document in the tutorial is [Protocols](https://github.com/Chia-Network/chia-blockchain/wiki/Protocols).

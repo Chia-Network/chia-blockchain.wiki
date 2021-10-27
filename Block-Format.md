@@ -18,7 +18,7 @@ Wallets (light clients) can download the trunk chain and the headers, and only d
 
 The reason why the blockchain is separated into a trunk and a foliage chain is that if the contents of blocks affected the proofs of space for the next block, a computationally powerful attacker could grind by creating many block headers and seeing which one results in the best proof of space. This would make the consensus algorithm very similar to proof of work.
 
-Since proofs of space depend only on the previous block's proof of space and proof of time, a farmer get's only one proof attempt per block. Technically, the difficulty resets affect the number of iterations, and thus affect the trunk as well. That is why there is a delay in the block number at which difficulty resets come into play.
+Since proofs of space depend only on the previous block's proof of space and proof of time, a farmer gets only one proof attempt per block. Technically, the difficulty resets affect the number of iterations, and thus affect the trunk as well. That is why there is a delay in the block number at which difficulty resets come into play.
 
 ## Double signing
 One of the results of this separation into two chains is that the foliage block can be rewritten.
@@ -43,7 +43,7 @@ Furthermore, farmers are encouraged to delete their plots after winning a block 
 
 ### [Header](/src/types/header.py)
 * **header_data**: the contents of the block header.
-* **harvester_signature**: BLS prepend signature by the plot public key. A prepend signature is a signature of a message with the the pk prepended to the message.
+* **harvester_signature**: [BLS (Boneh–Lynn–Shacham)](https://en.wikipedia.org/wiki/Boneh%E2%80%93Lynn%E2%80%93Shacham) prepend signature by the plot public key. A prepend signature is a signature of a message with the pk prepended to the message.
 
 ### [Header Data](/src/types/header.py)
 * **height** : the height of the block
@@ -58,7 +58,7 @@ Furthermore, farmers are encouraged to delete their plots after winning a block 
 * **coinbase** : coinbase coin.
 * **coinbase_signature** : PrependSignature of the coinbase Coin by the pool public key.
 * **fees_coin** : fees coin (including base fee plus sum of all transaction fees).
-* **aggregated_signature** : aggregated bls signature for all spends in the block.
+* **aggregated_signature** : aggregated BLS signature for all spends in the block.
 * **cost**: sum of cost of all spends in the block.
 * **extension data**: hash of any extension data or extension block, useful for future updates.
 * **generator_hash**: hash of the transactions generator.
@@ -67,7 +67,7 @@ Furthermore, farmers are encouraged to delete their plots after winning a block 
 ### [Proof of Time](/src/types/proof_of_time.py)
 * **challenge_hash**: the hash of the challenge, used to generate a VDF group.
 * **number_of_iterations**: the number of iterations that the VDF has to go through.
-* **output**: the output of the VDF, a classgroup element represented as two signed 512 bit numbers (a and b).
+* **output**: the output of the VDF, a class group element represented as two signed 512 bit numbers (a and b).
 * **witness_type**: proof type of VDF.
 * **witness**: VDF proof in bytes.
 
@@ -87,10 +87,10 @@ Furthermore, farmers are encouraged to delete their plots after winning a block 
 ## Block Validation
 An unfinished block is considered valid if it passes the following checks:
 1. The hash of the proof of space must match header_data.proof_of_space_hash
-2. The coinbase signature must be valid, according the the pool public key
+2. The coinbase signature must be valid, according to the pool public key
 3. The harvester signature must sign the header_hash, with the key in the proof of space
 4. If not genesis, the previous block must exist
-5. If not genesis, the timestamp must be >= the average timestamp of last 11 blocks, and less than 2 hours in the future (if block height < 11, average all previous blocks). Average is the sum, int diveded by the number of timestamps.
+5. If not genesis, the timestamp must be >= the average timestamp of last 11 blocks, and less than 2 hours in the future (if block height < 11, average all previous blocks). Average is the integral sum divided by the number of timestamps.
 6. The compact block filter must be correct, according to the body (BIP158)
 7. Extension data must be valid, if any is present
 8. If not genesis, the hash of the challenge on top of the last block, must be the same as proof_of_space.challenge_hash
@@ -115,7 +115,7 @@ A block is considered valid, if it passes the unfinished block checks, and the f
 3. If not genesis, the challenge_hash in the proof of time must match the challenge on the previous block
 
 
-An block's transactions are considered valid if they pass the following checks:
+A block's transactions are considered valid if they pass the following checks:
 1. TODO
 
 ## Hashes

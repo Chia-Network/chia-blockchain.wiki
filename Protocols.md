@@ -1,5 +1,5 @@
 # Protocol Messages
-The Chia protocol is composed of a few different sub protocols.
+The Chia protocol is composed of a few different sub-protocols.
 All of the protocol messages are sent [CBOR](https://en.wikipedia.org/wiki/CBOR) encoded, and their constituent members are Streamable items.
 1. Harvester protocol (harvester <-> farmer)
 2. Farmer protocol (farmer <-> full node)
@@ -42,7 +42,7 @@ class ChallengeResponse:
 The harvester sends a response to the farmer, with `ChallengeResponse` for each of the qualities found.
 
 After receiving a `ChallengeResponse`, farmers can use the quality to compute the expected time required to finalize a block with this proof of space.
-If this time is lower than a threshold (a small constant times expected block size) which means the proof of space is very good, the farmer can request the entire proof of space from the harvester through ```RequestProofOfSpace```.
+If this time is lower than a threshold (a small constant times expected block size), which means the proof of space is very good, the farmer can request the entire proof of space from the harvester through ```RequestProofOfSpace```.
 
 
 ```Python
@@ -60,8 +60,7 @@ class RespondProofOfSpace:
     proof: ProofOfSpace
 ```
 The harvester responds with the requested proof of space.
-The farmer can now choose to request a partial for this proof (to send to a pool), or if the proof is extremely good,
-to make a block.
+The farmer can now choose to request a partial for this proof (to send to a pool), or if the proof is extremely good, to make a block.
 In order to make a block the farmer must request a block header from the full node using `RequestHeader` (which is in the farmer protocol), and then get a signature from the harvester using `RequestHeaderSignature`.
 
 
@@ -175,7 +174,7 @@ class ProofOfTimeFinished:
     proof: ProofOfTime
 ```
 A message from a timelord to a full node with a proof of time.
-This is sent as soon as the proof of finished, and may contain one of several types of proofs (fast, small, etc).
+This is sent as soon as the proof is finished, and may contain one of several types of proofs (fast, small, etc).
 
 The full node either creates a `FullBlock` and propagates it, or sends the proof to peers that have the rest of the block already.
 
@@ -384,7 +383,7 @@ class RequestPeers:
     """
 ```
 A request for a list of peers.
-Nodes should respond by sending a Peers message with the peer list.
+Nodes should respond by sending a RespondPeers message with the peer list.
 
 
 ```Python

@@ -1,6 +1,6 @@
 # Protocol Messages
 The Chia protocol is composed of a few different sub protocols.
-All of the protocol messages are sent CBOR encoded, and their constituent members are Streamable items.
+All of the protocol messages are sent [CBOR](https://en.wikipedia.org/wiki/CBOR) encoded, and their constituent members are Streamable items.
 1. Harvester protocol (harvester <-> farmer)
 2. Farmer protocol (farmer <-> full node)
 3. Timelord protocol (timelord <-> full node)

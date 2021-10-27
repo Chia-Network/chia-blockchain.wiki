@@ -55,9 +55,9 @@ All objects in the Chia protocol are stored and transmitted over the wire using 
 
 ## Handshake
 
-All peers in the Chia protocol (whether they are farmers, full nodes, timelords, etc) act as both servers and clients (peers).
+All peers in the Chia protocol (whether they are farmers, full nodes, timelords, etc.) act as both servers and clients (peers).
 As soon as a connection is initiated between two peers, both send a Handshake message, and a HandshakeAck message to complete the handshake.
-A peer's node_id is the sha256 hash of their x509 DER certificate. 
+A peer's node_id is the SHA-256 hash of their [x.509](https://en.wikipedia.org/wiki/X.509) [DER](https://wiki.openssl.org/index.php/DER) certificate. 
 
 ```Python
 class Handshake:
@@ -65,7 +65,7 @@ class Handshake:
     protocol_version: str    # Protocol version to determine which messages the peer supports
     software_version: str    # Version of the software, to debug and determine feature support
     server_port: uint16      # Which port the server is listening on
-    node_type: uint8         # NodeType (full node, wallet, farmer, etc)
+    node_type: uint8         # NodeType (full node, wallet, farmer, etc.)
 ```
 
 After the handshake is completed, both peers can send Chia protocol messages, and disconnect at any time by closing the Websocket.

@@ -1,4 +1,4 @@
-# Alternate Plotters
+# Alternative Plotters
 We are introducing the ability to choose alternative plotters when creating plots both in the Chia GUI and the CLI.
 
 The plotters supported include Bladebit, madMAx, and the original reference chiapos plotter. Each plotter has slightly different hardware requirements and may need slightly different options specified.

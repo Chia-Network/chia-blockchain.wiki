@@ -6,7 +6,10 @@ The plotters supported include Bladebit, madMAx, and the original reference chia
 ## madMAx
 We are packaging a version of madMAx from a Chia Network fork, however, there are no substantial changes in the functionality of this plotter and we do not anticipate making improvements or responding to issues in madMAx. Issues with the madMAx plotter should continue to be addressed through the original madMAx repository on GitHub (https://github.com/madMAx43v3r/chia-plotter). The Chia Network fork serves primarily as a means of generating build artifacts. We are including the madMAx plotter with the express permission of “madMAx43v3r” (https://github.com/madMAx43v3r)
 
-For details on settings and usage of madMAx please refer to the original madMAx GitHub repository.
+For details on settings and usage of madMAx please refer to the original madMAx GitHub repository, or run the help command
+```chia plotters madmax -h```
+
+the recommended configuration to start at is to set -r to the number of physical CPU cores in the system. The DRAM is set automatically determined by core count and bucket size, with less DRAM being used with larger buckets. The default of 256 is generally recommended for NVMe SSDs, although people can try different combinations to obtain the best plotting speeds.
 
 ## Bladebit
 Bladebit is a high-performance, RAM-only, k32-only plotter. It has high memory requirements: at least 416 GiB of RAM is required. Typically it is meant for high-end plotting setups. Bladebit is now an official part of Chia and it has been used successfully to produce petabytes worth of plots.
@@ -17,6 +20,7 @@ Linux and Windows are both supported, with Linux currently yielding significantl
 
 When using Bladebit the typical bottleneck becomes the final write to disk. To ensure uninterrupted plotting, users tend to choose to write the plots temporarily to a set of NVMe drives and then moving them from the NVMe drive to their final destination, whilst the next consecutive plot continues.
 
+```chia plotters bladebit -h```
 
 ## How to use in Chia
 There is a new `chia` command for creating plots called `plotters`. For compatibility, the original command for creating plots `chia plots create` remains in place, however, this will always use the reference chiapos plotter. In order to use the other plotters, you must use the new `chia plotters` command. Command line options differ with each plotter, so be sure to check the available options using `chia plotters <plotter> -h`. Available plotter values include “chiapos”, “bladebit”, and “madmax”.

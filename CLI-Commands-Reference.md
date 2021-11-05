@@ -8,6 +8,7 @@ Some examples:
 * `chia -h`
 * `chia plots -h`
 * `chia plots check -h`
+* `chia plotters madmax -h`
 * `chia start -h`
 
 As with the rest of this project, this doc is a work-in-progress. Feel free to browse the [source code](https://github.com/Chia-Network/chia-blockchain/tree/main/chia/cmds) or the [Chia Proof of Space Construction Document](https://www.chia.net/assets/Chia_Proof_of_Space_Construction_v1.1.pdf) for more insight in the meantime.
@@ -67,6 +68,15 @@ Command: `chia start {service}`
 **Flags**
 
 `-r, --restart`: Restart of running processes 
+
+# plotters
+In 1.2.11 the option to use different plotters was introduced. The plotters supported include [Bladebit](https://github.com/Chia-Network/bladebit), [madMAx](https://github.com/madMAx43v3r/chia-plotter), and the original reference chiapos plotter. Each plotter has slightly different hardware requirements and may need slightly different options specified. Learn more about the alternative plotters here: [Alternative Plotters](https://github.com/Chia-Network/chia-blockchain/wiki/Alternative--Plotters)
+
+## madmax
+For details on settings and usage of madMAx please refer to the original [madMAx Github repository](https://github.com/madMAx43v3r/chia-plotter), or run the help command `chia plotters madmax -h`.
+
+## bladebit
+`chia plotters bladebit -h`
 
 # plots
 

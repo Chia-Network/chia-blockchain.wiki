@@ -1,4 +1,3 @@
-# Alternative Plotters
 We are introducing the ability to choose alternative plotters when creating plots both in the Chia GUI and the CLI.
 
 The plotters supported include Bladebit, madMAx, and the original reference chiapos plotter. Each plotter has slightly different hardware requirements and may need slightly different options specified.
@@ -9,7 +8,7 @@ We are packaging a version of madMAx from a Chia Network fork, however, there ar
 For details on settings and usage of madMAx please refer to the original madMAx GitHub repository, or run the help command
 ```chia plotters madmax -h```
 
-the recommended configuration to start at is to set -r to the number of physical CPU cores in the system. The DRAM is set automatically determined by core count and bucket size, with less DRAM being used with larger buckets. The default of 256 is generally recommended for NVMe SSDs, although people can try different combinations to obtain the best plotting speeds.
+The recommended configuration to start at is to set -r to the number of physical CPU cores in the system. The DRAM is set automatically determined by core count and bucket size, with less DRAM being used with larger buckets. The default of 256 is generally recommended for NVMe SSDs, although people can try different combinations to obtain the best plotting speeds.
 
 ## Bladebit
 Bladebit is a high-performance, RAM-only, k32-only plotter. It has high memory requirements: at least 416 GiB of RAM is required. Typically it is meant for high-end plotting setups. Bladebit is now an official part of Chia and it has been used successfully to produce petabytes worth of plots.

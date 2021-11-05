@@ -75,8 +75,68 @@ In 1.2.11 the option to use different plotters was introduced. The plotters supp
 ## madmax
 For details on settings and usage of madMAx please refer to the original [madMAx Github repository](https://github.com/madMAx43v3r/chia-plotter), or run the help command `chia plotters madmax -h`.
 
+```
+usage: chia madmax [-h] [-k SIZE] [-n COUNT] [-r THREADS] [-u BUCKETS] [-v BUCKETS3] [-t TMPDIR] [-2 TMPDIR2] [-d FINALDIR] [-w]
+                   [-p POOL_KEY] [-f FARMERKEY] [-c CONTRACT] [-G] [-K RMULTI2]
+
+Madmax Plotter
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -k SIZE, --size SIZE  K value.
+  -n COUNT, --count COUNT
+                        Number of plots to create (default = 1)
+  -r THREADS, --threads THREADS
+                        Num threads.
+  -u BUCKETS, --buckets BUCKETS
+                        Number of buckets.
+  -v BUCKETS3, --buckets3 BUCKETS3
+                        Number of buckets for phase 3+4 (default = 256)
+  -t TMPDIR, --tmp_dir TMPDIR
+                        Temporary directory 1.
+  -2 TMPDIR2, --tmp_dir2 TMPDIR2
+                        Temporary directory 2.
+  -d FINALDIR, --final_dir FINALDIR
+                        Final directory.
+  -w, --waitforcopy     Wait for copy to start next plot
+  -p POOL_KEY, --pool-key POOL_KEY
+                        Pool Public Key (48 bytes)
+  -f FARMERKEY, --farmerkey FARMERKEY
+                        Farmer Public Key (48 bytes)
+  -c CONTRACT, --contract CONTRACT
+                        Pool Contract Address (64 chars)
+  -G, --tmptoggle       Alternate tmpdir/tmpdir2 (default = false)
+  -K RMULTI2, --rmulti2 RMULTI2
+                        Thread multiplier for P2 (default = 1)
+```
+
 ## bladebit
 `chia plotters bladebit -h`
+
+```
+usage: chia bladebit [-h] [-r THREADS] [-n COUNT] [-f FARMERKEY] [-p POOL_KEY] [-c CONTRACT] [-i ID] [-w] [-m] [-d FINALDIR] [-v]
+
+Bladebit Plotter
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -r THREADS, --threads THREADS
+                        Num threads.
+  -n COUNT, --count COUNT
+                        Number of plots to create (default = 1)
+  -f FARMERKEY, --farmerkey FARMERKEY
+                        Farmer Public Key (48 bytes)
+  -p POOL_KEY, --pool-key POOL_KEY
+                        Pool Public Key (48 bytes)
+  -c CONTRACT, --contract CONTRACT
+                        Pool Contract Address (64 chars)
+  -i ID, --id ID        Plot id
+  -w, --warmstart       Warm start
+  -m, --nonuma          Disable numa
+  -d FINALDIR, --final_dir FINALDIR
+                        Final directory.
+  -v, --verbose         Set verbose
+```
 
 # plots
 

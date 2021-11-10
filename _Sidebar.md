@@ -7,6 +7,7 @@
 * [Pooling User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide)
 * [Chia Project FAQ](https://www.chia.net/faq/)
 * [Plotting Basics](https://www.chia.net/2021/02/22/plotting-basics.html)
+* [Alternate Plotters](https://github.com/Chia-Network/chia-blockchain/wiki/Alternative--Plotters)
 * [Plot Sizes (k-sizes)](https://github.com/Chia-Network/chia-blockchain/wiki/k-sizes)
 * [CLI Commands Reference](https://github.com/Chia-Network/chia-blockchain/wiki/CLI-Commands-Reference)
 * [Windows Tips & Tricks](https://github.com/Chia-Network/chia-blockchain/wiki/Windows-Tips-and-Tricks)

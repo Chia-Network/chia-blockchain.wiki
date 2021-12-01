@@ -47,9 +47,15 @@ You can see some example plot sizes, times to plot, and working space needed bas
 
 ## What k-size should you plot?
 
-The minimum plot size is k=32. There is only one reason why you might want to plot larger than k=32 and that would be to maximize the total utilization of a given drive or space. A couple of k=33 plots with a majority of k=32 plots can reduce the amount of leftover unused space on a drive. 
+The minimum plot size is k=32. There is only one reason why you might want to plot larger than k=32: to maximize the total utilization of a given drive or space. A couple of k=33 plots with a majority of k=32 plots can reduce the amount of leftover unused space on a drive. 
 
-The Chia dev team will continue to enhance the plotter though many of the theoretical methods to speed up plotting have been implemented. Bram believes we may be able to cut plot time in half once more - but that's likely the maximum improvement in plotting speed remaining. The goal is to keep it so that the top-of-the-line hardware takes at least 1 hour to plot the minimum k-size, and Phase 1 takes at least ~10 minutes so there is no way to cheat the system.
+The reason k=32 was chosen as the minimum plot size was to prevent a short-range replotting attack, which is detailed in our [consensus doc](https://www.chia.net/assets/Chia-New-Consensus-0.9.pdf). The gist of the attack is that if someone can create a plot in less than ~30 seconds, they could create a new plot that passes the filter for each signage point, and then delete the new plot immediately afterward. This would effectively emulate storing 512 plots, thus turning Chia into PoW.
+
+* Note that this attack does not create a winning plot; it only creates a plot that passes the filter.
+
+This attack won't be economically feasible for some time, if ever. Two potential mitigation techniques are to lower the plot filter (thus reducing the benefit of the attack), or to increase the minimum plot size (thus making the attack more difficult to perform).
+
+k=32 is expected to be the minimum plot size until at least 2026. If and when that size is increased, you will be given ample notice to replot before the change is made effective.
 
 ## What is recommended for plotting?
 
@@ -78,7 +84,7 @@ This is a RAM problem with your machine. It can be how your swap file is configu
 
 ## My computer/drive went into power save or rebooted while plotting?
 
-Unfortunately, resuming a plot is not yet supported but likely will be later in 2021. We suggest that you disable power saving mode - especially for external drives - and try to limit other possible causes of interruptions. Plotting a k=32 is going to take between 6 and 20 hours, depending on your hardware, so these interruptions can be painful. They are also a part of why we don't recommend plotting plots larger than k=32 as each increment in k generally doubles the time to complete a single plot.
+Unfortunately, resuming a plot is not supported. We suggest that you disable power saving mode - especially for external drives - and try to limit other possible causes of interruptions. Plotting a k=32 could take multiple hours, depending on your hardware, so these interruptions can be painful. They are also a part of why we don't recommend plotting plots larger than k=32 as each increment in k generally doubles the time to complete a single plot.
 
 ## Do I have to be connected to the internet or synced to plot?
 
@@ -148,9 +154,9 @@ No. You have 30 seconds to respond to challenges.
 
 ## I have only 10 TB, will I ever win XCH?
 
-[ChiaCalculator.com](https://chiacalculator.com "Chia Calculator") do a good job at running the numbers.
+[ChiaCalculator.com](https://chiacalculator.com "Chia Calculator") does a good job at running the numbers.
 
-First, the bad news. Statistically, it would take about 2 years to win a reward with a 10-TB farm. ("So you're saying there's a chance...")
+First, the bad news. Statistically, it would take multiple years to win a reward with a 10-TB farm. ("So you're saying there's a chance...")
 
 Now, the good news. You can join a pool and collect regular rewards, no matter your farm's size! See our [Pooling User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide) for more info.
 

@@ -47,9 +47,7 @@ You can see some example plot sizes, times to plot, and working space needed bas
 
 ## What k-size should you plot?
 
-Plots created with Beta 8 (July, 2020) and newer versions of the Chia software will work on mainnet at launch. The minimum plot size is k=32. 
-
-There is only one reason why you might want to plot larger than k=32 and that would be to maximize the total utilization of a given drive or space. A couple of k=33 plots with a majority of k=32 plots can reduce the amount of leftover unused space on a drive. 
+The minimum plot size is k=32. There is only one reason why you might want to plot larger than k=32 and that would be to maximize the total utilization of a given drive or space. A couple of k=33 plots with a majority of k=32 plots can reduce the amount of leftover unused space on a drive. 
 
 The Chia dev team will continue to enhance the plotter though many of the theoretical methods to speed up plotting have been implemented. Bram believes we may be able to cut plot time in half once more - but that's likely the maximum improvement in plotting speed remaining. The goal is to keep it so that the top-of-the-line hardware takes at least 1 hour to plot the minimum k-size, and Phase 1 takes at least ~10 minutes so there is no way to cheat the system.
 
@@ -60,7 +58,7 @@ We think you will want to use used Data Center grade NVMe SSD drives to create y
 
 ## Can I plot more than one plot at a time?
 
-Yes and starting with Beta 19 you can either use the GUI or CLI. Over the short run you have a bit more control of plotting using the CLI. There are [tips for Windows users](https://github.com/Chia-Network/chia-blockchain/wiki/Windows-Tips-and-Tricks) and Mac users can find their CLI commands in the [Quick Start Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Quick-Start-Guide#macos). You may have better results if you stagger the start time of parallel plotting processes depending on your hardware setup.
+Yes, using either the GUI or CLI. Over the short run you have a bit more control of plotting using the CLI. There are [tips for Windows users](https://github.com/Chia-Network/chia-blockchain/wiki/Windows-Tips-and-Tricks) and Mac users can find their CLI commands in the [Quick Start Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Quick-Start-Guide#macos). You may have better results if you stagger the start time of parallel plotting processes depending on your hardware setup.
 
 ## Can I make plots on one machine and move it to another machine?
 
@@ -148,9 +146,13 @@ Also, your node needs to be synced for you to farm properly. In the GUI, check t
 
 No. You have 30 seconds to respond to challenges.
 
-## I have only 10 TB, will I ever win XCH on mainnet?
+## I have only 10 TB, will I ever win XCH?
 
-Starting with the new consensus algorithm and rewards schedule change in Beta 27, there are 4608 chances per day to win 2 TXCH (and thus XCH on mainnet.) If you have 10TB and there are 200PB of total storage on mainnet then you would expect to win ~0.46 TXCH per day on average. The math is .010 PB/200 PB * 4608 * 2 = 0.46. That means that over a long enough period of time you will expect to average out to generally winning every 4-5 days.
+[ChiaCalculator.com](https://chiacalculator.com "Chia Calculator") do a good job at running the numbers.
+
+First, the bad news. Statistically, it would take about 2 years to win a reward with a 10-TB farm. ("So you're saying there's a chance...")
+
+Now, the good news. You can join a pool and collect regular rewards, no matter your farm's size! See our [Pooling User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide) for more info.
 
 ## What is the plot filter and why didn't my plot pass it?
 

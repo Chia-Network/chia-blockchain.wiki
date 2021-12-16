@@ -162,6 +162,8 @@ cd chia-blockchain
 sh install.sh
 . ./activate
 
+
+# ***NOTE: As of December 2021, we are aware of issues with the install UI script for the current version, please download an installer instead at chia.net/downloads***
 # The GUI requires a windowing system to be installed.
 # You can not install and run the GUI as root
 

@@ -81,6 +81,7 @@ sh install.sh
 
 . ./activate
 
+***NOTE: As of December 2021, we are aware of issues with the install UI script for the current version, please download an installer instead at chia.net/downloads***
 # The GUI requires you have Ubuntu Desktop or a similar windowing system installed.
 # You can not install and run the GUI as root
 

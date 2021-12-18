@@ -8,7 +8,7 @@
 * [FAQ](https://github.com/Chia-Network/chia-blockchain/wiki/FAQ) Frequently Asked Questions
 * [Pooling FAQ](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-FAQ)
 * [Pooling User Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide)
-* [Chia Project FAQ](https://www.chia.net/faq/)
+* [Chia Network Inc. FAQ](https://www.chia.net/faq/)
 * [Plotting Basics](https://www.chia.net/2021/02/22/plotting-basics.html)
 * [Plot Sizes (k-sizes)](https://github.com/Chia-Network/chia-blockchain/wiki/k-sizes)
 * [CLI Commands Reference](https://github.com/Chia-Network/chia-blockchain/wiki/CLI-Commands-Reference)

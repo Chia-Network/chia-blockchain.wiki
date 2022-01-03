@@ -12,11 +12,11 @@ After installing, follow the remaining instructions in the [Quick Start Guide](h
 All keys and plots from version prior to Beta 8 (released July 16, 2020) are deprecated and can be deleted. Plots from both Beta 8 and newer should work on mainnet. 
 
 ## Minimum Specs
-The minimum supported specs are that of the Raspberry Pi 4:178,553
+The minimum supported specs are that of the Raspberry Pi 4, 4GB model
 
 * Quad core 1.5Ghz CPU (must be 64 bit)
-* 2 GB Ram
-* Python 3.7 and above
+* 4 GB Ram
+* Python 3.7, 3.8, and 3.9 (there are currently known issues with 3.10)
 
 ## Drive format support
 

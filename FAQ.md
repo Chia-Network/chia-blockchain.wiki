@@ -10,6 +10,7 @@
 
 - [Wallet](#wallet) - Wallet and Transactions
 
+- [Offers](#offers) - Decentralized peer-to-peer trading of assets
 
 - [Support/Miscellaneous](#support-miscellaneous)
 
@@ -231,12 +232,76 @@ Your pending transaction can take a few minutes if blocks are full. If it's not 
 Known problem: After your wallet is resynced, any previous outgoing transaction will appear as incoming transaction at the block height you made the outgoing transaction.
 
 ## Where can I buy Chia?
-[Gate.io](https://www.gate.io/)
-* XCH/USDT
-* XCH/ETH
+Visit [chia.net/buy-xch](http://chia.net/buy-xch) for instructions on buying Chia with USDS and [offers](​​https://chialisp.com/docs/puzzles/offers) using the Chia light wallet and [Offers](https://chia.net/offers).
 
-[MEXC](https://www.mexc.com/)
-* XCH/USDT
+There are also several exchanges that offer XCH. You can see a list of exchanges supporting XCH [here](https://chialinks.com/exchanges/). This list is for informational purposes only. It is up to the reader to do their own research on the best exchange for their needs.
+
+
+# Offers
+
+## What are Chia Offers?
+
+Chia Offers enable a decentralized, peer-to-peer trading of assets on the Chia blockchain. For more information, see our:
+* [Technical reference document](https://chialisp.com/docs/puzzles/offers)
+* [GUI (graphical user interface) tutorial](https://chialisp.com/docs/tutorials/offers_gui_tutorial)
+* [Video - Offers GUI Demo](https://youtu.be/Z2FoZSNtttM)
+* [CLI (command line interface) tutorial](https://chialisp.com/docs/tutorials/offers_cli_tutorial)
+
+## After creating an offer file, why does my spendable balance differ more than the amount specific in the offer?
+
+When you create an offer, [coins are reserved](https://chialisp.com/docs/puzzles/offers#on-chain-vs-off-chain) to ensure that when the offer has been accepted and written on to the blockchain, the transaction can be completed. Chia’s wallet will reserve the largest coin to fulfill an offer, and when that coin is reserved, it will lower the spendable balance by the total coin amount.
+
+## I plan on making many offers and I want to ensure that my coins aren’t locked up?
+
+To create smaller coins, send money to your own wallet in smaller denominations. For more info, see our [reference doc](https://docs.chia.net/docs/puzzles/offers#coin-set-utxo).
+
+## When canceling an offer, when should I check the “cancel on blockchain” checkbox?
+
+You should use this option if the offer file has left your computer. If you don’t use this option, someone who sees your offer could still accept it. See our [reference doc](https://chialisp.com/docs/puzzles/offers#cancellation) for more info.
+
+## If I cancel my offer on the blockchain, will other people be able to fulfill it?
+
+No, canceling on the blockchain ensures that your offer can no longer be fulfilled. 
+
+## I’m accepting an offer, but it shows a Unknown CAT, what should I do?
+
+You should always check the ID of the asset(s) being offered before accepting any offers. First make sure you have a CAT wallet set up for the assets that you are trading for and are getting that information from a reputable source. Second, when you view the offer in the wallet, ensure the amounts and the CATs match up to what you are expecting. For more info, see our [GUI tutorial](https://chialisp.com/docs/tutorials/offers_gui_tutorial#taker-accepts-an-unknown-cat-offer).
+
+## Where can I share my offers?
+
+Once you’ve created the offer, you’ll need to find someone who will take the other side of it. You can share your offers through the following methods:
+* Send your offer file directly to another user
+* [HashGreen](https://hash.green/dex) - a decentralized exchange (DEX) that has been built upon Chia’s Offers
+* [Offerbin](http://offerbin.io) - an open marketplace for Chia Offers
+* [Keybase - chia_offers](https://keybase.io/team/chia_offers) - #offers-trading channel is a forum where Chia Offers can be posted and accepted
+
+## Why am I seeing the following error when trying to share an offer to Keybase: “Failed to upload offer to Keybase:...”?
+
+Please ensure that you have joined the chia_offers group first before hitting the “share” button.
+
+## Why do I see this error in Keybase when I click to Join Chia_Offers - “This team does not exist or it has no public information available”?
+
+Ignore this error as this is a Keybase error, so long as you click on “Join Chia_offers”, you will get successfully added to the team to post or view offers.
+
+## Why don’t I see the offers option in my wallet?
+
+You are probably running the wallet that comes installed with the full node. Be sure to download the standalone lightwallet [here](https://www.chia.net/download/#light-wallet-beta) (and be sure not to install on the same machine as your full node). We will be integrating the new capabilities of the standalone light wallet into the full node so you can farm and use all the new features of the wallet Soon™.
+
+## How do I know if I’m getting the right exchange value for an offer?
+
+Prices in cryptocurrencies fluctuate all the time. You can review any of the existing DEXes like Hashgreen or Offerbin to see what trading pairs are trading for in the open market. Alternatively you can find a reputable website that will give you the currency valuation for more popular and well known currencies like USDS.
+
+## Will my Offers sync across different Chia wallets on different machines?
+
+No, Offers are created and stored locally on each machine. Any accepted offers will only be seen by other computers through the transaction history list.
+
+## Can my coin be spent on another computer with a wallet that uses the same keys, even if I am running two wallets on two different computers and I have an open Offer on one computer?
+
+Yes, the coin can be spent from another computer. Coins are reserved locally on the computer where the offer was created. If that coin is spent from another computer, then the offer will be canceled. In general, it is recommended that you don’t use two machines to access the same wallet that offers are being made from.
+
+## What is the Duck Sauce CAT?
+
+The duck sauce CAT was the internal codename for the Stably USDS token until it was announced. Please be sure you have the correct TAIL for the Stably USDS token: 
 
 
 # Support/Miscellaneous

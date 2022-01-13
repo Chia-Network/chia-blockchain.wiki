@@ -1,3 +1,12 @@
+***Note: This documentation is out of date as of Jan 13, 2022. It will be updated.***
+
+Testnet 10 is the supported testnet. Testnet 7 is not supported and will going offline Jan 13, 2022.
+
+
+***
+
+
+
 # How to join testnet
 ## Step 1. Change your Chia root Directory
 If you are on linux run `export CHIA_ROOT="~/.chia/testnet"`. If you are on windows go to Environment Variables as seen below. Then add a USER variable like the one also shown below.

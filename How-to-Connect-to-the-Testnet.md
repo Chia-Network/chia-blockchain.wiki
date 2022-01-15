@@ -18,7 +18,7 @@ This step is optional, but it will speed up syncing with the testnet.
 
 For Linux users `wget https://download-chia-net.s3-us-west-2.amazonaws.com/testnet10/blockchain_v1_testnet10.sqlite` while in the directory. Windows users can just download it normally from [https://download.chia.net/?prefix=testnet10/](https://download.chia.net/?prefix=testnet10/) and move it to the db folder.
 ## Step 6. Starting Your Node and Getting Peers
-Then you need to start your node by running `chia start farmer`. Once your node you can connect to our node by using `chia show -a testnet10-node.chia.net:58444`. Then finally run `chia wallet show`.
+Then you need to start your node by running `chia start farmer`. Once your node is up, you can connect to Chia's testnet node by using `chia show -a testnet10-node.chia.net:58444`. Then finally run `chia wallet show`.
 ## Step 7. (Optional) Getting funds.
 Go to [Chia testnet faucet](https://testnet10-faucet.chia.net/) and input your address. If it says you are in the queue it has worked. (You will see it once you are all synced)
 

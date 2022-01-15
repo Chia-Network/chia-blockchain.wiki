@@ -9,7 +9,7 @@ Testnet 10 is the supported testnet. Testnet 7 is not supported and will going o
 
 ## Step 1. Run `chia init`
 ## Step 2. If you do not already have keys generated then run `chia keys generate`. 
-## Step 3. Run `chia init testnet`. 
+## Step 3. Run `chia init --testnet`. 
 This will make your client automatically select and configure itself for the currently active testnet.
 ## Step 4. Create a directory named db in the chia root directory.
 Once in the directory you can run `mkdir db` and `cd db` respectively on linux or just make the folder on windows and go into it.

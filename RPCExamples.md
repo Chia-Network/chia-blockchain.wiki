@@ -1,96 +1,22 @@
+The majority of this content has been migrated to the new Chia Documentation site: https://docs.chia.net/docs/12rpcs/rpcs
+
+Some of the wallet examples are documented here as they haven't been moved to docs.chia.net yet.
+
 # RPC examples
 
-Here you can see more examples if common uses of the chia RPC. This focuses on uses for creating, submitting, and viewing transactions.
+Here you can see more examples of common uses of the chia RPC. This focuses on uses for creating, submitting, and viewing transactions.
 To try them out, download chia at chia.net, and paste the commands into the command line.
-More details on other RPC apis are provided in the [RPC Interfaces documentation](https://github.com/Chia-Network/chia-blockchain/wiki/RPC-Interfaces). 
-These are just a few examples, there are more things you can do that these.
+These are just a few examples, there are more things you can do than these.
 
-1. Get blockchain state
-2. Get public keys
-3. Generate private key mnemonic
-4. Add private key to wallet
-5. Get private key
-6. Generate new address
-7. Generate and sign transaction
-8. Broadcast transaction
-9. Get mempool item by tx id
-10. Get coin record by id
-11. Get block record by height
-12. Get block
+1. Get public keys
+1. Generate private key mnemonic
+1. Add private key to wallet
+1. Get private key
+1. Generate new address
+1. Generate and sign transaction
+1. Get mempool item by tx id
 
-## 1. Get blockchain state
-```bash
-curl --insecure --cert ~/.chia/mainnet/config/ssl/full_node/private_full_node.crt --key ~/.chia/mainnet/config/ssl/full_node/private_full_node.key -d '{"":""}' -H "Content-Type: application/json" -X POST https://localhost:8555/get_blockchain_state
-
-# Response
-
-{
-    "blockchain_state": {
-        "difficulty": 20,
-        "genesis_challenge_initialized": true,
-        "mempool_size": 0,
-        "peak": {
-            "challenge_block_info_hash": "0x1145fc6914b8eaa5e13dea570e45926d0d2667bddec0921f0b34a3285d029f8b",
-            "challenge_vdf_output": {
-                "data": "0x0100d006028bb46edf6c72ff633870f7fea2e18b3aac538bbb92ceb12c3ff235407ec8ed323f0d8b505bac8e576322a6ddd92e6b9def8ca587196e76ef7aef01b3184dc87695e42731e64df85a84611f2b717ad7ca030e6fb19e2a8eb2eb4595db030200"
-            },
-            "deficit": 15,
-            "farmer_puzzle_hash": "0x562469d301d49d306ee6aec4a680171f4590b5f4a1ae920f782abe7557b51c94",
-            "fees": 0,
-            "finished_challenge_slot_hashes": [
-                "0xd80b5ab28a3c219019b65e80d9150525bc6baf6b1a60118264210833fbfaedfc"
-            ],
-            "finished_infused_challenge_slot_hashes": [
-                "0x8824efc5d30caf5d465ead1100ac6830692d2f749bbe5ddfaf24566183562a63"
-            ],
-            "finished_reward_slot_hashes": [
-                "0xa1a60027906da23c8386acda82afd9935d332a3aed199711915e11e46018f7d3"
-            ],
-            "header_hash": "0x36c15c1bf22e0d9b84f40f4eaf8070ec0b10a00e40d6fab2d31544bcc78bc561",
-            "height": 123029,
-            "infused_challenge_vdf_output": null,
-            "overflow": false,
-            "pool_puzzle_hash": "0x562469d301d49d306ee6aec4a680171f4590b5f4a1ae920f782abe7557b51c94",
-            "prev_hash": "0xe9aa0c40ac529bbfd258ff7c457860a99dac6afcdbb4ffb3da8f2290d377271e",
-            "prev_transaction_block_hash": "0xe9aa0c40ac529bbfd258ff7c457860a99dac6afcdbb4ffb3da8f2290d377271e",
-            "prev_transaction_block_height": 123028,
-            "required_iters": 1079116,
-            "reward_claims_incorporated": [
-                {
-                    "amount": 1750000000000,
-                    "parent_coin_info": "0xccd5bb71183532bff220ba46c268991a0000000000000000000000000001e094",
-                    "puzzle_hash": "0x3c32c6b636535e39e37e0218e7206c66806803c7ea724eda48aff17eb5ec6081"
-                },
-                {
-                    "amount": 250000000000,
-                    "parent_coin_info": "0x3ff07eb358e8255a65c30a2dce0e5fbb0000000000000000000000000001e094",
-                    "puzzle_hash": "0x3c32c6b636535e39e37e0218e7206c66806803c7ea724eda48aff17eb5ec6081"
-                }
-            ],
-            "reward_infusion_new_challenge": "0x6e5dcf6ae0ef350b38e02ab7f911f0834a76e87d5598a851afda9c967db47c65",
-            "signage_point_index": 4,
-            "sub_epoch_summary_included": null,
-            "sub_slot_iters": 1216371183532bff220ba46c268991a3ff07eb358e8255a65c30a2dce0e5fbb"
-        ],4816,
-            "timestamp": 1618304972,
-            "total_iters": 410719057740,
-            "weight": 1511211
-        },
-        "space": 339652100035216512,
-        "sub_slot_iters": 121634816,
-        "sync": {
-            "sync_mode": false,
-            "sync_progress_height": 0,
-            "sync_tip_height": 0,
-            "synced": true
-        }
-    },
-    "success": true
-}
-
-```
-
-## 2. Get public keys
+## 1. Get public keys
 ```bash
 
 curl --insecure --cert ~/.chia/mainnet/config/ssl/wallet/private_wallet.crt --key ~/.chia/mainnet/config/ssl/wallet/private_wallet.key -d '{"":""}' -H "Content-Type: application/json" -X POST https://localhost:9256/get_public_keys
@@ -106,7 +32,7 @@ curl --insecure --cert ~/.chia/mainnet/config/ssl/wallet/private_wallet.crt --ke
 
 ```
 
-## 3. Generate private key mnemonic
+## 2. Generate private key mnemonic
 ```bash
 
 curl --insecure --cert ~/.chia/mainnet/config/ssl/wallet/private_wallet.crt --key ~/.chia/mainnet/config/ssl/wallet/private_wallet.key -d '{"":""}' -H "Content-Type: application/json" -X POST https://localhost:9256/generate_mnemonic
@@ -144,7 +70,7 @@ curl --insecure --cert ~/.chia/mainnet/config/ssl/wallet/private_wallet.crt --ke
 }
 ```
 
-## 4. Add private key to wallet
+## 3. Add private key to wallet
 ```bash
 curl --insecure --cert ~/.chia/mainnet/config/ssl/wallet/private_wallet.crt --key ~/.chia/mainnet/config/ssl/wallet/private_wallet.key -d '{"mnemonic": [
         "consider",
@@ -182,7 +108,7 @@ curl --insecure --cert ~/.chia/mainnet/config/ssl/wallet/private_wallet.crt --ke
 
 ```
 
-## 5. Get private key
+## 4. Get private key
 ```bash
 curl --insecure --cert ~/.chia/mainnet/config/ssl/wallet/private_wallet.crt --key ~/.chia/mainnet/config/ssl/wallet/private_wallet.key -d '{"fingerprint":3967641394}' -H "Content-Type: application/json" -X POST https://localhost:9256/get_private_key
 
@@ -198,7 +124,7 @@ curl --insecure --cert ~/.chia/mainnet/config/ssl/wallet/private_wallet.crt --ke
 }
 
 ```
-## 6. Generate new address
+## 5. Generate new address
 Note that this is using HD wallets (child key) of one of the private keys you created. Use `log_in` to change private keys.
 ```bash
 curl --insecure --cert ~/.chia/mainnet/config/ssl/wallet/private_wallet.crt --key ~/.chia/mainnet/config/ssl/wallet/private_wallet.key -d '{"wallet_id": 1, "new_address":true}' -H "Content-Type: application/json" -X POST https://localhost:9256/get_next_address
@@ -211,7 +137,7 @@ curl --insecure --cert ~/.chia/mainnet/config/ssl/wallet/private_wallet.crt --ke
 }
 ```
 
-## 7. Generate and sign transaction
+## 6. Generate and sign transaction
 Please see [this file](https://github.com/Chia-Network/chia-blockchain/blob/main/tests/wallet/rpc/test_wallet_rpc.py) if you want to see how to spend specific UTXOs (coins), provide a fee, pay to multiple addresses, etc.
 
 ```bash
@@ -272,30 +198,8 @@ curl --insecure --cert ~/.chia/mainnet/config/ssl/wallet/private_wallet.crt --ke
 ```
 
 
-## 8. Broadcast transaction
 
-```bash
-curl --insecure --cert ~/.chia/mainnet/config/ssl/full_node/private_full_node.crt --key ~/.chia/mainnet/config/ssl/full_node/private_full_node.key -d '{        "spend_bundle": {
-            "aggregated_signature": "0xa5e5ea1f5ae2335a72fe0a7ed7ca39e8f142e2e1f6e37a348482290e88eb9cea2d973acf6145e34d0afeee7ba22f99850641e21a549b2c092bb49aa393acd938825bccca9413c1a268ba44367bc8433cd0fc0eb82e87bebe23817aa695bdb566",
-            "coin_solutions": [
-                {
-                    "coin": {
-                        "amount": 1750000000000,
-                        "parent_coin_info": "0xccd5bb71183532bff220ba46c268991a00000000000000000000000000004082",
-                        "puzzle_hash": "0x94c6db00186900418ef7c1f05e127ee1a647cbe6e514ec3bc57acb7bbe6dfb10"
-                    },
-                    "puzzle_reveal": "0xff02ffff01ff02ffff01ff02ffff03ff0bffff01ff02ffff03ffff09ff05ffff1dff0bffff1effff0bff0bffff02ff06ffff04ff02ffff04ff17ff8080808080808080ffff01ff02ff17ff2f80ffff01ff088080ff0180ffff01ff04ffff04ff04ffff04ff05ffff04ffff02ff06ffff04ff02ffff04ff17ff80808080ff80808080ffff02ff17ff2f808080ff0180ffff04ffff01ff32ff02ffff03ffff07ff0580ffff01ff0bffff0102ffff02ff06ffff04ff02ffff04ff09ff80808080ffff02ff06ffff04ff02ffff04ff0dff8080808080ffff01ff0bffff0101ff058080ff0180ff018080ffff04ffff01b0aec9c2e5984fe928406abca942d55ec6b56340af8315bfefa55889dbaade669b9fd3f330af2af44c2a0626d383e64757ff018080",
-                    "solution": "0xff80ffff01ffff33ffa03fa549a708302b401c45cf387f8f03b4f76b7c9eabf567bea974f61dedf721e0ff840098968080ffff33ffa055b9fe4c9ce0cef8ad574bf5a9158dc0db7848b96be1a98ab2806d8f0a376a08ff860197738845808080ff8080"
-                }
-            ]
-        }}' -H "Content-Type: application/json" -X POST https://localhost:8555/push_tx
-
-
-# Response
-{"status": "SUCCESS", "success": true}
-```
-
-## 9. Get mempool item by tx id
+## 7. Get mempool item by tx id
 Note: this is referred to as "name" in the response for `create_signed_transaction`.
 
 ```bash
@@ -388,89 +292,8 @@ curl --insecure --cert ~/.chia/mainnet/config/ssl/wallet/private_wallet.crt --ke
     "success": true
 }
 
-```
-
-
-## 10. Get coin record by ID
-Use this with all created coins, to confirm that a transaction's outputs are all confirmed on the blockchain
-
-```bash
-curl --insecure --cert ~/.chia/mainnet/config/ssl/full_node/private_full_node.crt --key ~/.chia/mainnet/config/ssl/full_node/private_full_node.key  -H "Content-Type: application/json" -X POST https://localhost:8555/get_coin_record_by_name -d '{"name":"1fd60c070e821d785b65e10e5135e52d12c8f4d902a506f48bc1c5268b7bb45b"}'
-
-{
-    "coin_record": {
-        "coin": {
-            "amount": 18375000000000000000,
-            "parent_coin_info": "0xccd5bb71183532bff220ba46c268991a00000000000000000000000000000000",
-            "puzzle_hash": "0xd23da14695a188ae5708dd152263c4db883eb27edeb936178d4d988b8f3ce5fc"
-        },
-        "coinbase": true,
-        "confirmed_block_index": 1,
-        "spent": false,
-        "spent_block_index": 0,
-        "timestamp": 1616162525
-    },
-    "success": true
-}
-
-
-```
-
-# 11. Get block record by height
-You can also query for the full block, or query for the block record by header hash instead (using the other RPCs).
-Block records are summaries of all the information about a block, and their use is recommended over full blocks most of the time.
-
-```bash
-curl --insecure --cert ~/.chia/mainnet/config/ssl/full_node/private_full_node.crt --key ~/.chia/mainnet/config/ssl/full_node/private_full_node.key -d '{"height": 0}' -H "Content-Type: application/json" -X POST https://localhost:8555/get_block_record_by_height
-
 # Response
 
-{
-    "block_record": {
-        "challenge_block_info_hash": "0x45e3beae0441bab860109a977c94d9d8accb1927d7ad6e70faf84d18b9b96aaa",
-        "challenge_vdf_output": {
-            "data": "0x0000dafd52467f3f66cf25c7de3e432188b9c3000b95a09170ace441a214cffc5fa65a39a66f11085fea9c7a121cf7f86a74142506b6d51d6036097bff862707185dbba577707c248f2fca5877337e56905879a2ee840d28860c50ebcacaaaf53a660100"
-        },
-        "deficit": 15,
-        "farmer_puzzle_hash": "0x3d8765d3a597ec1d99663f6c9816d915b9f68613ac94009884c4addaefcce6af",
-        "fees": 0,
-        "finished_challenge_slot_hashes": [
-            "0xccd5bb71183532bff220ba46c268991a3ff07eb358e8255a65c30a2dce0e5fbb"
-        ],
-        "finished_infused_challenge_slot_hashes": null,
-        "finished_reward_slot_hashes": [
-            "0xccd5bb71183532bff220ba46c268991a3ff07eb358e8255a65c30a2dce0e5fbb"
-        ],
-        "header_hash": "0xd780d22c7a87c9e01d98b49a0910f6701c3b95015741316b3fda042e5d7b81d2",
-        "height": 0,
-        "infused_challenge_vdf_output": null,
-        "overflow": false,
-        "pool_puzzle_hash": "0xd23da14695a188ae5708dd152263c4db883eb27edeb936178d4d988b8f3ce5fc",
-        "prev_hash": "0xccd5bb71183532bff220ba46c268991a3ff07eb358e8255a65c30a2dce0e5fbb",
-        "prev_transaction_block_hash": "0xccd5bb71183532bff220ba46c268991a3ff07eb358e8255a65c30a2dce0e5fbb",
-        "prev_transaction_block_height": 0,
-        "required_iters": 1313186,
-        "reward_claims_incorporated": [],
-        "reward_infusion_new_challenge": "0xbdde7b5b2bc6025c07a9f5233d8eae167bea654146b272652262b362524c3e85",
-        "signage_point_index": 2,
-        "sub_epoch_summary_included": null,
-        "sub_slot_iters": 134217728,
-        "timestamp": 1616162474,
-        "total_iters": 11798946,
-        "weight": 7
-    },
-    "success": true
-}
-
-```
-
-## 12. Get block
-Blocks contain much more data than block records, but are not as easy to use and might contain things that are not relevant, like VDF proofs, etc.
-
-```bash
-curl --insecure --cert ~/.chia/mainnet/config/ssl/full_node/private_full_node.crt --key ~/.chia/mainnet/config/ssl/full_node/private_full_node.key -d '{"header_hash": "0xd780d22c7a87c9e01d98b49a0910f6701c3b95015741316b3fda042e5d7b81d2"}' -H "Content-Type: application/json" -X POST https://localhost:8555/get_block
-
-# Response
 {
     "block": {
         "challenge_chain_ip_proof": {
@@ -580,6 +403,5 @@ curl --insecure --cert ~/.chia/mainnet/config/ssl/full_node/private_full_node.cr
     },
     "success": true
 }
-
 
 ```

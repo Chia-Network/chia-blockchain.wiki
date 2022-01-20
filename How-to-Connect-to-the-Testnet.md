@@ -7,6 +7,8 @@ Testnet 10 is the supported testnet. Testnet 7 is not supported and will go offl
 
 # How to join testnet
 
+These steps assume you have Chia [installed](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL).
+
 ## Step 1. Run `chia init`
 ## Step 2. If you do not already have keys generated then run `chia keys generate`. 
 ## Step 3. Run `chia configure --testnet true`. 

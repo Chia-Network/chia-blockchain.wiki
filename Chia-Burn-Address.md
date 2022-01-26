@@ -13,6 +13,7 @@ A standard bech32m puzzle hash for a burn address is all zeros ending in "dead":
 Converting this to an address, you end up with the burn address: `xch1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqm6ks6e8mvy`
 
 You can use a [puzzle hash converter](https://www.chiaexplorer.com/tools/address-puzzlehash-converter) to verify for yourself. 
+
 ---
 
 Thank you to [r/chia](https://www.reddit.com/r/chia/) user [juraj](https://www.reddit.com/r/chia/comments/q88yi8/does_chia_have_a_dead_address/hqolhgn/) for this information.

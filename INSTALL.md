@@ -333,5 +333,6 @@ chia -h
 
 
 # Testnets
-To join the testnets, we recommend you keep a separate environment by prepending `CHIA_ROOT="~/.chia/testnetx"` to all
-of your cli commands. For example, `CHIA_ROOT="~/.chia/testnet7 chia init`. An easier way to do this, is to just `export CHIA_ROOT="~/.chia/testnet7"` so all commands will use testnet7 instead of mainnet.  You should also update all config values to the testnet values, by doing `chia configure -t true`. 
+To join a testnet, follow the instructions on the [How to Connect to the Testnet](https://github.com/Chia-Network/chia-blockchain/wiki/How-to-Connect-to-the-Testnet) article. 
+
+It is recommended that you keep a separate testnet environment by prepending `CHIA_ROOT="~/.chia/testnetx"` to all of your cli commands. For example, `CHIA_ROOT="~/.chia/testnet10 chia init`. An easier way to do this is to run `export CHIA_ROOT="~/.chia/testnet10"` so that all commands will use testnet10 instead of mainnet. You should also update all config values to the testnet values by running `chia configure -t true`. 

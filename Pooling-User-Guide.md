@@ -121,8 +121,9 @@ the GUI before a pool switching operation has finalized. Please click "change po
 
 ### Payout addresses
 The block reward is divided into two components, the pool portion (7/8 of the total reward) and the farmer portion (1/8).
-*The farmer portion will go to your farmer target address, which is the same as the OG plots. This is configurable in the Farm tab of the GUI, or in `config.yaml` under farmer.xch_target_address.
-*The pool portion gets paid out to the pool, who will pay you according to their payout schedule. This is configurable in the Pool tab of the GUI: Click the three dots on the upper-right corner of your plot NFT and click "Edit Payout Instructions." This is also configurable in `config.yaml` in the pool_list section under payout_instructions.
+
+  * The pool portion gets paid out to the pool, which will pay you according to their payout schedule. This is configurable in the Pool tab of the GUI: Click the three dots on the upper-right corner of your plot NFT and click "Edit Payout Instructions." This is also configurable in `config.yaml` in the pool_list section under payout_instructions.
+  * The farmer portion will go to your farmer target address, which is the same as the OG plots. This is configurable in the Farm tab of the GUI, or in `config.yaml` under farmer.xch_target_address.
 
 
 ### Self Pooling

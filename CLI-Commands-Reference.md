@@ -268,6 +268,125 @@ The plots check challenge is a static challenge. For example if you run a plots 
 
 **In theory**, a plot with a ratio >> 1 would be more likely to win challenges on the blockchain. Likewise, a plot with a ratio << 1 would be less likely to win. However, in practice, this isn't actually going to be noticeable.  Therefore, don't worry if your plot check ratios are less than 1, unless they're _significantly_ less than 1 for _many_ `-n`. 
 
+# db
+
+## [upgrade](https://github.com/Chia-Network/chia-blockchain/blob/main/chia/cmds/db.py)
+
+Command: `chia db upgrade [add flags and parameters]`
+
+**Flags**
+
+`--input  [PATH]`: (optional) Specify a database input file. Must be a v1 database.
+
+`--output [PATH]`: (optional) Specify a database output file. Can be any name, but must not already exist.
+
+`--no-update-config` Don't update the config file to point to your new database. When specifying a custom output file, the config will not be updated regardless.
+
+**Database upgrade notes**
+
+* This will upgrade your database from version 1 to version 2, which is around 45% smaller and slightly faster.
+* The upgrade could take several hours to complete. Use at your own leisure.
+* You do not need to stop your Chia node while performing the upgrade.
+* After the upgrade has completed, run `chia start farmer -r`. This will restart your farmer, and begin using your new database. Note that it will have the same peak as version 1 at the time you _initiated_ the upgrade. Your node will still need to run a short sync to fetch the remaining blocks that had gotten added while the upgrade was being performed.
+* For more info, see our [FAQ](https://github.com/Chia-Network/chia-blockchain/wiki/FAQ#what-is-the-new-database "Longer explanation of the new database.").
+
+
+# keys
+
+## [derive](https://github.com/Chia-Network/chia-blockchain/blob/2f2593661c842b70a0e848752f12777f2df3ed18/chia/cmds/keys.py#L139)
+
+Command: `chia keys derive [OPTIONS] COMMAND [ARGS]`
+
+**Flags**
+
+`-f`, `--fingerprint` `[INTEGER]`: The fingerprint of the key you want to use.
+
+`--mnemonic-seed-filename` `[TEXT]`: The filename containing the mnemonic seed of the master key to derive from.
+
+**Notes on deriving keys**
+
+* This command will display or search for derived keys or wallet-addresses.
+* This command requires either a fingerprint or a mnemonic seed file.
+* The valid values for `COMMAND` are `child-key`, `search`, and `wallet-address`.
+* See below for details and example commands.
+
+
+### [child-key](https://github.com/Chia-Network/chia-blockchain/blob/2f2593661c842b70a0e848752f12777f2df3ed18/chia/cmds/keys.py#L271)
+
+Command: `chia keys derive child-key [OPTIONS]`
+
+**Flags**
+
+`-t`, `--type` `[farmer|pool|wallet|local|backup|singleton|pool_auth]`: Type of child key to derive.
+
+`-p`, `--derive-from-hd-path` `[TEXT]`: Derive child keys rooted from a specific HD path. Indices ending in an 'n' indicate that non-observer derivation should used at that index.
+<br/>
+Example HD path: m/12381n/8444n/2/
+
+`-i`, `--index` `[INTEGER]`: Index of the first child key to derive. (Index 0 is the first child key.)
+
+`-n`, `--count` `[INTEGER]`: Number of child keys to derive, starting at index.
+
+`-d`, `--non-observer-derivation`: Derive keys using non-observer derivation. [default: False]
+
+`-s`, `--show-private-keys`: Display derived private keys. [default: False]
+
+`--show-hd-path`: Show the HD path of the derived wallet addresses. [default: False]
+
+
+**Examples**
+
+* Show the first singleton pubkey: `chia keys derive -f <fingerprint> child-key -t singleton`
+
+* Show a pair of public and private keys derived from a mixed observer/non-observer HD path using an imported key's mnemonic seed: `chia keys derive --mnemonic-seed-filename <(chia keys generate_and_print | sed -n 2p) child-key --derive-from-hd-path 'm/12381n/8444n/2/' --show-private-keys --show-hd-path`
+
+* Generate a mnemonic seed and show the farmer pubkeys 10-14 derived from that seed: `chia keys derive --mnemonic-seed-filename <(chia keys generate_and_print | sed -n 2p) child-key -i 10 -n 5 -t farmer`
+
+
+### [search](https://github.com/Chia-Network/chia-blockchain/blob/2f2593661c842b70a0e848752f12777f2df3ed18/chia/cmds/keys.py#L162)
+
+Command: `chia keys derive search [OPTIONS] [SEARCH_TERMS]...`
+
+**Flags**
+
+`-l`, `--limit` `[INTEGER]`: Limit the number of derivations to search against. [default: 100]
+
+`-d`, `--non-observer-derivation`: Search will be performed against keys derived using non-observer derivation. [default: False]
+
+`-P`, `--show-progress`: Show search progress. [default: False]
+
+`-t`, `--search-type` `[public_key|private_key|address|all]`: Limit the search to include just the specified types. [default: address, public_key]
+
+`-p`, `--derive-from-hd-path` `[TEXT]`: Search for items derived from a specific HD path. Indices ending in an 'n' indicate that non-observer derivation should used at that index. Example HD path: m/12381n/8444n/2/
+
+**Examples**
+
+* Search for a wallet address: `chia keys derive search -t address -l 100 <xch address>`
+
+
+### [wallet-address](https://github.com/Chia-Network/chia-blockchain/blob/2f2593661c842b70a0e848752f12777f2df3ed18/chia/cmds/keys.py#L234)
+
+Command: `chia keys derive wallet-address [OPTIONS]`
+
+**Flags**
+
+`-i`, `--index` `[INTEGER]`: Index of the first wallet address to derive. Index 0 is the first wallet address.
+
+`-n`, `--count` `[INTEGER]`: Number of wallet addresses to derive, starting at index.
+
+`-x`, `--prefix` `[TEXT]`: Address prefix (xch for mainnet, txch for testnet).
+
+`-d`, `--non-observer-derivation`: Derive wallet addresses using non-observer derivation. [default: False]
+
+`--show-hd-path`: Show the HD path of the derived wallet addresses. If non-observer-derivation is specified, path indices will have an 'n' suffix. [default: False]
+
+**Examples**
+
+* Show first 10 wallet addresses:
+
+  `chia keys derive -f <fingerprint> wallet-address -i 0 -n 10 --show-hd-path`
+
+--------
 
 # Other commands (not yet documented)
 

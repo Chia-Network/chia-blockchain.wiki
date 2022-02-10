@@ -146,6 +146,75 @@ It can take a few minutes to start receiving peers and several hours to complete
 This is usually a system clock issue, which is causing the display of "Not synced", even though you are. Your clock must be set to the exact time, and cannot be more than 5 minutes off. Check your phone and your computer and ensure the time is the same.
 
 
+## What is the new database?
+
+Beginning in 1.3, Chia uses version 2 of its blockchain database. The new database is still written in SQLite, but it has undergone a series of optimizations, such as storing hashes in binary, rather than human-readable hex format. It also is more compressed than version 1. These two factors combined have resulted in an approximately 45% reduction in the size of the database, as well as a slight improvement in its performance.
+
+If you install a brand new full node in Chia 1.3 or later, version 2 of the database will be created when you run `chia init`. If you want to stick with version 1, simply run `chia init --v1-db` instead.
+
+If you were already were running a full node prior to upgrading to Chia 1.3, the upgrade will not happen automatically. The command to perform the upgrade is `chia db upgrade`. This is documented in detail in our [CLI reference](https://github.com/Chia-Network/chia-blockchain/wiki/CLI-Commands-Reference#db).
+
+You do not need to stop Chia in order to perform the upgrade. This is because the program performing the upgrade only needs to _read_ from your original database file, while your upgraded file will be written alongside it. The upgrade could take several hours, so feel free to perform it at your leisure. After the upgrade has completed, run `chia start farmer -r` to restart your farmer and switch to the new database.
+
+Note that the new database will have the same peak as version 1 at the time you _initiated_ the upgrade. Your node will still need to run a short sync to fetch the remaining blocks that had gotten added while the upgrade was being performed.
+
+Because the upgrade from version 1 to 2 of the database is time-consuming, most users will likely only perform it on one of their systems and copy the new database file to their other systems afterward. If you choose this option, be sure to either copy the file _before_ running `chia start farmer -r`, or stop Chia altogether if it is already using the new database.
+
+  >WARNING: If you copy your database file to another computer while Chia is currently using it, you'll risk corrupting it, which will necessitate a full sync from genesis.
+
+If you're interested in learning more technical details of the new database, see the first Github Pull Request that introduced the changes:
+<br/>
+https://github.com/Chia-Network/chia-blockchain/pull/9442
+
+And there were two follow-up Pull Requests with additional improvements, along with some benchmarks.
+<br/>
+https://github.com/Chia-Network/chia-blockchain/pull/9454
+<br/>
+https://github.com/Chia-Network/chia-blockchain/pull/9455
+
+Finally, here is the Pull Request that added the upgrade functionality:
+<br/>
+https://github.com/Chia-Network/chia-blockchain/pull/9613
+
+
+## What is the difference between Wallet Mode and Farming Mode?
+
+When you load Chia's client GUI for the first time, you'll be asked to choose whether to run in Wallet Mode or Farming Mode. Here are the main features of each mode:
+
+Wallet Mode:
+* This mode runs a Chia wallet, but not a full node.
+* The wallet will sync by connecting to external peers.
+* You'll be able to send and receive Chia and/or CATs.
+* Farming will be disabled.
+
+Farming Mode:
+* This mode runs a full node, so farming will be enabled.
+* The wallet will also sync by connecting to external peers, unless specific conditions are met (see below).
+* You'll be able to send and receive Chia and/or CATs, just as while running in Wallet Mode.
+
+To switch between Wallet Mode and Farming Mode, click the gear icon on the upper-right side of your client. The settings menu will appear. Click the desired mode.
+
+Note that in both modes, the light wallet protocol is always used. This protocol will sync your wallet by only downloading information from a subset of the blocks. The more transactions your wallet has had, the longer this process will require.
+
+The following are situations when your wallet will NOT connect to external peers:
+* `Sync_to_untrusted_peers = false` is set in config.yaml, under `wallet:`.
+* Your wallet is connected to a trusted node (typically this is your local host) AND that node is fully synced.
+
+For example, let's say you're running Chia for the first time and you have not modified `Sync_to_untrusted_peers`. Here is one potential workflow:
+1. Start the GUI and select Wallet Mode.
+2. Your wallet will sync by downloading relevant information from external peers.
+3. Change to Farmer Mode. Your full node will be started. Your wallet will continue to download relevant information from external peers.
+4. After your full node has synced, your wallet will automatically connect to your full node in order to stay synced. It will terminate its connections with external peers.
+5. Change to Wallet Mode. Your full node will continue to run in the background, and your wallet will remain connected to your full node in order to stay synced.
+6. Stop and restart Chia. You will return to Wallet Mode, and your full node will no longer be running. Your Chia client is now in state 2.
+
+Depending on how you are using your Chia client, we recommend the following:
+* Casual users who are not farming or running a business such as a DEX can use Wallet Mode.
+* Farmers need to run in Farming Mode.
+* Anyone running a business, as well as anyone who frequently trades XCH or CATs, should do one of the following:
+  * Run in Farming Mode. Only transact when your node is fully synced.
+  * Set `Sync_to_untrusted_peers = false`. Run in either Wallet Mode or Farming Mode.
+
 # Farming
 
 ## How do I tell if I'm farming correctly?

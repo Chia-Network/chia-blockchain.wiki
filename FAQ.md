@@ -298,6 +298,7 @@ Once you’ve created the offer, you’ll need to find someone who will take the
 * [HashGreen](https://hash.green/dex) - a decentralized exchange (DEX) that has been built upon Chia’s Offers
 * [Offerbin](http://offerbin.io) - an open marketplace for Chia Offers
 * [Keybase - chia_offers](https://keybase.io/team/chia_offers) - #offers-trading channel is a forum where Chia Offers can be posted and accepted
+* [Offerpool.io](https://offerpool.io/) - an open-sourced, decentralized offers database built on top of OrbitDB and IPFS
 
 ## Why am I seeing the following error when trying to share an offer to Keybase: “Failed to upload offer to Keybase:...”?
 

@@ -236,6 +236,30 @@ Visit [chia.net/buy-xch](http://chia.net/buy-xch) for instructions on buying Chi
 
 There are also several exchanges that offer XCH. You can see a list of exchanges supporting XCH [here](https://chialinks.com/exchanges/). This list is for informational purposes only. It is up to the reader to do their own research on the best exchange for their needs.
 
+## I was running the light wallet beta app and I upgraded to the latest beta and my offer history disappeared. How do I get that back?
+
+If you were running the light wallet beta app (v1.2.11 dev 265) and you’ve upgraded to the latest beta (v1.2.12+), you can get your offer history and your CAT wallets back by following these instructions:
+
+1. Close the Chia app
+2. Check the following directory: `~/.chia/mainnet/wallet/db` if it's not empty, then be sure to delete all the .sqlite files that match the key (e.g., `blockchain_wallet_v2_mainnet_1123456789.sqlite`)
+3. copy the file(s) from `~/.chia/standalone_wallet/wallet/db/blockchain_wallet_v1_mainnet_123456789.sqlite_new` to `~/.chia/mainnet/wallet/db`
+4. rename the file `~/.chia/mainnet/wallet/db/blockchain_wallet_v1_mainnet_123456789.sqlite_new` to `blockchain_wallet_v2_mainnet_123456789.sqlite`
+5. launch the Chia app
+
+## Why does the wallet tab tell me that it’s synced, but when I look at the full node tab, it still shows that I’m syncing?
+
+This is because of the newly integrated light wallet client sync. The wallet will sync through the light wallet sync while the full node syncs up in the background. Once the full node is synced up, then the wallet will sync primarily through the local trusted full node.
+
+## I lost my offer history, and I have open offers. How do I cancel those offers since I can’t access the open offers through the wallet?
+
+If you’ve lost your offer history and want to cancel those offers but can’t access them, then the only way to cancel the offer would be to send yourself a transaction with the CAT tokens that were part of the offer.
+
+## Why don’t new CAT tokens automatically show up in my wallet anymore?
+
+The wallet no longer automatically adds unknown CATs wallets for CATs that may have been airdropped to your wallet. This is to help ensure that syncing doesn’t slow down with all the additional CATs that could suddenly show up. It is recommended that you use a tail database to look up and add. We understand that this will add some extra work to know which CATs to add wallets for and set them up manually. We do hope to improve upon this experience Soon™
+
+
+
 
 # Offers
 

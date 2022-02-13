@@ -335,6 +335,12 @@ The wallet no longer automatically adds unknown CATs wallets for CATs that may h
 
 This is the way our tools work today. Just make sure when you submit feedback or an issue in Github to use the app version (1.2.12 dev269) when reporting it so we know exactly which version you're running.
 
+## Why is my balance incorrect in the 1.3 beta wallet?
+
+One reason for an incorrect balance is that you have used more observer addresses than your wallet is looking at. By default, this number is 100. If your balance is incorrect, the following might fix it:
+- Edit config.yaml. This file is located in `~/.chia/mainnet/config` on Linux and MacOS, and `C:\Users\<username>\.chia\mainnet\config` on Windows.
+- Set the value of `initial_num_public_keys` to `500`. It is set to `100` by default. (Ignore `initial_num_public_keys_new_wallet` as this has been deprecated and will be removed in a future release.)
+- Restart Chia.
 
 # Offers
 

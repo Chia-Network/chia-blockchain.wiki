@@ -287,6 +287,7 @@ Command: `chia db upgrade [add flags and parameters]`
 * This will upgrade your database from version 1 to version 2, which is around 45% smaller and slightly faster.
 * The upgrade could take several hours to complete. Use at your own leisure.
 * You do not need to stop your Chia node while performing the upgrade.
+* The new database file will be written to the same folder as the original. As of early 2022, around 30 GB of free space is required to perform the upgrade. If you do not have sufficient space, use the `--output` and `--no-update-config` flags to create the new database elsewhere and to not use the new file yet. After the version 2 file has been created, you can stop Chia and move/delete your version 1 file, which will free up enough space to move your version 2 file to the original folder. Finally, update the references in config.yaml to point to your version 2 file.
 * After the upgrade has completed, run `chia start farmer -r`. This will restart your farmer, and begin using your new database. Note that it will have the same peak as version 1 at the time you _initiated_ the upgrade. Your node will still need to run a short sync to fetch the remaining blocks that had gotten added while the upgrade was being performed.
 * For more info, see our [FAQ](https://github.com/Chia-Network/chia-blockchain/wiki/FAQ#what-is-the-new-database "Longer explanation of the new database.").
 

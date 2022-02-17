@@ -60,7 +60,7 @@ Once in root directory (`~/.chia/mainnet`), you can run `mkdir db` and `cd db` o
 ## Step 5. Download the Official Testnet DB (optional)
 This step is optional, but it will speed up syncing with the testnet
 
-For Linux users `wget https://download-chia-net.s3-us-west-2.amazonaws.com/testnet10/blockchain_v1_testnet10.sqlite` while in the directory. Windows users can download it from [https://downloads.chia.net/testnet10/](https://downloads.chia.net/testnet10/) and move it to the db folder you created in step 4.
+For Linux users `wget https://download.chia.net/testnet10/blockchain_v1_testnet10.sqlite` while in the directory. Windows users can download it from [https://downloads.chia.net/testnet10/](https://downloads.chia.net/testnet10/) and move it to the db folder you created in step 4.
 ## Step 6. Starting Your Node and Getting Peers
 To start your node, run `chia start farmer` and wait for it to start. Once your node has started, you can connect to Chia's testnet node by using `chia show -a testnet10-node.chia.net:58444`. You can use `chia show -s` to check your sync status, and once fully synced you can run `chia wallet show` to see your wallet. `chia wallet get_address` will give you your testnet wallet address, which will differentiate itself from your mainnet wallet by beginning with `txch` instead of `xch`.
 ## Step 7. (Optional) Getting funds

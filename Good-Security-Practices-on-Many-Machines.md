@@ -24,6 +24,11 @@ One way to not get your wallet hacked is to not have it accessible to the intern
 > Your reward address for chia rewards should be a separate key as well, kept in an offline machine. You can generate an address on a different computer, and put this address in the config.yaml (farmer.xch_target_address and pool.xch_target_address), so if your farming machine gets hacked, you don't lose past rewards. ([Source](https://github.com/Chia-Network/chia-blockchain/discussions/1116#discussioncomment-420398))
 
 ## How to Find Your Keys
-_Use the following command in a safe place. Your private and public keys will be visible._
+**ONLY VIEW YOUR KEYS IN A SAFE PLACE AND MAKE SURE NO ONE CAN SEE YOUR SCREEN.**
 
-You'll need to [use the CLI](https://github.com/Chia-Network/chia-blockchain/wiki/CLI-Commands-Reference). Use this command to list all your keys: `chia keys show`
+### Using CLI
+
+`chia keys show`
+
+### Using the GUI
+Click on the _Logout_ icon at the top right. You will see your wallets listed. Click on the eye icon.

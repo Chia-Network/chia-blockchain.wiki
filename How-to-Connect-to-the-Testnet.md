@@ -53,8 +53,8 @@ wallet:
 ...
 ```
 Once those replacements have been made, search the `config.yaml` file for all instances of the `selected_network` parameter, which should all show a value of `mainnet` (or potentially a different testnet). Change all `selected_network` parameters to show a value of `testnet10`. Save the file. If you have previously run `chia start` for this installation, at this point run `chia stop all -d` to ensure that no mainnet processes are still running.
-## Step 3a. Run `chia configure --testnet true` 
-If you are running a version of Chia greater than 1.2.11, do not perform the actions in `Step 3` above, and instead run `chia configure --testnet true`, as this command will make your client automatically select and configure itself for the currently-active testnet. If you have previously run `chia start` for this installation, at this point run `chia stop all -d` to ensure that no mainnet processes are still running.
+### Step 3a. Run `chia configure --testnet true` 
+**If you are running a version of Chia greater than 1.2.11**, do not perform the actions in `Step 3` above, and instead run `chia configure --testnet true`, as this command will make your client automatically select and configure itself for the currently-active testnet. If you have previously run `chia start` for this installation, at this point run `chia stop all -d` to ensure that no mainnet processes are still running.
 ## Step 4. Create a directory named `db` in the Chia root directory.
 Once in root directory (`~/.chia/mainnet`), you can run `mkdir db` and `cd db` on Linux or if using the Windows/macOS GUI you can create the folder as normal.
 ## Step 5. Download the Official Testnet DB (optional)

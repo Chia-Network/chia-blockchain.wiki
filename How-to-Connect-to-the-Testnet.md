@@ -55,12 +55,17 @@ wallet:
 Once those replacements have been made, search the `config.yaml` file for all instances of the `selected_network` parameter, which should all show a value of `mainnet` (or potentially a different testnet). Change all `selected_network` parameters to show a value of `testnet10`. Save the file. If you have previously run `chia start` for this installation, at this point run `chia stop all -d` to ensure that no mainnet processes are still running.
 ### Step 3a. Run `chia configure --testnet true` 
 **If you are running a version of Chia greater than 1.2.11**, do not perform the actions in `Step 3` above, and instead run `chia configure --testnet true`, as this command will make your client automatically select and configure itself for the currently-active testnet. If you have previously run `chia start` for this installation, at this point run `chia stop all -d` to ensure that no mainnet processes are still running.
+
 ## Step 4. Create a directory named `db` in the Chia root directory.
 Once in root directory (`~/.chia/mainnet`), you can run `mkdir db` and `cd db` on Linux or if using the Windows/macOS GUI you can create the folder as normal.
+
 ## Step 5. Download the Official Testnet DB (optional)
 This step is optional, but it will speed up syncing with the testnet
 
-For Linux users `wget https://download.chia.net/testnet10/blockchain_v1_testnet10.sqlite` while in the directory. Windows users can download it from [https://downloads.chia.net/testnet10/](https://downloads.chia.net/testnet10/) and move it to the db folder you created in step 4.
+For Linux users `wget https://download.chia.net/testnet10/blockchain_v1_testnet10.sqlite.gz` while in the directory. Windows users can download it from [https://downloads.chia.net/testnet10/](https://downloads.chia.net/testnet10/) and move it to the db folder you created in step 4. 
+
+Make sure to unzip the database before continuing to the next step.
+
 ## Step 6. Starting Your Node and Getting Peers
 To start your node, run `chia start farmer` and wait for it to start. Once your node has started, you can connect to Chia's testnet node by using `chia show -a testnet10-node.chia.net:58444`. You can use `chia show -s` to check your sync status, and once fully synced you can run `chia wallet show` to see your wallet. `chia wallet get_address` will give you your testnet wallet address, which will differentiate itself from your mainnet wallet by beginning with `txch` instead of `xch`.
 ## Step 7. (Optional) Getting funds

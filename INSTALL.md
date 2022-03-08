@@ -79,23 +79,20 @@ See [install from source](#install-from-source) for detailed instruction.
 
 ### Install from binary wheels
 ```bash
-curl -sL https://rpm.nodesource.com/setup_10.x | sudo bash -
-sudo yum install -y nodejs
-
 python3.7 -m venv venv
 ln -s venv/bin/activate
 . ./activate
 pip install --upgrade pip
-pip install -i https://hosted.chia.net/simple/ miniupnpc==2.1 setproctitle==1.1.10
+pip install -i https://hosted.chia.net/simple/ miniupnpc==2.1
 
-pip install chia-blockchain==1.2.1
+pip install chia-blockchain==1.3.0
 
 ```
 
 Or, combining the last two steps into one, try
 
 ```
-pip install --extra-index-url https://hosted.chia.net/simple/ chia-blockchain==1.2.1 miniupnpc==2.1
+pip install --extra-index-url https://hosted.chia.net/simple/ chia-blockchain==1.3.0 miniupnpc==2.1
 ```
 
 # WSL2
@@ -161,16 +158,13 @@ See [install from source](#install-from-source) for detailed instruction.
 ### Install from binary package
 ```bash
 # Install chia-blockchain as a binary package
-curl -sL https://rpm.nodesource.com/setup_10.x | sudo bash -
-sudo yum install -y nodejs
-
 python3.7 -m venv venv
 ln -s venv/bin/activate
 . ./activate
 pip install --upgrade pip
-pip install -i https://download.chia.net/simple/ miniupnpc==2.1 setproctitle==1.1.10
+pip install -i https://download.chia.net/simple/ miniupnpc==2.1
 
-pip install chia-blockchain==1.2.1
+pip install chia-blockchain==1.3.0
 ```
 
 

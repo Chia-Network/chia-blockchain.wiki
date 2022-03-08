@@ -6,8 +6,8 @@ Official installer links can be found on [chia.net/download](https://www.chia.ne
 To install the chia-blockchain, follow the instructions according to your operating system.
 After installing, follow the remaining instructions in the [Quick Start Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Quick-Start-Guide) to run the software. You should read the [release notes](https://github.com/Chia-Network/chia-blockchain/releases) and the wiki/repository [FAQ](https://github.com/Chia-Network/chia-blockchain/wiki/FAQ).
 
-| Jump to: | [Windows](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#Windows) |[MacOS](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#MacOS) | [Ubuntu](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#ubuntudebian) | [CentOS / Red Hat](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#centosred-hatfedora) | [WSL2](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#WSL2) | [Amazon Linux 2](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#amazon-linux-2) | [Other platforms](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#other-install-methods-and-environments) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Jump to: | [Windows](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#Windows) |[MacOS](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#MacOS) | [Ubuntu](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#ubuntudebian) | [CentOS / Red Hat](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#centosred-hatfedora) | [WSL2](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#WSL2) | [Amazon Linux 2](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#amazon-linux-2) | [Other platforms](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#other-install-methods-and-environments) | [Install from source](./#install-from-source) |[Update from source](./#updateupgrade)|
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
  
 All keys and plots from version prior to Beta 8 (released July 16, 2020) are deprecated and can be deleted. Plots from both Beta 8 and newer should work on mainnet. 
 
@@ -47,89 +47,16 @@ When the installer first runs it will import or create multiple keys and add the
 
 You can now proceed to the [Quick Start Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Quick-Start-Guide)
 
-To build a development version, make sure [brew](https://brew.sh/) is available before starting the setup and that python 3.7 or newer is installed.
-```bash
-git clone https://github.com/Chia-Network/chia-blockchain.git -b latest
-cd chia-blockchain
-
-sh install.sh
-. ./activate
-
-sh install-gui.sh
-
-cd chia-blockchain-gui
-npm run electron &
-```
+### Install from source - macOS
+To build a development version, make sure [brew](https://brew.sh/) is available before starting the setup and that python 3.7 or newer is installed.  
+See [install from source](#install-from-source) for detailed instruction.
 
 # Ubuntu/Debian
 
 We have a [GUI installer](https://download.chia.net/latest/x86_64-Ubuntu-gui) (x86_64) for Ubuntu 18.04 Desktop and newer and Debian Buster w GUI and newer. There is also a [GUI installer for ARM64](https://download.chia.net/latest/ARM64-Ubuntu-gui) Ubuntu and Debian/Raspberry Pi OS 64. Binary CLI tools can be found in `/usr/lib/chia-blockchain/resources/app.asar.unpacked/daemon/`
 
-## Install - Ubuntu
-
-Follow below install instructions for Ubuntu 20.04 LTS. If you are installing on Ubuntu 18.04 LTS you should use Python 3.7 instead: `sudo apt-get install python3.7-venv python3.7-distutils python3.7-dev git lsb-release -y`
-```bash
-sudo apt-get update
-sudo apt-get upgrade -y
-
-# Install Git
-sudo apt install git -y
-
-# Checkout the source and install
-git clone https://github.com/Chia-Network/chia-blockchain.git -b latest --recurse-submodules
-cd chia-blockchain
-
-sh install.sh
-
-. ./activate
-
-***NOTE: As of December 2021, we are aware of issues with the install UI script for the current version, please download an installer instead at chia.net/download***
-# The GUI requires you have Ubuntu Desktop or a similar windowing system installed.
-# You can not install and run the GUI as root
-
-sh install-gui.sh
-
-cd chia-blockchain-gui
-npm run electron &
-```
-
-## Update/Upgrade - Ubuntu
-
-To Update/Upgrade from the previous version
-```bash
-cd chia-blockchain
-. ./activate
-chia stop -d all
-deactivate
-git fetch
-git checkout latest
-git reset --hard FETCH_HEAD --recurse-submodules
-
-# If you get RELEASE.dev0 then delete the package-lock.json in chia-blockchain-gui and install.sh again
-
-git status
-
-# git status should say "nothing to commit, working tree clean", 
-# if you have uncommitted changes, RELEASE.dev0 will be reported.
-
-sh install.sh
-
-. ./activate
-
-chia init
-
-# The GUI requires you have Ubuntu Desktop or a similar windowing system installed.
-# You can not install and run the GUI as root
-cd chia-blockchain-gui
-git fetch
-cd ..
-chmod +x ./install-gui.sh
-./install-gui.sh
-
-cd chia-blockchain-gui
-npm run electron &
-
-```
+### Install from source - Ubuntu
+See [install from source](#install-from-source) for detailed instruction.
 
 ### Troubleshooting
 
@@ -144,40 +71,11 @@ If all else fails, rebooting the machine and restarting the chia daemon/processe
 
 We have a [GUI installer](https://download.chia.net/latest/x86_64-Redhat-gui) for RH/CentOS 8.0 and Fedora 28 and newer.
 
+### Install from source - CentOS/Red Hat/Fedora
+See [install from source](#install-from-source) for detailed instruction.
+
+### Install from binary wheels
 ```bash
-sudo yum install epel-release -y
-sudo yum update -y
-
-# Compiling python 3.7 is generally required on CentOS 7.7 and newer
-sudo yum install gcc openssl-devel bzip2-devel zlib-devel libffi libffi-devel -y
-sudo yum install libsqlite3x-devel -y
-# possible that on some RHEL based you also need to install
-sudo yum groupinstall "Development Tools" -y
-sudo yum install python3-devel gmp-devel  boost-devel libsodium-devel -y
-
-sudo yum install wget -y
-sudo wget https://www.python.org/ftp/python/3.7.7/Python-3.7.7.tgz
-sudo tar -zxvf Python-3.7.7.tgz ; cd Python-3.7.7
-./configure --enable-optimizations; sudo make -j$(nproc) altinstall; cd ..
-
-# Download and install the source version
-git clone https://github.com/Chia-Network/chia-blockchain.git -b latest
-cd chia-blockchain
-
-sh install.sh
-. ./activate
-
-
-# ***NOTE: As of December 2021, we are aware of issues with the install UI script for the current version, please download an installer instead at chia.net/downloads***
-# The GUI requires a windowing system to be installed.
-# You can not install and run the GUI as root
-
-sh install-gui.sh
-cd chia-blockchain-gui
-npm run build
-npm run electron
-
-# Or install from binary wheels
 curl -sL https://rpm.nodesource.com/setup_10.x | sudo bash -
 sudo yum install -y nodejs
 
@@ -224,19 +122,9 @@ You will be prompted to reboot.
 ## Installing a new WSL2 instance:
 Install Ubuntu 20.04 LTS from the Microsoft Store and run it and complete its initial install steps. You now have a linux bash shell environment that can run linux native software on Windows.
 
-Then follow the steps below which are the same as the usual Ubuntu instructions above with a target of Python 3.8.
-```bash
-sudo apt-get update
-sudo apt-get upgrade -y
+### Install from source - WSL2
+See [install from source](#install-from-source) for detailed instruction.
 
-git clone https://github.com/Chia-Network/chia-blockchain.git -b latest
-cd chia-blockchain
-
-sh install.sh
-
-. ./activate
-
-```
 Running a standalone Windows wallet gui is deprecated but may return in later versions. You can run the Windows version and share keys. You can also plot in WSL2 and migrate the plots to a Windows farmed plot directory.
 
 ## Increasing the WSL Maximum Storage Capacity
@@ -264,20 +152,12 @@ For maximum speed, `-t` and `-2` should be inside the WSL2 filesystem. Something
 
 
 # Amazon Linux 2
+### Install from source - Amazon Linux 2
+See [install from source](#install-from-source) for detailed instruction.
 
+### Install from binary package
 ```bash
-sudo yum update -y
-sudo yum install python3 git -y
-
-git clone https://github.com/Chia-Network/chia-blockchain.git -b latest
-cd chia-blockchain
-
-sh install.sh
-
-. ./activate
-
-
-# Or install chia-blockchain as a binary package
+# Install chia-blockchain as a binary package
 curl -sL https://rpm.nodesource.com/setup_10.x | sudo bash -
 sudo yum install -y nodejs
 
@@ -289,6 +169,7 @@ pip install -i https://download.chia.net/simple/ miniupnpc==2.1 setproctitle==1.
 
 pip install chia-blockchain==1.2.1
 ```
+
 
 # Other install methods and environments
 * [Raspberry Pi 4](https://github.com/Chia-Network/chia-blockchain/wiki/Raspberry-Pi)
@@ -333,6 +214,64 @@ Before you use chia-blockchain in future, you must "enter" your virtual environm
 ```bash
 source venv/bin/activate
 chia -h
+```
+
+
+# Install from source
+\*This instruction is for MacOS, Ubuntu, CentOS, RedHat, WSL2, Amazon Linux 2 and possibly *NIX like OSes.
+```bash
+# Prerequisite: git 
+
+git clone https://github.com/Chia-Network/chia-blockchain.git -b latest
+cd chia-blockchain
+
+# This installs compatible Python modules
+sh install.sh
+. ./activate
+
+# If you want to debug/develop GUI app, try to install from source
+# This installs supported version NodeJS/npm and npm dependencies.
+sh install-gui.sh
+
+# To open GUI app, run the following command
+bash start-gui.sh
+```
+
+# Update from source
+\*This instruction is for MacOS, Ubuntu, CentOS, RedHat, WSL2, Amazon Linux 2 and possibly *NIX like OSes.  
+To Update/Upgrade from the previous version
+```bash
+cd chia-blockchain
+. ./activate
+chia stop -d all
+deactivate
+git fetch
+git checkout latest
+git reset --hard FETCH_HEAD --recurse-submodules
+
+# If you get RELEASE.dev0 then delete the package-lock.json in chia-blockchain-gui and install.sh again
+
+git status
+
+# git status should say "nothing to commit, working tree clean", 
+# if you have uncommitted changes, RELEASE.dev0 will be reported.
+
+sh install.sh
+
+. ./activate
+
+chia init
+
+# The GUI requires you have windowing system installed.
+# You can not install and run the GUI as root
+cd chia-blockchain-gui
+git fetch
+cd ..
+chmod +x ./install-gui.sh
+./install-gui.sh
+
+# Run the GUI app
+bash start-gui.sh
 ```
 
 

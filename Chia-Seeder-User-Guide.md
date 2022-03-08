@@ -82,7 +82,7 @@ will run both a crawler and a DNS server.
 Alternatively,
 ```
 $ . ./activate
-$ chia_seeder start crawler
+$ chia start crawler
 ```
 gives you the option to merely crawl the network so as to get a list of the connectable nodes, without having to set up a DNS server.
 

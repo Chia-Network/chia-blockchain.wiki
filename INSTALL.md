@@ -83,16 +83,7 @@ python3.7 -m venv venv
 ln -s venv/bin/activate
 . ./activate
 pip install --upgrade pip
-pip install -i https://hosted.chia.net/simple/ miniupnpc==2.1
-
-pip install chia-blockchain==1.3.0
-
-```
-
-Or, combining the last two steps into one, try
-
-```
-pip install --extra-index-url https://hosted.chia.net/simple/ chia-blockchain==1.3.0 miniupnpc==2.1
+pip install --extra-index-url https://pypi.chia.net/simple/ chia-blockchain==1.3.0 miniupnpc==2.1
 ```
 
 # WSL2
@@ -162,9 +153,8 @@ python3.7 -m venv venv
 ln -s venv/bin/activate
 . ./activate
 pip install --upgrade pip
-pip install -i https://download.chia.net/simple/ miniupnpc==2.1
 
-pip install chia-blockchain==1.3.0
+pip install --extra-index-url https://pypi.chia.net/simple/ chia-blockchain==1.3.0 miniupnpc==2.1
 ```
 
 

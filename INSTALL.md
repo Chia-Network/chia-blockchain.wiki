@@ -9,7 +9,7 @@ After installing, follow the remaining instructions in the [Quick Start Guide](h
 | Jump to: | [Windows](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#Windows) |[MacOS](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#MacOS) | [Ubuntu](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#ubuntudebian) | [CentOS / Red Hat](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#centosred-hatfedora) | [WSL2](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#WSL2) | [Amazon Linux 2](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#amazon-linux-2) | [Other platforms](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#other-install-methods-and-environments) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
-| [Install from source](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#install-from-source) |[Update from source](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#updateupgrade)|
+| [Install from source](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#install-from-source) |[Update from source](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#update-from-source)|
 | :---: | :---: |
 
 All keys and plots from version prior to Beta 8 (released July 16, 2020) are deprecated and can be deleted. Plots from both Beta 8 and newer should work on mainnet. 

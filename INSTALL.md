@@ -187,13 +187,13 @@ Wheels can be in source or binary format. Binary wheels are specific to an opera
 Chia hosts some binary wheels that are not available from [PyPI](https://pypi.org/). This step is optional, but it may succeed where building from source can take a while or fail in hard-to-debug ways. If wheels are not available for your system, this step will fail. But you can try it anyway.
 
 ```bash
-pip install -i https://hosted.chia.net/simple/ miniupnpc==2.1 setproctitle==1.1.10
+pip install -i https://pypi.chia.net/simple/ miniupnpc==2.1 zstd
 ```
 
 Install chia-blockchain.
 
 ```bash
-pip install chia-blockchain==1.2.1
+pip install chia-blockchain==1.3.0
 ```
 
 Before you use chia-blockchain in future, you must "enter" your virtual environment.

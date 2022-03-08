@@ -1,7 +1,7 @@
 # Chia Seeder
 ![Alt text](https://www.chia.net/img/chia_logo.svg)
 
-The Chia Seeder is a tool to keep track of the most reliable nodes on the Chia network. Each instance of the Chia Seeder maintains its own separate list of IP addresses of these nodes.
+The Chia Seeder & Crawler is a tool to keep track of the most reliable nodes on the Chia network. Each instance of the Chia Seeder maintains its own separate list of IP addresses of these nodes.
 
 It does so by crawling through the network, periodically revisiting known nodes from its list. If a node is either no longer available, or has exhibited untoward behavior, the Chia Seeder instance removes that node from its list.
 
@@ -36,9 +36,9 @@ In keeping with all the previous recommendations, a reachable email address must
 ```
 $ sh install.sh
 $ . ./activate
-$ chia_seeder init
+$ chia init
 ```
-You most certainly will want to specify your own configuration of a domain name server. Do so by editing the config file located at `~/.chia/mainnet/config/config.yaml`, or by running `chia_seeder configure`. Please refer to the relevant section below for more details, or enter `$ chia_seeder configure --help`.
+You most certainly will want to specify your own configuration of a domain name server. Do so by editing the config file located at `~/.chia/mainnet/config/config.yaml`, or by running `chia configure`. Please refer to the relevant section below for more details, or enter `$ chia configure --help`.
 
 ## Special instructions on Ubuntu
 
@@ -76,7 +76,7 @@ For another example on how to set-up "A" and "NS" records for your domain using 
 
 ```
 $ . ./activate
-$ chia_seeder start all
+$ chia start seeder crawler
 ```
 will run both a crawler and a DNS server.
 Alternatively,
@@ -90,5 +90,5 @@ gives you the option to merely crawl the network so as to get a list of the conn
 
 ```
 $ . ./activate
-$ chia_seeder stop all
+$ chia stop -d all
 ```

@@ -62,7 +62,7 @@ Once in root directory (`~/.chia/mainnet`), you can run `mkdir db` and `cd db` o
 ## Step 5. Download the Official Testnet DB (optional)
 This step is optional, but it will speed up syncing with the testnet
 
-For Linux users `wget https://download.chia.net/testnet10/blockchain_v1_testnet10.sqlite.gz` while in the directory. Windows users can download it from [https://downloads.chia.net/testnet10/](https://downloads.chia.net/testnet10/) and move it to the db folder you created in step 4. 
+For Linux users `wget https://databases.chia.net/file/chia-public-databases/blockchain_v2_testnet10.sqlite.gz` while in the directory (a v1 DB is also available, but no longer updated). Windows users can download it from [https://downloads.chia.net/testnet10/](https://downloads.chia.net/testnet10/) and move it to the db folder you created in step 4. 
 
 Make sure to unzip the database before continuing to the next step.
 

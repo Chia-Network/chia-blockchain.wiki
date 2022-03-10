@@ -33,6 +33,13 @@ The file structure for Linux, macOS, and Windows versions of Chia are similar.
 * Chia logs:  `C:\Users\%USERNAME%\.chia\mainnet\log\`
 
 # Logs
+
+## CLI
+
+You can use the CLI command `chia configure --set-log-level INFO` to set your log level to the useful INFO setting. Be sure to restart Chia after making settings changes.
+
+## Config File
+
 In `config.yaml` you can set the level of detail for your logs. 
 
 Look for this section in `config.yaml`. It’s useful to change the logger setting `log_level` from `WARNING` to `INFO` to get the detail needed to troubleshoot.

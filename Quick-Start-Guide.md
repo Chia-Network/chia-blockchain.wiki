@@ -76,6 +76,12 @@ chia keys generate
 ### Run a full node + farmer + harvester + wallet
 To run a full node on port 8444, and connect to the mainnet, run the following command. Logs are usually at ~/.chia/mainnet/logs/debug.log or ~\.chia\mainnet\logs\debug.log on Windows
 
+Headless:
+```bash
+chia start farmer
+```
+
+GUI:
 ```bash
 sh install-gui.sh
 cd chia-blockchain-gui
@@ -90,7 +96,6 @@ You can use the command line tools and change the working directories and output
 chia plots create -k 32 -n 2
 chia plots check -n 30
 ```
-Note that in the dev build the commands are `chia plots create` and `chia plots check`.
 
 # Run a timelord
 

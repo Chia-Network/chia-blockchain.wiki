@@ -238,8 +238,7 @@ Node ID: 01def81242bfb7ff9d60f1c3fa272a240c2c913c0ad0cab8179c01274634a7c3cb9
 * Inside the `wallet:` section, you should see `trusted_peers:`. Add a new line with the value of `Node ID`, like this:
 ```
 trusted_peers:
-    trusted_node_1: config/ssl/full_node/public_full_node.crt
-    <Node ID>: <Node ID>
+    01def81242bfb7ff9d60f1c3fa272a240c2c913c0ad0cab8179c01274634a7c3cb9: 01def81242bfb7ff9d60f1c3fa272a240c2c913c0ad0cab8179c01274634a7c3cb9
 ```
 Finally, restart Chia to pick up the changes.
 

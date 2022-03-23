@@ -217,6 +217,33 @@ Depending on how you are using your Chia client, we recommend the following:
   * Run in Farming Mode. Only transact when your node is fully synced.
   * Set `connect_to_unknown_peers = false`. Run in either Wallet Mode or Farming Mode.
 
+## What are trusted peers and how do I add them?
+
+There are two types of peer nodes -- trusted/known and untrusted/unknown. By default, your local node is your only trusted node. It is possible to add other nodes to the trusted list, for example if you personally run more than one full node. Why would you want to do this?
+
+The light wallet protocol has two techniques to sync:
+  1. If you have access to at least one trusted node that is fully synced, then your wallet will sync by downloading blocks only from your trusted node(s)
+  2. Otherwise, your wallet will sync by connecting to, and downloading from, multiple untrusted nodes, and verifying that the information downloaded from each node is the same
+
+Typically, it is much faster to sync a wallet by connecting to a trusted node. Therefore, if you have access to a synced node that you trust, you may want to add that node to your trusted peers list. We recommend that you only add your own full nodes to this list.
+
+* First, you'll need your trusted node's ID. From your trusted node, run `chia show -s`. Copy the value of `Node ID`, which will appear near the beginning of the output:
+```bash
+~$chia show -s
+Network: mainnet    Port: 8444   Rpc Port: 8555
+Node ID: 01def81242bfb7ff9d60f1c3fa272a240c2c913c0ad0cab8179c01274634a7c3cb9
+```
+* Next, edit config.yaml. This file is located in `~/.chia/mainnet/config` on Linux and MacOS, and `C:\Users\<username>\.chia\mainnet\config` on Windows.
+
+* Inside the `wallet:` section, you should see `trusted_peers:`. Add a new line with the value of `Node ID`, like this:
+```
+trusted_peers:
+    trusted_node_1: config/ssl/full_node/public_full_node.crt
+    <Node ID>: <Node ID>
+```
+Finally, restart Chia to pick up the changes.
+
+
 # Farming
 
 ## How do I tell if I'm farming correctly?

@@ -199,10 +199,10 @@ To switch between Wallet Mode and Farming Mode, click the gear icon on the upper
 Note that in both modes, the light wallet protocol is always used. This protocol will sync your wallet by only downloading information from a subset of the blocks. The more transactions your wallet has had, the longer this process will require.
 
 The following are situations when your wallet will NOT connect to external peers:
-* `Sync_to_untrusted_peers = false` is set in config.yaml, under `wallet:`.
+* `connect_to_unknown_peers = false` is set in config.yaml, under `wallet:`.
 * Your wallet is connected to a trusted node (typically this is your local host) AND that node is fully synced.
 
-For example, let's say you're running Chia for the first time and you have not modified `Sync_to_untrusted_peers`. Here is one potential workflow:
+For example, let's say you're running Chia for the first time and you have not modified `connect_to_unknown_peers`. Here is one potential workflow:
 1. Start the GUI and select Wallet Mode.
 2. Your wallet will sync by downloading relevant information from external peers.
 3. Change to Farmer Mode. Your full node will be started. Your wallet will continue to download relevant information from external peers.
@@ -215,7 +215,7 @@ Depending on how you are using your Chia client, we recommend the following:
 * Farmers need to run in Farming Mode.
 * Anyone running a business, as well as anyone who frequently trades XCH or CATs, should do one of the following:
   * Run in Farming Mode. Only transact when your node is fully synced.
-  * Set `Sync_to_untrusted_peers = false`. Run in either Wallet Mode or Farming Mode.
+  * Set `connect_to_unknown_peers = false`. Run in either Wallet Mode or Farming Mode.
 
 # Farming
 

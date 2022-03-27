@@ -217,7 +217,7 @@ Depending on how you are using your Chia client, we recommend the following:
   * Run in Farming Mode. Only transact when your node is fully synced.
   * Set `connect_to_unknown_peers = false`. Run in either Wallet Mode or Farming Mode.
 
-## What are trusted nodes and how do I add them?
+## What are trusted peers and how do I add them?
 
 There are two types of peer nodes -- trusted/known and untrusted/unknown. By default, your local node is your only trusted node. It is possible to add other nodes to the trusted list, for example if you personally run more than one full node. One reason to add a trusted node is to speed up the sync time of your light wallet.
 
@@ -238,14 +238,14 @@ Typically, it is much faster to sync a wallet by connecting to a trusted node. T
 ```bash
 ~$chia show -s
 Network: mainnet    Port: 8444   Rpc Port: 8555
-Node ID: 01def81242bfb7ff9d60f1c3fa272a240c2c913c0ad0cab8179c01274634a7c3cb9
+Node ID: 0ThisisanexampleNodeID7ff9d60f1c3fa270c213c0ad0cb89c01274634a7c3cb9
 ```
 2. Edit config.yaml. This file is located in `~/.chia/mainnet/config` on Linux and MacOS, and `C:\Users\<username>\.chia\mainnet\config` on Windows.
 
 Inside the `wallet:` section in config.yaml, you should see `trusted_peers:`. Add a new line with the value of `Node ID`, like this example (do not use this Node ID, use the one from your trusted node):
 ```
 trusted_peers:
-    01def81242bfb7ff9d60f1c3fa272a240c2c913c0ad0cab8179c01274634a7c3cb9: 01def81242bfb7ff9d60f1c3fa272a240c2c913c0ad0cab8179c01274634a7c3cb9
+    0ThisisanexampleNodeID7ff9d60f1c3fa270c213c0ad0cb89c01274634a7c3cb9: 0ThisisanexampleNodeID7ff9d60f1c3fa270c213c0ad0cb89c01274634a7c3cb9
 ```
 3. Finally, restart Chia on the computer you are connecting to the trusted node to pick up the changes.
 

@@ -245,8 +245,12 @@ Node ID: 0ThisisanexampleNodeID7ff9d60f1c3fa270c213c0ad0cb89c01274634a7c3cb9
 Inside the `wallet:` section in config.yaml, you should see `trusted_peers:`. Add a new line with the value of `Node ID`, like this example (do not use this Node ID, use the one from your trusted node):
 ```
 trusted_peers:
-    0ThisisanexampleNodeID7ff9d60f1c3fa270c213c0ad0cb89c01274634a7c3cb9: 0ThisisanexampleNodeID7ff9d60f1c3fa270c213c0ad0cb89c01274634a7c3cb9
+    0ThisisanexampleNodeID7ff9d60f1c3fa270c213c0ad0cb89c01274634a7c3cb9: Does_not_matter
 ```
+  * **Note 1:** It doesn't matter what you enter on the right side of the colon. The argument will be ignored. Just make sure to enter something
+  * **Note 2:** By default, `trusted_node_1` will be listed under `trusted_peers`. You can either keep this line or replace it. It will be ignored if you add a new peer as suggested above
+  * **Note 3:** We plan to streamline this process in a future release
+
 3. Finally, restart Chia on the computer you are connecting to the trusted node to pick up the changes.
 
 

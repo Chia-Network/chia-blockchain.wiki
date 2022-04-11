@@ -13,7 +13,7 @@ These steps assume you have Chia [installed](https://github.com/Chia-Network/chi
 ## Step 3. Run `chia configure --testnet true` 
 Run `chia configure --testnet true`, as this command will make your client automatically select and configure itself for the currently-active testnet. If you have previously run `chia start` for this installation, at this point run `chia stop all -d` to ensure that no mainnet processes are still running.
 ### Step 3a. Edit `~\.chia\mainnet\config\config.yaml` to include testnet10 values
-If you are running a version of Chia higher than 1.2.11, ignore this step and edit your `config.yaml` file at your own risk. If you are running version 1.2.11 or below, you will need to manually edit the `config.yaml` file to include testnet10 values. You can edit this file using a simple text editor such as Notepad, Vi, Nano, etc. or the IDE of your choice. In `config.yaml`, **add** the following `testnet10` sections:
+If you are running a version of Chia higher than 1.2.11, **ignore this step and edit your `config.yaml` file at your own risk**. If you are running version 1.2.11 or below, you will need to manually edit the `config.yaml` file to include testnet10 values. You can edit this file using a simple text editor such as Notepad, Vi, Nano, etc. or the IDE of your choice. In `config.yaml`, **add** the following `testnet10` sections:
 ```
 ...
 farmer:

@@ -308,7 +308,7 @@ It is unlikely, but it is possible. There are multiple reasons why this might be
 
 The Wallets page in the GUI will display your receive address and provide an interface for you to spend your chia funds. You can also obtain a new wallet receive address any time you would like and those funds will all come to the same place as they are based on [HD Keys](https://www.investopedia.com/terms/h/hd-wallet-hierarchical-deterministic-wallet.asp).
 
-There is growing wallet functionality available on the command line. Try `chia wallet -h`. Wallet software also provides features related to [coloured coins](https://www.chia.net/2020/04/29/coloured-coins-launch.en.html), and trade offers. You can get a receive address on the cli with `chia keys show`.
+There is growing wallet functionality available on the command line. Try `chia wallet -h`. Wallet software also provides features related to [CAT's](https://www.chia.net/2021/11/15/the-CATs-out-of-the-bag.en.html), and trade offers. You can get a receive address on the cli with `chia keys show`.
 
 ## What is the Coin model?
 

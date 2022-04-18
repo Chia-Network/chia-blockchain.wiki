@@ -56,12 +56,61 @@ See [install from source](#install-from-source) for detailed instruction.
 
 # Ubuntu/Debian
 
-We have a [GUI installer](https://download.chia.net/latest/x86_64-Ubuntu-gui) (x86_64) for Ubuntu 18.04 Desktop and newer and Debian Buster w GUI and newer. There is also a [GUI installer for ARM64](https://download.chia.net/latest/ARM64-Ubuntu-gui) Ubuntu and Debian/Raspberry Pi OS 64. Binary CLI tools can be found in `/usr/lib/chia-blockchain/resources/app.asar.unpacked/daemon/`
+You can install Chia Blockchain in different ways, depending on your needs:
 
-### Install from source - Ubuntu
-See [install from source](#install-from-source) for detailed instruction.
+* Set up Chia's repositories and install from them, for ease of installation and upgrade.
 
-### Troubleshooting
+* Download the deb package and install it manually and manage upgrades manually.
+
+* Install from source
+
+## Install using the repository
+Before you install Chia Blockchain for the first time on a new machine, you need to set up the Chia repository. Afterward, you can install and update Chia Blockchain from the repository.
+
+### Set up the repository
+
+1. Update the `apt` package index and install packages to allow `apt` to use a repository over HTTPS:
+
+```
+sudo apt-get update
+
+sudo apt-get install ca-certificates curl gnupg lsb-release
+```
+
+2. Add Chia's office GPG Key:
+
+```
+curl -sL https://repo.chia.net/FD39E6D3.pubkey.asc | sudo gpg --dearmor -o /usr/share/keyrings/chia.gpg
+```
+
+3. Use the following command to set up the **stable** repository.
+
+```
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/chia.gpg] https://repo.chia.net/debian/ stable main" | sudo tee /etc/apt/sources.list.d/chia.list > /dev/null
+```
+
+### Install Chia Blockchain
+
+1. Update the `apt` package index and install the latest stable version of Chia Blockchain
+
+```
+apt-get update
+apt-get install chia-blockchain
+```
+
+_You can also install the cli only version of chia-blockchain by replacing `chia-blockchain` with `chia-blockchain-cli` in the install command._
+
+## Install from deb files
+
+We have GUI and CLI Only installers available for Ubuntu 18.04 and newer and Debian Buster and newer. There are also arm64 versions of the debs available for Ubuntu and Debian/Respberry Pi OS 64. When using the GUI installer, binary CLI tools can be found in `/usr/lib/chia-blockchain/resources/app.asar.unpacked/daemon/`
+
+* [GUI installer x86_64](https://download.chia.net/latest/x86_64-Ubuntu-gui)
+* [GUI installer arm64](https://download.chia.net/latest/ARM64-Ubuntu-gui)
+
+## Install from source - Ubuntu
+See [install from source](#install-from-source) for detailed instructions.
+
+## Troubleshooting
 
 Sometimes stray daemons left over from previously running processes will cause strange bugs/errors when upgrading to a new version.  Make sure all daemons and chia processes are killed before installing or upgrading.  
 

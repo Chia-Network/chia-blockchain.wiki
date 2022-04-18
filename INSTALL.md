@@ -74,7 +74,7 @@ Before you install Chia Blockchain for the first time on a new machine, you need
 ```
 sudo apt-get update
 
-sudo apt-get install ca-certificates curl gnupg lsb-release
+sudo apt-get install ca-certificates curl gnupg
 ```
 
 2. Add Chia's office GPG Key:

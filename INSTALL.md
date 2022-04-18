@@ -104,8 +104,10 @@ _You can also install the cli only version of chia-blockchain by replacing `chia
 
 We have GUI and CLI Only installers available for Ubuntu 18.04 and newer and Debian Buster and newer. There are also arm64 versions of the debs available for Ubuntu and Debian/Respberry Pi OS 64. When using the GUI installer, binary CLI tools can be found in `/usr/lib/chia-blockchain/resources/app.asar.unpacked/daemon/`
 
-* [GUI installer x86_64](https://download.chia.net/latest/x86_64-Ubuntu-gui)
-* [GUI installer arm64](https://download.chia.net/latest/ARM64-Ubuntu-gui)
+* [GUI installer (x86_64)](https://download.chia.net/latest/x86_64-Ubuntu-gui)
+* [GUI installer (arm64)](https://download.chia.net/latest/ARM64-Ubuntu-gui)
+* [CLI only installer (x86_64)](https://download.chia.net/latest/x86_64-Ubuntu-cli)
+* [CLI only installer (arm64)](https://download.chia.net/latest/ARM64-Ubuntu-cli)
 
 ## Install from source - Ubuntu
 See [install from source](#install-from-source) for detailed instructions.

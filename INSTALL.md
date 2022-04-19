@@ -94,8 +94,8 @@ echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/chia.
 1. Update the `apt` package index and install the latest stable version of Chia Blockchain
 
 ```
-apt-get update
-apt-get install chia-blockchain
+sudo apt-get update
+sudo apt-get install chia-blockchain
 ```
 
 _You can also install the cli only version of chia-blockchain by replacing `chia-blockchain` with `chia-blockchain-cli` in the install command._

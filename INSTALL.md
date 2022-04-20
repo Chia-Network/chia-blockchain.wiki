@@ -6,7 +6,7 @@ Official installer links can be found on [chia.net/download](https://www.chia.ne
 To install the chia-blockchain, follow the instructions according to your operating system.
 After installing, follow the remaining instructions in the [Quick Start Guide](https://github.com/Chia-Network/chia-blockchain/wiki/Quick-Start-Guide) to run the software. You should read the [release notes](https://github.com/Chia-Network/chia-blockchain/releases) and the wiki/repository [FAQ](https://github.com/Chia-Network/chia-blockchain/wiki/FAQ).
 
-| Jump to: | [Windows](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#Windows) |[MacOS](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#MacOS) | [Ubuntu](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#ubuntudebian) | [CentOS / Red Hat](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#centosred-hatfedora) | [WSL2](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#WSL2) | [Amazon Linux 2](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#amazon-linux-2) | [Other platforms](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#other-install-methods-and-environments) |
+| Jump to: | [Windows](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#Windows) |[MacOS](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#MacOS) | [Ubuntu](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#ubuntudebian) | [CentOS / RHEL / Fedora](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#centosred-hatfedora) | [WSL2](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#WSL2) | [Amazon Linux 2](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#amazon-linux-2) | [Other platforms](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#other-install-methods-and-environments) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
 | [Install from source](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#install-from-source) |[Update from source](https://github.com/Chia-Network/chia-blockchain/wiki/INSTALL#update-from-source)|
@@ -123,7 +123,9 @@ If all else fails, rebooting the machine and restarting the chia daemon/processe
 
 # CentOS/Red Hat/Fedora
 
-We have a [GUI installer](https://download.chia.net/latest/x86_64-Redhat-gui) for RH/CentOS 8.0 and Fedora 28 and newer.
+We have a [GUI installer](https://download.chia.net/latest/x86_64-Redhat-gui) for RHEL/CentOS 8.0 and Fedora 28 and newer.
+
+Fedora 31+ requires `libxcrypt-compat` to be installed on the system.
 
 ### Install from source - CentOS/Red Hat/Fedora
 See [install from source](#install-from-source) for detailed instruction.

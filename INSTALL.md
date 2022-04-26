@@ -112,31 +112,75 @@ We have GUI and CLI Only installers available for Ubuntu 18.04 and newer and Deb
 ## Install from source - Ubuntu
 See [install from source](#install-from-source) for detailed instructions.
 
-## Troubleshooting
-
-Sometimes stray daemons left over from previously running processes will cause strange bugs/errors when upgrading to a new version.  Make sure all daemons and chia processes are killed before installing or upgrading.  
-
-This is normally done by executing `chia stop -d all` from the upgrade example above.  
-But it doesn't hurt to double check using `ps -Af | grep chia` to make sure there are no chia processes left running.  You may have to manually kill the chia daemon if an install and chia start was performed without first running `chia stop -d all`
-
-If all else fails, rebooting the machine and restarting the chia daemon/processes usually does the trick.
-
 # CentOS/Red Hat/Fedora
 
-We have a [GUI installer](https://download.chia.net/latest/x86_64-Redhat-gui) for RHEL/CentOS 8.0 and Fedora 28 and newer.
+You can install Chia Blockchain in different ways, depending on your needs:
+
+* Set up Chia's repositories and install from them, for easy of installation and upgrade
+* Download the rpm package and install it manually and manage upgrades manually
+* Install from source
+
+## Install using the yum/dnf repository
+
+Before you installer Chia Blockchain for the first time on a new machine, you need to set up the Chia repository. Afterward, you can install and update Chia Blockchain from the repository.
+
+### Set up and install using yum
+
+1. Install the `yum-utils` package (which provides the yum-config-manager utility) and set up the stable repository.
+
+```
+sudo yum install -y yum-utils
+
+sudo yum-config-manager \
+    --add-repo https://repo.chia.net/rhel/chia-blockchain.repo
+```
+
+2. Install Chia Blockchain
+
+```
+sudo yum install chia-blockchain
+```
+
+_You can also install the cli only version of chia-blockchain by replacing chia-blockchain with chia-blockchain-cli in the install command._
+
+### Set up and install using dnf
+
+1. Install the dnf config-manager util and set up the stable repository.
+
+```
+sudo dnf install 'dnf-command(config-manager)'
+
+sudo dnf config-manager \
+    --add-repo https://repo.chia.net/rhel/chia-blockchain.repo
+```
+
+2. Install Chia Blockchain using dnf
+
+```
+sudo dnf install chia-blockchain
+```
+
+_You can also install the cli only version of chia-blockchain by replacing chia-blockchain with chia-blockchain-cli in the install command._
+
+## Install from rpm files
+
+We have GUI and CLI Only installers available for RHEL/CentOS 7 and newer and Fedora 28 and newer. When using the GUI installer, binary CLI tools can be found in `/usr/lib/chia-blockchain/resources/app.asar.unpacked/daemon/`
+
+* [GUI installer](https://download.chia.net/latest/x86_64-Redhat-gui)
+* [CLI only installer](https://download.chia.net/latest/x86_64-Redhat-cli)
 
 Fedora 31+ requires `libxcrypt-compat` to be installed on the system.
 
-### Install from source - CentOS/Red Hat/Fedora
+## Install from source - CentOS/Red Hat/Fedora
 See [install from source](#install-from-source) for detailed instruction.
 
-### Install from binary wheels
+# Install from binary wheels
 ```bash
 python3.7 -m venv venv
 ln -s venv/bin/activate
 . ./activate
 pip install --upgrade pip
-pip install --extra-index-url https://pypi.chia.net/simple/ chia-blockchain==1.3.0 miniupnpc==2.1
+pip install --extra-index-url https://pypi.chia.net/simple/ chia-blockchain==1.3.4 miniupnpc==2.2.2
 ```
 
 # WSL2
@@ -313,6 +357,15 @@ chmod +x ./install-gui.sh
 # Run the GUI app
 bash start-gui.sh
 ```
+
+## Troubleshooting
+
+Sometimes stray daemons left over from previously running processes will cause strange bugs/errors when upgrading to a new version.  Make sure all daemons and chia processes are killed before installing or upgrading.  
+
+This is normally done by executing `chia stop -d all` from the upgrade example above.  
+But it doesn't hurt to double check using `ps -Af | grep chia` to make sure there are no chia processes left running.  You may have to manually kill the chia daemon if an install and chia start was performed without first running `chia stop -d all`
+
+If all else fails, rebooting the machine and restarting the chia daemon/processes usually does the trick.
 
 
 # Testnets

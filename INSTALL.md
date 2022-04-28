@@ -95,7 +95,7 @@ echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/chia.
 
 ```
 sudo apt-get update
-sudo apt-get install chia-blockchain
+sudo apt-get install chia-blockchain[-cli]
 ```
 
 _You can also install the cli only version of chia-blockchain by replacing `chia-blockchain` with `chia-blockchain-cli` in the install command._
@@ -138,7 +138,7 @@ sudo yum-config-manager \
 2. Install Chia Blockchain
 
 ```
-sudo yum install chia-blockchain
+sudo yum install chia-blockchain[-cli]
 ```
 
 _You can also install the cli only version of chia-blockchain by replacing chia-blockchain with chia-blockchain-cli in the install command._

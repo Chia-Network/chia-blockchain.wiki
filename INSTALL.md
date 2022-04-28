@@ -162,10 +162,12 @@ sudo dnf config-manager \
 2. Install Chia Blockchain using dnf
 
 ```
+# FULL UI VERSION
 sudo dnf install chia-blockchain
-```
 
-_You can also install the cli only version of chia-blockchain by replacing chia-blockchain with chia-blockchain-cli in the install command._
+# CLI ONLY VERSION
+sudo dnf install chia-blockchain-cli
+```
 
 ## Install from rpm files
 

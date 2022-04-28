@@ -103,8 +103,6 @@ sudo apt-get install chia-blockchain
 sudo apt-get install chia-blockchain-cli
 ```
 
-_You can also install the cli only version of chia-blockchain by replacing `chia-blockchain` with `chia-blockchain-cli` in the install command._
-
 ## Install from deb files
 
 We have GUI and CLI Only installers available for Ubuntu 18.04 and newer and Debian Buster and newer. There are also arm64 versions of the debs available for Ubuntu and Debian/Respberry Pi OS 64. When using the GUI installer, binary CLI tools can be found in `/usr/lib/chia-blockchain/resources/app.asar.unpacked/daemon/`
@@ -143,10 +141,12 @@ sudo yum-config-manager \
 2. Install Chia Blockchain
 
 ```
-sudo yum install chia-blockchain[-cli]
-```
+# FULL UI VERSION
+sudo yum install chia-blockchain
 
-_You can also install the cli only version of chia-blockchain by replacing chia-blockchain with chia-blockchain-cli in the install command._
+# CLI ONLY VERSION
+sudo yum install chia-blockchain-cli
+```
 
 ### Set up and install using dnf
 

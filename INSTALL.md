@@ -313,7 +313,7 @@ chia -h
 ```bash
 # Prerequisite: git 
 
-git clone https://github.com/Chia-Network/chia-blockchain.git -b latest
+git clone https://github.com/Chia-Network/chia-blockchain.git -b latest --recurse-submodules
 cd chia-blockchain
 
 # This installs compatible Python modules

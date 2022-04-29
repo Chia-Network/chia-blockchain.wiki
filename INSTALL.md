@@ -19,7 +19,7 @@ The minimum supported specs are that of the Raspberry Pi 4, 4GB model
 
 * Quad core 1.5Ghz CPU (must be 64 bit)
 * 4 GB Ram
-* Python 3.7, 3.8, and 3.9 (there are currently known issues with 3.10)
+* Python 3.7, 3.8, or 3.9 (there are currently known issues with 3.10)
 
 ## Drive format support
 

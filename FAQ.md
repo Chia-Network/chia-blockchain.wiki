@@ -505,6 +505,11 @@ The duck sauce CAT was the internal codename for the Stably USDS token until it 
 * Raspberry Pi OS 64 or Ubuntu 20.04 for Pi/ARM64 (Not recommended for plotting or timelord)
 * An SSD for storing the blockchain's database. A 256 GB model with 520 MB/s read/write speeds will work just fine and is available for around $30 USD (do not use an SD card as they are not fast enough)
 
+## What versions of Python are supported?
+
+* Starting with Chia version 1.3.5, Python versions 3.7-3.10 are supported
+* For Chia versions prior to 1.3.5, Python 3.10 is _not_ supported. Only versions 3.7-3.9 are supported
+
 ## Can I use a fast SAS HDD for storing the blockchain's database?
 
 A very high-end HDD _might_ be fast enough, but we still recommend a $30 SSD, as stated above. It can be an external SSD, connected via USB. The database is always growing, but 256 GB should be sufficient until at least 1H 2024.

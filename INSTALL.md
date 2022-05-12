@@ -19,7 +19,8 @@ The minimum supported specs are that of the Raspberry Pi 4, 4GB model
 
 * Quad core 1.5Ghz CPU (must be 64 bit)
 * 4 GB Ram
-* Python 3.7, 3.8, or 3.9 (there are currently known issues with 3.10)
+* Starting with Chia version 1.3.5, Python 3.10 is supported. The minimum supported version is 3.7
+* For Chia versions prior to 1.3.5, only Python 3.7, 3.8, and 3.9 are supported
 
 ## Drive format support
 

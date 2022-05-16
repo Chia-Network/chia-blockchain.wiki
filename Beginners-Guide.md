@@ -5,7 +5,7 @@
 
 ### Chia - Short Version
 
-Chia is a new blockchain technology where your computer creates _plot_ files that you can _farm_ to potentially earn _Chia_ (XCH) coins. 
+Chia is a new blockchain technology where your computer creates _plot_ files that you can _farm_ to potentially earn _chia_ (XCH) coins. 
 
 ### Chia - Long Version
 

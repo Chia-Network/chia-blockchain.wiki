@@ -67,6 +67,8 @@ For Linux users `wget https://databases.chia.net/file/chia-public-databases/bloc
 Make sure to unzip the database before continuing to the next step.
 
 ## Step 6. Starting Your Node and Getting Peers
+Prior to starting your node, you are recommended to delete `peers.dat`, located in `~/.chia/mainnet/db`. If you don't delete this file you might see `WARNING  Invalid handshake with peer` in your log file. The reason for this is that peers.dat will contain mainnet peers, which are not running on the testnet. If you do see these warnings, there's no requirement to take further action -- they'll eventually stop appearing as your invalid peers are replaced with valid ones.
+
 To start your node, run `chia start farmer` and wait for it to start. Once your node has started, you can connect to Chia's testnet node by using `chia show -a testnet10-node.chia.net:58444`. You can use `chia show -s` to check your sync status, and once fully synced you can run `chia wallet show` to see your wallet. `chia wallet get_address` will give you your testnet wallet address, which will differentiate itself from your mainnet wallet by beginning with `txch` instead of `xch`.
 ## Step 7. (Optional) Getting funds
 Go to [Chia testnet faucet](https://testnet10-faucet.chia.net/) and input your testnet address from step 6. If it says you are in the queue, it has worked. **Funds will not appear in your wallet until you are fully synced to the blockchain.**

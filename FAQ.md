@@ -12,6 +12,8 @@
 
 - [Offers](#offers) - Decentralized peer-to-peer trading of assets
 
+- [NFTs](#nfts) - Non-Fungible Tokens
+
 - [Support/Miscellaneous](#supportmiscellaneous)
 
 ***
@@ -494,6 +496,79 @@ Yes, the coin can be spent from another computer. Coins are reserved locally on 
 
 The duck sauce CAT was the internal codename for the Stably USDS token until it was announced. Please be sure you have the correct TAIL for the Stably USDS token: 
 
+---
+
+# NFTs
+
+## What are NFTs?
+
+Non-Fungible Tokens have become extremely popular in the last few years. [This site](https://www.simplilearn.com/tutorials/blockchain-tutorial/what-is-nft "Basic NFT Explanation") gives a beginner-friendly explanation of what NFTs are.
+
+## Where are NFTs stored?
+
+Chia NFTs can be stored under any number of URI protocols, including (but not limited to) http, https, ftp and ipfs. In addition, a list of URIs is built into every Chia NFT. A single link can be broken, so an NFT in multiple locations helps with an NFT’s permanence.
+
+## Why do I have a Profile in my wallet?
+
+The Profile in your wallet is a Decentralized Identifier (DID). These can be used for tracking an NFT’s provenance (history). Each NFT can be assigned to one DID. Though not strictly required, most NFTs will use DIDs for their added provenance. You can create a new DID by clicking the Settings button (the gear icon) in the lower left corner of Chia’s Electron wallet.
+
+## Do I need to have a Profile to own/trade an NFT?
+
+No. NFTs can be left unassigned to a Profile.
+
+## What does it mean to self-custody an NFT?
+
+On other blockchains, NFTs are typically custodied in a marketplace. This is akin to having an account with a company. The marketplace has a reputational motivation to keep your NFT safe and secure, but your NFT is still in their hands.
+
+Self custody means that you have control over your own assets. The same mantra of “Not your keys, not your coins” applies to NFTs as well. When you self-custody your Chia NFTs, it means that they are controlled by your keys, and therefore they are your assets.
+
+## How do I buy an NFT?
+
+Chia NFTs make use of a unique feature: Offers [link]. You may already have used Offers to trade XCH and CATs. Now you can use them to buy and sell NFTs, as well. Simply click the Offers button in your Electron wallet, then click “Create an Offer” and “NFT Offer”. We’ll have a more detailed guide that includes all of the options soon.
+
+## Where does my NFT live?
+
+There are two components of an NFT: on-chain and off-chain.
+
+On-Chain: An NFT is a special type of coin called a “singleton”. It contains three lists of URIs - for the NFT’s data, metadata and license. For security purposes, it also contains hashes of each of these URIs. The hashes can never be modified after minting. The URI lists can only be prepended to; existing URIs cannot be modified or deleted.
+
+Off-Chain: The actual NFT image lives in at least one location online. It can be stored in multiple online locations, as well as offline.
+
+Why would you store an NFT’s image offline? Let’s say each of the online links is broken. As long as you (or anyone else) has a copy of the image, you can put it somewhere online and add a new link to the NFT. As long as the image’s hash matches the hash that’s built into the NFT, the new image is guaranteed to be identical to the original, and therefore is valid.
+
+The same rules apply for the metadata and license information. They can exist in multiple locations, but their content may not be modified after the initial minting. 
+
+The metadata URI can provide a wide variety of information about the NFT, including its title, properties (eg - year created, attributes, colors used, etc), rankings (eg - power: 25 out of 100, etc), collection name, as well as series number (eg - 1 of 100). The NFT’s minter is free to include whatever information they want at the time of minting.
+
+The license URI can provide any relevant information concerning the NFT’s license, such as who owns the Intellectual Property.
+
+## How do I sell an NFT?
+
+As with buying an NFT, you can also sell one using Offers.
+
+## Can I add new links?
+
+You can add new URIs to the data, metadata and license URI lists to any NFT you own. The new URIs will always be prepended to the list (added to the front of the list).
+
+## Can I modify links?
+
+You cannot modify or remove any existing URIs, or their corresponding hashes. This was a design decision to keep NFTs from being arbitrarily modified after their minting.
+
+## How do royalties work?
+
+An NFT’s royalty percentage and receive address may optionally be included in an NFT upon its minting. After the NFT has been minted, the royalty may never be modified. If an NFT includes a royalty, then every time the NFT is sold, the appropriate percentage of the sale will be paid to the royalty’s receive address (typically the address of the original artist). The amount paid both to the new owner, as well as the royalty address, will be clearly displayed within the Offer.
+
+On other blockchains, royalties are paid at the discretion of the marketplace in which the NFT is custodied. If an NFT is custodied outside of any marketplace, then royalties are not possible. On Chia, however, the royalties are built directly into the NFT. While under-the-table transfers could still circumvent royalties, in order to transfer a Chia NFT in a trustless manner, royalties must be paid.
+
+## Can I use more than one royalty address?
+
+An NFT can include a maximum of one royalty address. However, because the royalty address can be any XCH address, the address can correspond to a smart coin that splits all royalties between multiple recipient addresses.
+
+## Are royalties paid upon transferring an NFT?
+
+No. Transfers are conducted without any royalties being paid.
+
+---
 
 # Support/Miscellaneous
 

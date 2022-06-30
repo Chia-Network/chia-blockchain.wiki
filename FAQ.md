@@ -510,7 +510,7 @@ Chia NFTs make use of a unique feature: [Offers](https://chialisp.com/docs/puzzl
 
 ## How do I sell an NFT?
 
-As with buying an NFT, you can also sell one using Offers.
+As with buying an NFT, you can also sell one using Offers. Simply create an Offer in your Electron wallet, then send it wherever you want, including to our community galleries and marketplaces such as [MintGarden](https://mintgarden.io/), [Dexie](https://dexie.space/markets) and [SkyNFT](https://skynft.org/index.php). If an Offer file is modified, then that copy is no longer valid. This means that you can share your Offers with confidence -- the only thing a "thief" can do with your Offer is accept it.
 
 ## What is the difference between a transfer and a sale?
 

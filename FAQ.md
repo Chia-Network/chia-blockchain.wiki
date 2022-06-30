@@ -506,11 +506,23 @@ Non-Fungible Tokens have become extremely popular in the last few years. [This s
 
 ## How do I buy an NFT?
 
-Chia NFTs make use of a unique feature: [Offers](https://chialisp.com/docs/puzzles/offers). You may already have used Offers to trade XCH and CATs. Now you can use them to buy and sell NFTs, as well. Simply click the Offers button in your Electron wallet, then click “Create an Offer” and “NFT Offer”. We’ll have a more detailed guide that includes all of the options soon.
+Chia NFTs make use of a unique feature: [Offers](https://chialisp.com/docs/puzzles/offers). You may already have used Offers to trade XCH and CATs, but to summarize, they enable the trustless, peer-to-peer exchange of assets on Chia's ecosystem, with no involvement from central parties or intermediaries. And now you can use them to buy and sell NFTs, as well. Simply click the Offers button in your Electron wallet, then click “Create an Offer” and “NFT Offer”. We’ll have a more detailed guide that includes all of the options soon.
 
 ## How do I sell an NFT?
 
 As with buying an NFT, you can also sell one using Offers.
+
+## What is the difference between a transfer and a sale?
+
+A sale involves using an offer, which in turn requires the NFT to be exchanged for XCH (CAT support will be added later). Any time you want to buy or sell an NFT you’ll create or accept an Offer. Royalties are built into the NFT, so they will automatically be accounted for when the offer is created/accepted.
+
+A transfer is where you move an NFT from one address to another. No money is exchanged, and there are no royalties. The two main use cases for transferring an NFT are
+* To move it to another wallet that you own, and
+* To give it away for free
+
+## Do I need a new wallet address in order to receive NFTs?
+
+No. You can send and receive NFTs from the same address you have used in the past. One caveat is that if you send an NFT to an address that is currently running on a pre-1.4 wallet, your wallet won’t recognize the NFT. However, your wallet will still control the NFT, you just won’t be able to see it until you upgrade Chia to version 1.4 or greater.
 
 ## How do I mint an NFT?
 
@@ -560,6 +572,18 @@ An NFT can include a maximum of one royalty address. However, because the royalt
 
 No. Transfers are conducted without any royalties being paid.
 
+## What is the Chia Friends project?
+
+Chia Friends is a giveaway of 10,000 NFTs, beginning with the release of version 1.4. While Chia Network Inc will give these NFTs to 10,000 lucky recipients for free, they can later be bought or sold just like any other NFT. There will be a royalty included with these NFTs, 100% of which will automatically be sent to the Marmot Recovery Foundation. For more information, see the [Chia Friends website](https://www.chiafriends.xyz/).
+
+## Can I donate directly to the Marmot Recovery Foundation?
+
+You sure can! [The Marmot Recovery Foundation website](http://marmots.org/how-you-can-help/donate-now/) lists a variety of ways to donate to the cause of saving the Vancouver Island marmot from extinction.
+
+## Is Chia Friends the same as the Holiday 21 token?
+
+No. It’s a completely different project. The Holiday 21 token giveaway is coming later.
+
 ## Why do I have a Profile in my wallet?
 
 The Profile in your wallet is a Decentralized Identifier (DID). These can be used for tracking an NFT’s provenance (history). Each NFT can be assigned to one DID. Though not strictly required, most NFTs will use DIDs for their added provenance. You can create a new DID by clicking the Settings button (the gear icon) in the lower left corner of Chia’s Electron wallet.
@@ -568,6 +592,36 @@ The Profile in your wallet is a Decentralized Identifier (DID). These can be use
 
 No. NFTs can be left unassigned to a Profile.
 
+## How do I use the CLI for creating and using DIDs and NFTs?
+
+Our [dev guide](https://devs.chia.net/guides/nft-cli/) will walk you through creating DID and NFT wallets, minting an NFT, adding links and transferring your NFT, all using the CLI. In addition to the dev guide, we have a complete reference with all CLI commands for using [DIDs](https://docs.chia.net/docs/13cli/did_cli/) and [NFTs](https://docs.chia.net/docs/13cli/nft_cli).
+
+## What RPCs functionality is available for DIDs and NFTs?
+
+We also have a [dev guide geared at using RPCs](https://devs.chia.net/guides/nft-rpc). For more details about each of our individual RPC, see our reference for [DIDs](https://docs.chia.net/docs/12rpcs/did_rpcs/) and [NFTs](https://docs.chia.net/docs/12rpcs/nft_rpcs/).
+
+## What limitations, if any, are there for NFT1 on Chia's blockchain?
+
+* For now, you can only transfer NFTs for free or exchange them for XCH. Eventually we plan to add the ability to trade NFTs for other NFTs and CATs.
+* For now, you can only mint one NFT per block if you’re using Chia’s CLI or RPC. We are currently working on a bulk minting tool that will address this. If you attempt to mint more than one NFT in a single block, you’ll receive `{'error': 'ALREADY_INCLUDING_TRANSACTION'}` as a `WARNING` in your log file. The CLI will indicate a successful transaction; it will not show this warning. The reason for this is because the mempool is rejecting your transaction, which happens after the wallet submits it. The transaction will be stuck in the Pending state.
+  * Workaround: After minting an NFT, wait for the transaction to clear (approximately 1 minute) before attempting to mint another NFT. If you do see a Pending transaction in your wallet that doesn’t clear after several minutes, then you can remove it by doing the following:
+    * GUI - Click the “Actions” dropdown and click “Delete Unconfirmed Transaction”
+    * CLI - Run chia wallet delete_unconfirmed_transactions
+
+## Are there any security concerns I should consider?
+
+Unfortunately, fraud and outright theft are common in this space. If you take a few basic precautions, you’ll have a much better chance of keeping your NFTs safe:
+* Never give away your wallet’s seed phrase. If anyone asks for it, they are attempting to scam you.
+* When viewing an offer for an NFT, always check its provenance. The links to do this are located below the image when viewing it in an offer. An NFT’s provenance is a complete record of its ownership history. This helps to verify that the NFT is authentic.
+* Avoid directly sending someone money in exchange for an NFT. Use offers whenever possible. Occasionally, legitimate projects may require you to send them a token in exchange for an NFT, but the most secure way to buy and sell NFTs is with offers.
+
+## What recovery options are available if my NFT gets stolen?
+
+If your NFT is stolen, then unfortunately there’s not much you can do, other than offer to buy it back from the thief or the current owner. This is why you should be extra diligent in avoiding theft in the first place, beginning with following the above tips.
+
+## What is the stance on NSFW NFTs being created?
+
+Chia Network Inc has no ability to censor content on the Chia blockchain. However, the metadata schema that most NFTs use includes a `"sensitive_content"` object, with a default value of `false`. This flag will indicate to wallets and marketplaces whether the NFT contains any sensitive content, which they can then use in deciding whether to display the NFT.
 ---
 
 # Support/Miscellaneous

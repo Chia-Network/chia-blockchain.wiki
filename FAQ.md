@@ -504,35 +504,35 @@ The duck sauce CAT was the internal codename for the Stably USDS token until it 
 
 Non-Fungible Tokens have become extremely popular in the last few years. [This site](https://www.simplilearn.com/tutorials/blockchain-tutorial/what-is-nft "Basic NFT Explanation") gives a beginner-friendly explanation of what NFTs are.
 
-## How do I buy an NFT?
+## How do I buy NFTs?
 
 Chia NFTs make use of a unique feature: [Offers](https://chialisp.com/docs/puzzles/offers). You may already have used Offers to trade XCH and CATs, but to summarize, they enable the trustless, peer-to-peer exchange of assets on Chia's ecosystem, with no involvement from central parties or intermediaries. And now you can use them to buy and sell NFTs, as well. Simply click the Offers button in your Electron wallet, then click “Create an Offer” and “NFT Offer”. We’ll have a more detailed guide that includes all of the options soon.
 
-## How do I sell an NFT?
+## How do I sell my NFTs?
 
-As with buying an NFT, you can also sell one using Offers. Simply create an Offer in your Electron wallet, then send it wherever you want, including to our community galleries and marketplaces such as [MintGarden](https://mintgarden.io/), [Dexie](https://dexie.space/markets), [SkyNFT](https://skynft.org/index.php), and [SpaceScan](https://www.spacescan.io/). If an Offer file is modified, then that copy is no longer valid. This means that you can share your Offers with confidence -- the only thing a "thief" can do with your Offer is accept it.
+As with buying NFTs, you can also sell them using Offers. Simply create an Offer in your Electron wallet, then send it wherever you want, including to our community galleries and marketplaces such as [MintGarden](https://mintgarden.io/), [Dexie](https://dexie.space/markets), [SkyNFT](https://skynft.org/index.php), and [SpaceScan](https://www.spacescan.io/). If an Offer file is modified, then that copy is no longer valid. This means that you can share your Offers with confidence -- the only thing a "thief" can do with your Offer is accept it.
 
 ## What is the difference between a transfer and a sale?
 
-A sale involves using an offer, which in turn requires the NFT to be exchanged for XCH (CAT support will be added later). Any time you want to buy or sell an NFT you’ll create or accept an Offer. Royalties are built into the NFT, so they will automatically be accounted for when the offer is created/accepted.
+A sale involves using an offer, which in turn requires an NFT to be exchanged for XCH (support for CATs will be added later). Any time you want to buy or sell an NFT, you will create or accept an Offer. Royalties are built into the NFT, so they will automatically be accounted for when the offer is created/accepted.
 
 A transfer is where you move an NFT from one address to another. No money is exchanged, and there are no royalties. The two main use cases for transferring an NFT are
-* To move it to another wallet that you own, and
-* To give it away for free
+* Moving an NFT to another wallet that you own
+* Giving an NFT away for free
 
 ## Do I need a new wallet address in order to receive NFTs?
 
-No. You can send and receive NFTs from the same address you have used in the past. One caveat is that if you send an NFT to an address that is currently running on a pre-1.4 wallet, your wallet won’t recognize the NFT. However, your wallet will still control the NFT, you just won’t be able to see it until you upgrade Chia to version 1.4 or greater.
+No. You can send and receive NFTs from the same address you have used in the past. One caveat is that if you send an NFT to an address that is currently running on a pre-1.4 wallet, your wallet won’t _recognize_ the NFT. However, the NFT will be safely kept inside your wallet, and it will become accessible after you upgrade to version 1.4 or greater.
 
 ## How do I mint an NFT?
 
-If you are comfortable using a command line interface (CLI), then you can follow our [dev guide](https://devs.chia.net/guides/nft-intro/) to mint an NFT. If you prefer to use a browser-based minting tool, several of our community-developed marketplaces will offer such services for a nominal fee.
+If you are comfortable using a command line interface (CLI), then you can follow our [dev guide](https://devs.chia.net/guides/nft-intro/) to mint an NFT. If you prefer a browser-based minting tool, you can use [SkyNFT](https://skynft.org/login.php) for a nominal fee. Other community-developed marketplaces will also offer minting services soon.
 
 ## What does it mean to self-custody an NFT?
 
 On other blockchains, NFTs are typically custodied in a marketplace. This is akin to having an account with a company. The marketplace has a reputational motivation to keep your NFT safe and secure, but your NFT is still in their hands.
 
-Self custody means that you have control over your own assets. The same mantra of “Not your keys, not your coins” applies to NFTs as well. When you self-custody your Chia NFTs, it means that they are controlled by your keys, and therefore they are your assets.
+_Self custody_ means that you have control over your own assets. The same mantra of “Not your keys, not your coins” also applies to NFTs. When you self-custody your Chia NFTs, it means that they are controlled by _your_ keys, and therefore they are _your_ assets.
 
 ## Where does my NFT live?
 

@@ -631,6 +631,7 @@ If your NFT is stolen, then unfortunately there’s not much you can do, other t
 ## What is the stance on NSFW NFTs being created?
 
 Chia Network Inc has no ability to censor content on the Chia blockchain. However, the metadata schema that most NFTs use includes a `"sensitive_content"` object, with a default value of `false`. This flag will indicate to wallets and marketplaces whether the NFT contains any sensitive content, which they can then use in deciding whether to display the NFT.
+
 ---
 
 # Support/Miscellaneous

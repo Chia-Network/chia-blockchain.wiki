@@ -561,7 +561,7 @@ The license URI can provide any relevant information concerning the NFT’s lice
 
 ## Can I add new links?
 
-You can add new URIs to the data, metadata and license URI lists to any NFT you own. The new URIs will always be prepended to the list (added to the front of the list).
+You can add new URIs to the data, metadata and license URI lists of any NFT you own. The new URIs will always be prepended to the list (added to the front of the list).
 
 ## Can I modify links?
 
@@ -571,7 +571,7 @@ You cannot modify or remove any existing URIs, or their corresponding hashes. Th
 
 An NFT’s royalty percentage and receive address may optionally be included in an NFT upon its minting. After the NFT has been minted, the royalty may never be modified. If an NFT includes a royalty, then every time the NFT is sold, the appropriate percentage of the sale will be paid to the royalty’s receive address (typically the address of the original artist). The amount paid both to the new owner, as well as the royalty address, will be clearly displayed within the Offer.
 
-On other blockchains, royalties are paid at the discretion of the marketplace in which the NFT is custodied. If an NFT is custodied outside of any marketplace, then royalties are not possible. On Chia, however, the royalties are built directly into the NFT. While under-the-table transfers could still circumvent royalties, in order to transfer a Chia NFT in a trustless manner, royalties must be paid.
+On other blockchains, royalties are paid at the discretion of the marketplace on which the NFT is custodied. If an NFT is custodied outside of any marketplace, then royalties are not possible. On Chia, however, the royalties are built directly into the NFT. While under-the-table transfers could still circumvent royalties, they would also introduce counterparty risk for both the buyer and seller. In order to transfer a Chia NFT in a trustless manner, royalties must be paid.
 
 ## Can I use more than one royalty address?
 

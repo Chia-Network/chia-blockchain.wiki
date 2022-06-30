@@ -583,7 +583,7 @@ No. Transfers are conducted without any royalties being paid.
 
 ## What is the Chia Friends project?
 
-Chia Friends is a giveaway of 10,000 NFTs, beginning with the release of version 1.4. While Chia Network Inc will give these NFTs to 10,000 lucky recipients for free, they can later be bought or sold just like any other NFT. There will be a royalty included with these NFTs, 100% of which will automatically be sent to the Marmot Recovery Foundation. For more information, see the [Chia Friends website](https://www.chiafriends.xyz/).
+Chia Friends is a giveaway of 10,000 NFTs, beginning with the release of Chia version 1.4. While Chia Network Inc will give these NFTs to 10,000 lucky recipients for free, they can later be bought or sold just like any other NFT. There will be a royalty included with these NFTs, 100% of which will automatically be sent to the Marmot Recovery Foundation. For more information, see the [Chia Friends website](https://www.chiafriends.xyz/).
 
 ## Can I donate directly to the Marmot Recovery Foundation?
 
@@ -605,14 +605,14 @@ No. NFTs can be left unassigned to a Profile.
 
 Our [dev guide](https://devs.chia.net/guides/nft-cli/) will walk you through creating DID and NFT wallets, minting an NFT, adding links and transferring your NFT, all using the CLI. In addition to the dev guide, we have a complete reference with all CLI commands for using [DIDs](https://docs.chia.net/docs/13cli/did_cli/) and [NFTs](https://docs.chia.net/docs/13cli/nft_cli).
 
-## What RPCs functionality is available for DIDs and NFTs?
+## What RPC functionality is available for DIDs and NFTs?
 
-We also have a [dev guide geared at using RPCs](https://devs.chia.net/guides/nft-rpc). For more details about each of our individual RPC, see our reference for [DIDs](https://docs.chia.net/docs/12rpcs/did_rpcs/) and [NFTs](https://docs.chia.net/docs/12rpcs/nft_rpcs/).
+We also have a [dev guide geared at using RPCs](https://devs.chia.net/guides/nft-rpc). For more details about each of our individual RPCs, see our reference for [DIDs](https://docs.chia.net/docs/12rpcs/did_rpcs/) and [NFTs](https://docs.chia.net/docs/12rpcs/nft_rpcs/).
 
 ## What limitations, if any, are there for NFT1 on Chia's blockchain?
 
 * For now, you can only transfer NFTs for free or exchange them for XCH. Eventually we plan to add the ability to trade NFTs for other NFTs and CATs.
-* For now, you can only mint one NFT per block if you’re using Chia’s CLI or RPC. We are currently working on a bulk minting tool that will address this. If you attempt to mint more than one NFT in a single block, you’ll receive `{'error': 'ALREADY_INCLUDING_TRANSACTION'}` as a `WARNING` in your log file. The CLI will indicate a successful transaction; it will not show this warning. The reason for this is because the mempool is rejecting your transaction, which happens after the wallet submits it. The transaction will be stuck in the Pending state.
+* For now, you can only mint one NFT per block if you’re using Chia’s CLI or RPCs. We are currently working on a bulk minting tool that will address this. If you attempt to mint more than one NFT in a single block, you’ll receive `{'error': 'ALREADY_INCLUDING_TRANSACTION'}` as a `WARNING` in your log file. The CLI will indicate a successful transaction; it will not show this warning. The reason for this is because the mempool is rejecting your transaction, which happens after the wallet submits it. The transaction will be stuck in the Pending state.
   * Workaround: After minting an NFT, wait for the transaction to clear (approximately 1 minute) before attempting to mint another NFT. If you do see a Pending transaction in your wallet that doesn’t clear after several minutes, then you can remove it by doing the following:
     * GUI - Click the “Actions” dropdown and click “Delete Unconfirmed Transaction”
     * CLI - Run chia wallet delete_unconfirmed_transactions

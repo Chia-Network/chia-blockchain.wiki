@@ -526,7 +526,7 @@ No. You can send and receive NFTs from the same address you have used in the pas
 
 ## How do I mint an NFT?
 
-If you are comfortable using a command line interface (CLI), then you can follow our [dev guide](https://devs.chia.net/guides/nft-intro/) to mint an NFT. If you prefer to use a browser-based minting tool, several of our community-developed marketplaces will offer such services for a nominal feel.
+If you are comfortable using a command line interface (CLI), then you can follow our [dev guide](https://devs.chia.net/guides/nft-intro/) to mint an NFT. If you prefer to use a browser-based minting tool, several of our community-developed marketplaces will offer such services for a nominal fee.
 
 ## What does it mean to self-custody an NFT?
 

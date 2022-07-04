@@ -389,6 +389,18 @@ Command: `chia keys derive wallet-address [OPTIONS]`
 
 --------
 
+# DID
+
+See our [official DID reference](https://docs.chia.net/docs/13cli/did_cli).
+
+---
+
+# NFT
+
+See our [official NFT reference](https://docs.chia.net/docs/13cli/nft_cli).
+
+---
+
 # Other commands (not yet documented)
 
 ```sh

@@ -566,9 +566,38 @@ The license URI can provide any relevant information concerning the NFT’s lice
 
 You can add new URIs to the data, metadata and license URI lists of any NFT you own. The new URIs will always be prepended to the list (added to the front of the list).
 
+## After the NFT has been minted, is there a limit to how many links I can add at a time?
+
+Yes -- you can only add one link at a time. After the transaction has been processed, you can add another link.
+
+## Is there a limit to the total data size of the metadata?
+
+No. (Well, you can't have infinite data, but Chia doesn't enforce any limits.)
+
+## Is there a limit to the number of links?
+
+Chia doesn't enforce a limit. However, because the links are contained within the NFT, as you add links, the size of the NFT also grows. If you were to add thousands of links, the NFT would eventually grow so large, it wouldn't fit inside a block and would no longer be spendable. If you only wanted to add a few dozen links, you would not run into this limitation.
+
+## Are all the links posted on every spend, or only when adding them?
+
+On Chia's blockchain, everything is a coin. This includes XCH, CATs, and NFTs. Whenever any coin is spent, the original puzzle is revealed. Therefore, with NFTs, every link is posted on every spend.
+
 ## Can I modify links?
 
 You cannot modify or remove any existing URIs, or their corresponding hashes. This was a design decision to keep NFTs from being arbitrarily modified after their minting.
+
+## Does an NFT transaction take longer than an XCH (or CAT) transaction?
+
+In Chia, all transactions within a single block are processed simultaneously. As long as your NFT makes it into a block, it will take the same amount of time as any other transaction to process. The only caveat is that NFTs have a higher CLVM cost than XCH transactions. Therefore, if the mempool is full, a higher fee will be required in order for an NFT to be included in a block. However, if the mempool is not full, then this caveat does not apply.
+
+## How much is the fee for minting/selling an NFT?
+
+If the mempool is not full, then no fee is needed. If the mempool is full, then in order for your transaction to be included into the next block, you'll need to add a fee of at least 5 mojos per cost. The recommended minimum fee in this scenario is:
+
+Minting an NFT with a DID: 615 million mojos
+Transferring/selling an NFT: 335 million mojos
+
+For other scenarios, see [our NFT developer documentation](https://devs.chia.net/guides/nft-intro/).
 
 ## How do royalties work?
 

@@ -531,6 +531,10 @@ No. You can send and receive NFTs from the same address you have used in the pas
 
 If you are comfortable using a command line interface (CLI), then you can follow our [dev guide](https://devs.chia.net/guides/nft-intro/) to mint an NFT. If you prefer a browser-based minting tool, you can use [SkyNFT](https://skynft.org/login.php) for a nominal fee. Other community-developed marketplaces will also offer minting services soon.
 
+## Can I mint an NFT with a URL that includes a comma?
+
+Yes, but you need to use an RPC. If you use the CLI command, the comma will be interpreted as a delimiter -- two separate URLs will be created. However, even though URLs that include commas are generally not recommended, they should work with the RPC command. You don't even need to escape the comma or use extra quotes. But, as with all things NFT-related, you should test this functionality on the testnet before attempting it on mainnet.
+
 ## What does it mean to self-custody an NFT?
 
 On other blockchains, NFTs are typically custodied in a marketplace. This is akin to having an account with a company. The marketplace has a reputational motivation to keep your NFT safe and secure, but your NFT is still in their hands.

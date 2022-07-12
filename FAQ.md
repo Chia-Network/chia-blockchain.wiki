@@ -547,6 +547,33 @@ Status: PENDING_ACCEPT
 
 ## How can I take an NFT offer using the CLI?
 
+Continuing with the previous example, we can run the `take_offer` command from the wallet that owns the NFT:
+
+```
+chia wallet take_offer test.offer
+Summary:
+  OFFERED:
+    - XCH (Wallet ID: 1): 0.1 (100000000000 mojos)
+  REQUESTED:
+    - 45102946ff2a1a4180f1133390a4eede72b3ecdf38b8b493b783dc9b20bbc40a: 0.001 (1 mojo)
+Included Fees: 0.001
+Would you like to take this offer? (y/n): y
+Accepted offer with ID 11abdc8b7bb241303d2f0c909860785e0e09a842fb6178bdf6527c99e37f3d35
+Use chia wallet get_offers --id 11abdc8b7bb241303d2f0c909860785e0e09a842fb6178bdf6527c99e37f3d35 -f 757927417 to view its status
+```
+
+Use the suggested command to view the offer's status:
+
+```
+chia wallet get_offers --id 11abdc8b7bb241303d2f0c909860785e0e09a842fb6178bdf6527c99e37f3d35 -f 757927417
+
+Record with id: 11abdc8b7bb241303d2f0c909860785e0e09a842fb6178bdf6527c99e37f3d35
+---------------
+Created at: 2022-07-12 11:41:50
+Confirmed at: 1241919
+Accepted at: 2022-07-12 11:41:50
+Status: CONFIRMED
+```
 
 
 ## Can I send an NFT to an XCH address?

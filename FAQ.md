@@ -508,7 +508,49 @@ Non-Fungible Tokens have become extremely popular in the last few years. [This s
 
 Chia NFTs make use of a unique feature: [Offers](https://chialisp.com/docs/puzzles/offers). You may already have used Offers to trade XCH and CATs, but to summarize, they enable the trustless, peer-to-peer exchange of assets on Chia's ecosystem, with no involvement from central parties or intermediaries. And now you can use them to buy and sell NFTs, as well. Simply click the Offers button in your Electron wallet, then click “Create an Offer” and “NFT Offer”. We’ll have a more detailed guide that includes all of the options soon.
 
+## How can I make an NFT offer using the CLI?
+
+The CLI commands for NFT offers are almost the same as [those for CAT offers](https://chialisp.com/docs/tutorials/offers_cli_tutorial#create-a-single-token-offer). The main difference is that you have to include the NFT singleton's value after the NFT ID (typically this is `:1`). For example, to make an offer, you can run:
+
+`chia wallet make_offer -o 1:0.1 -r nft1g5gzj3hl9gdyrq83zveepf8wmeet8mxl8zutfyahs0wfkg9mcs9qepc4w5:1 -p test.offer -m 0.001`
+
+The result is:
+```
+Creating Offer
+--------------
+
+OFFERING:
+  - 0.1 XCH (100000000000 mojos)
+REQUESTING:
+  - 1 nft1g5gzj3hl9gdyrq83zveepf8wmeet8mxl8zutfyahs0wfkg9mcs9qepc4w5 (1 mojos)
+Offers for NFTs will have royalties automatically added.  Are you sure you would like to continue? (y/n): y
+Confirm (y/n): y
+Created offer with ID 55314ee65db39c173de05873138440c48525eac39fd4a622fd766b3bb4ab02ff
+Use chia wallet get_offers --id 55314ee65db39c173de05873138440c48525eac39fd4a622fd766b3bb4ab02ff -f 2118200991 to view status
+```
+
+To view your new offer, run the `get_offers` command that was output upon the offer's creation. Using the above example:
+
+`chia wallet get_offers --id 55314ee65db39c173de05873138440c48525eac39fd4a622fd766b3bb4ab02ff -f 2118200991`
+
+The result is:
+
+```
+Record with id: 55314ee65db39c173de05873138440c48525eac39fd4a622fd766b3bb4ab02ff
+---------------
+Created at: 2022-07-12 11:27:17
+Confirmed at: 0
+Accepted at: N/A
+Status: PENDING_ACCEPT
+---------------
+```
+
+## How can I take an NFT offer using the CLI?
+
+
+
 ## Can I send an NFT to an XCH address?
+
 Yes. Just as with XCH and CATs, you can send NFTs to an XCH address. If the recipient doesn't have an NFT wallet, one will be created automatically.
 
 ## How do I sell my NFTs?

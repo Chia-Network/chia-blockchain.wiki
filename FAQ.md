@@ -575,7 +575,6 @@ Accepted at: 2022-07-12 11:41:50
 Status: CONFIRMED
 ```
 
-
 ## Can I send an NFT to an XCH address?
 
 Yes. Just as with XCH and CATs, you can send NFTs to an XCH address. If the recipient doesn't have an NFT wallet, one will be created automatically.

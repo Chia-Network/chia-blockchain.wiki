@@ -1,4 +1,4 @@
-Testnet 10 is the supported testnet. Testnet 7 may remain active, but is no longer officially supported by Chia.
+Testnet 10 is the supported testnet. Testnet 7 may remain active, but is no longer officially supported by Chia Network Inc.
 
 ***
 

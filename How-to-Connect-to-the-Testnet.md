@@ -56,18 +56,19 @@ wallet:
 ```
 Once those replacements have been made, search the `config.yaml` file for all instances of the `selected_network` parameter, which should all show a value of `mainnet` (or potentially a different testnet). Change all `selected_network` parameters to show a value of `testnet10`. Save the file. If you have previously run `chia start` for this installation, at this point run `chia stop all -d` to ensure that no mainnet processes are still running.
 
-## Step 5. Download the Official Testnet DB (optional)
+## Step 4. Download the Official Testnet DB (optional)
 This step is optional, but it will speed up syncing with the testnet
 
 For Linux users `wget https://databases.chia.net/file/chia-public-databases/blockchain_v2_testnet10.sqlite.gz` while in the directory (a v1 DB is also available, but no longer updated). Windows users can download it from [https://downloads.chia.net/testnet10/](https://downloads.chia.net/testnet10/) and move it to the db folder in the mainnet/ directory in the Chia root folder (e.g., ~/.chia/mainnet/db would be the directory to put the database file in)
 
 _Make sure to unzip the database before continuing to the next step._
 
-## Step 6. Starting Your Node and Getting Peers
+## Step 5. Starting Your Node and Getting Peers
 Prior to starting your node, you are recommended to delete `peers.dat`, located in `~/.chia/mainnet/db`. If you don't delete this file you might see `WARNING  Invalid handshake with peer` in your log file. The reason for this is that peers.dat will contain mainnet peers, which are not running on the testnet. If you do see these warnings, there's no requirement to take further action -- they'll eventually stop appearing as your invalid peers are replaced with valid ones.
 
 To start your node, run `chia start farmer` and wait for it to start. Once your node has started, you can connect to Chia's testnet node by using `chia show -a testnet10-node.chia.net:58444`. You can use `chia show -s` to check your sync status, and once fully synced you can run `chia wallet show` to see your wallet. `chia wallet get_address` will give you your testnet wallet address, which will differentiate itself from your mainnet wallet by beginning with `txch` instead of `xch`.
-## Step 7. (Optional) Getting funds
+
+## Step 6. (Optional) Getting funds
 Go to [Chia testnet faucet](https://testnet10-faucet.chia.net/) and input your testnet address from step 6. If it says you are in the queue, it has worked. **Funds will not appear in your wallet until you are fully synced to the blockchain.**
 
 # What to do if you are having trouble with setting up testnet

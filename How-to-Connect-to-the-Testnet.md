@@ -56,7 +56,7 @@ wallet:
 ```
 Once those replacements have been made, search the `config.yaml` file for all instances of the `selected_network` parameter, which should all show a value of `mainnet` (or potentially a different testnet). Change all `selected_network` parameters to show a value of `testnet10`. Save the file. If you have previously run `chia start` for this installation, at this point run `chia stop all -d` to ensure that no mainnet processes are still running.
 
-## Step 4. Download the Official Testnet DB (optional)
+## Step 4. (Optional) Download the Official Testnet DB
 This step is optional, but it will speed up syncing with the testnet
 
 For Linux users `wget https://databases.chia.net/file/chia-public-databases/blockchain_v2_testnet10.sqlite.gz` while in the directory (a v1 DB is also available, but no longer updated). Windows users can download it from [https://downloads.chia.net/testnet10/](https://downloads.chia.net/testnet10/) and move it to the db folder in the mainnet/ directory in the Chia root folder (e.g., ~/.chia/mainnet/db would be the directory to put the database file in)

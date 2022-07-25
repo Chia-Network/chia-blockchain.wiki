@@ -805,7 +805,7 @@ No. There is no threat to the security of Chia Network technology or the Chia Bl
 
 #### When does the end of life of CAT1 happen?
 
-The end of life block height is 2,311,760 which is approximately around 17:00 UTC. This is when the snapshot is taken.
+The end of life block height is 2,311,760 which is approximately around 17:00 UTC on July 26, 2022. This is when the snapshot is taken.
 
 #### How can I check my CAT1 balance at the time of the snapshot?
 

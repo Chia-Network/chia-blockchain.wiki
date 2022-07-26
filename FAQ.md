@@ -891,7 +891,11 @@ First, please consult the CAT1 balance [website](https://cat1.chia.net) to view 
 
 If your CAT2 balances in the 1.5.0 wallet do not match the CAT1 historical reference, then check what your wallet derivation index is at and compare it to the derivation indexThe derivation index is shown in the balance on the Tokens screen.
 
+<img src="https://docs.chia.net/img/cat2/wallet-derivation-index.png" alt="Derivation Index in the wallet"/>
+
 If the derivation index in your wallet is less than the highest derivation index found on the website, you will want to update the derivation index in the wallet. To do so, go to *Settings* > *Derivation* index and type in the number that you get from the [cat1.chia.net](cat1.chia.net) website.
+
+<img src="https://docs.chia.net/img/cat2/settings-derivation-index.png" alt="Derivation Index in the settings"/>
 
 #### I've tried all the recommendations, but the reissuer didn't get my wallet balance correct. What should I do?
 
@@ -949,6 +953,9 @@ The Chia Network Support Team is available to answer questions and provide assis
 
 From the Chia Wallet user interface:
 1.  Go to "Select Key" screen and click on the "See private key"
+
+<img src="https://docs.chia.net/img/cat2/key-selection.png" alt="Key selection screen"/>
+
 2.  Copy the "public key" from the list of keys available
 
 
@@ -976,6 +983,8 @@ CH21 tokens were issued to non-observer keys, so they won't show up in the websi
 #### I am running 1.5 and when I view an offer, instead of the CAT token, I see XCH. What's going on?
 
 You are likely viewing an offer for a CAT1 which will be an invalid offer starting with version 1.5. The reason for this is because tail ids for CAT1s are no longer recognized by the wallet.
+
+<img src="https://docs.chia.net/img/cat2/offer-summary.png" alt="Offer summary screen"/>
 
 ### Wallet Developer Questions
 

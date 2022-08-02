@@ -22,7 +22,7 @@
 * [Passphrase Protected Chia Keys and Key Storage Migration](https://github.com/Chia-Network/chia-blockchain/wiki/Passphrase-Protected-Chia-Keys-and-Key-Storage-Migration)
 * [Alternative Plotters - madMAx and Bladebit](https://github.com/Chia-Network/chia-blockchain/wiki/Alternative--Plotters)
 * [Chialisp Documentation (Official)](https://chialisp.com/)
-* [Chialisp Notes](https://github.com/Chia-Network/chia-blockchain/wiki/ChiaLisp/)
+* [How to Connect to Testnet](https://github.com/Chia-Network/chia-blockchain/wiki/How-to-connect-to-the-Testnet)
 * [Timelords and Cluster Timelords](https://github.com/Chia-Network/chia-blockchain/wiki/Timelords)
 * [Release Notes](https://www.chia.net/releases/)
 * [RPC Interfaces](https://github.com/Chia-Network/chia-blockchain/wiki/RPC-Interfaces)

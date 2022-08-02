@@ -18,7 +18,7 @@
 * [Farming on Many Machines](https://github.com/Chia-Network/chia-blockchain/wiki/Farming-on-many-machines)
 * [Good Security Practices on Many Machines](https://github.com/Chia-Network/chia-blockchain/wiki/Good-Security-Practices-on-Many-Machines)
 * [Chialisp Documentation (Official)](https://chialisp.com/)
-* [Chialisp Notes](https://github.com/Chia-Network/chia-blockchain/wiki/ChiaLisp/)
+* [How to Connect to Testnet](https://github.com/Chia-Network/chia-blockchain/wiki/How-to-connect-to-the-Testnet)
 * [Timelords and Cluster Timelords](https://github.com/Chia-Network/chia-blockchain/wiki/Timelords)
 * [Release Notes](https://www.chia.net/releases/)
 * [RPC Interfaces](https://github.com/Chia-Network/chia-blockchain/wiki/RPC-Interfaces)

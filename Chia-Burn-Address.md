@@ -1,11 +1,11 @@
 ## tl;dr 
 
-Chia burn address for mainnet: 
+### Mainnet Burn Address 
 ```
 xch1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqm6ks6e8mvy
 ```
 
-Chia burn address for testnet:
+### Testnet Burn Address
 ```
 txch1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqm6ksh7qddh
 ```

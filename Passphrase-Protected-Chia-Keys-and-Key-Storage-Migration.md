@@ -72,5 +72,7 @@ On macOS and Windows, an option is available to save the passphrase to the OS-pr
 
 To facilitate downgrading to a prior version of Chia, keys will be left intact in their old locations after migration (unless migrating from the command line, and the option to delete old keys was selected.)
 
+:warning: As of the 1.5.1 release, it is not possible to temporarily disable passphrase support. The following is only applicable to earlier releases.
+
 If necessary, it’s possible to temporarily disable passphrase support as well as usage of the new keyring. To disable passphrase and keyring support, set the `CHIA_PASSPHRASE_SUPPORT` environment variable to `false` and run Chia as you normally would. Once disabled, Chia will use the old location for key retrieval and storage. Example:
 `$ export CHIA_PASSPHRASE_SUPPORT=false; chia start farmer`

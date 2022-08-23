@@ -67,6 +67,9 @@ Reading the passphrase from a file
 Reading the passphrase from another process (on macOS/Linux)
 `chia --passphrase-file <(echo -n ‘my super secure passphrase’) keys show`
 
+Using vault
+`chia --passphrase-file <(vault kv get -field=passphrase secret/chia) keys show`
+
 ## Additional Notes
 On macOS and Windows, an option is available to save the passphrase to the OS-provided secure credential store (macOS Keychain or Windows Credential Manager). This option may help with automated workflows, but carries a risk that other processes may be able to read the saved passphrase without requiring user authorization. For this reason, it’s recommended that users only save their passphrase if they fully trust their environment.
 

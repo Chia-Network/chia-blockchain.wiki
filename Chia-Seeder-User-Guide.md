@@ -46,7 +46,14 @@ On Ubuntu, it is possible that systemd-resolved already binds port 53. The Chia 
 
 Special instructions to free port 53 are provided here (points #2 and #3): https://github.com/team-exor/generic-seeder#exclamation-special-instructions-for-ubuntu-users-exclamation
 
-This amounts to editing `/etc/systemd/resolved.conf` so as to disable binding of systemd-resolved to port 53, or, alternatively, entirely disabling the systemd-resolved service.
+This amounts to editing `/etc/systemd/resolved.conf` so as to disable binding of systemd-resolved to port 53 by setting `DNSStubListener=no`, or, alternatively, entirely disabling the systemd-resolved service. Note that you will likely need to add a nameserver in '/etc/resolv.conf'.
+```
+# Example resolv.conf
+nameserver 2001:4860:4860::8888
+nameserver 2001:4860:4860::8844
+nameserver 8.8.8.8
+nameserver 8.8.4.4
+```
 
 ## Configuration
 

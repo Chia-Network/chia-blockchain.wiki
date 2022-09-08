@@ -54,6 +54,10 @@ nameserver 2001:4860:4860::8844
 nameserver 8.8.8.8
 nameserver 8.8.4.4
 ```
+Once you have completed freeing up port 53, you will then need to allow the python executable in your venv to have access to port 53:
+```
+sudo setcap CAP_NET_BIND_SERVICE=+eip $(readlink -f /home/{{ user }}/chia-blockchain/venv/bin/python)
+```
 
 ## Configuration
 

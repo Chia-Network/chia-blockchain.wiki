@@ -431,6 +431,56 @@ Our current recommendation: First, create `Coin A`, which will run a `CREATE_COI
 
 A similar (but slightly more complex technique) would be to use a singleton instead of a standard coin. Updating the singleton automatically would invalidate a coin spend, and the singleton could be reused to invalidate future spends. This technique could also be used to invalidate offers.
 
+## What is the dust filter?
+
+In crypto parlance, "dust" refers to coins that have almost no value. In Chia, the smallest denomination is 1 mojo, or 1-trillionth of an XCH. Unsolicited coins of this value certainly count as dust, but even much larger coins, for example 1 million mojos, are still worth a fraction of a penny.
+
+Chia experienced its first "dust storm" in late 2021. The "duster" spammed the blockchain with millions of tiny coins, likely in an attempt to stress-test the network. Chia's blockchain is robust, so it continued without issue. However, many people ended up with thousands of dust coins in their wallets. This proved problematic.
+
+In version 1.2.x, wallets that had received tens of thousands of dust coins were unable to sync. The task of optimizing our wallet was a difficult one, but by version 1.3 we had made significant improvements, and these wallets could finally sync.
+
+However, sync times for dusted wallets were still measured in days, which was unacceptable. We continued making optimizations, and by version 1.5.1, a wallet with over 100,000 coins could sync within a few minutes. But we wanted to reduce those sync times even more.
+
+The dust filter is a new feature, added in version 1.6.0. It is activated whenever there are at least a certain number of unspent dust coins in the wallet. While activated, the filter ignores any coins considered "dust".
+
+Two new settings have been added to `~/.chia/mainnet/config/config.yaml` in the `wallet` section:
+* `spam_filter_after_n_txs: 200`
+* `xch_spam_amount: 1000000`
+
+If you are upgrading an existing Chia installation, these settings won't be added automatically. In this case, you will need to either add them manually or delete `config.yaml` and run `chia init` to generate a new copy.
+
+The default settings essentially say, "If my wallet contains more than 200 coins, ignore all coins after the first 200 that are worth less than 1 million mojos." Note that the filter is not applied for CATs or NFTs.
+
+You can modify these default values to support different functionality. For example:
+* Disable the filter by setting `xch_spam_amount` to `0` (nothing is dust)
+* Enable the filter regardless of your wallet's status by setting `spam_filter_after_n_txs` to `0`
+* Consider coins to be "dust" only if they are smaller than 100 mojos by setting `xch_spam_amount` to `100`
+
+However, we believe the default settings will be sufficient for most users.
+
+Note that if the number of unspent coins in your wallet falls to 200 (by default) or lower, then the dust filter will be deactivated. This could happen if you spend or consolidate some of your coins.
+
+## Why is my wallet's balance inconsistent?
+
+If you have more than two hundred unspent coins (by default) in your wallet, the dust filter will be activated. Depending on which mode your wallet is using, your balance could show slight differences each time you sync. This is because the coins will not necessarily show up in the same order while syncing.
+
+The maximum difference in your balance is `spam_filter_after_n_txs * xch_spam_amount`. However, the actual difference will rarely be more than a few thousand mojos.
+
+There are three potential scenarios:
+
+1. Light wallet only (untrusted mode) -- Your wallet is syncing from multiple remote full nodes. Each time your wallet syncs, it will connect to a new set of nodes, so the coins might not show up in the same order. Different coins could be filtered, so your balance may be slightly different each time you sync.
+
+2. Synced full node (trusted mode) on multiple computers -- If you load the same wallet on different full nodes, the databases will be slightly different due to network latency. Even though the coins themselves all exist, they might not show up in the same order, so different coins could be filtered. In this case, your balance might be slightly different between the two computers.
+
+3. Synced full node (trusted mode) with one computer --  Your trusted database will be the same each time you sync, so the wallet balance will also be the same.
+
+## How do I disable the dust filter?
+
+1. Edit `~/.chia/mainnet/config/config.yaml`
+2. If `xch_spam_amount` doesn't exist, add it
+3. Set the value for `xch_spam_amount` to `0` (nothing is dust)
+4. Restart Chia
+
 # Offers
 
 ## What are Chia Offers?

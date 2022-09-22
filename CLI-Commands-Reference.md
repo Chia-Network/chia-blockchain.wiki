@@ -401,6 +401,12 @@ See our [official NFT reference](https://docs.chia.net/docs/13cli/nft_cli).
 
 ---
 
+# DataLayer
+
+See our [official DataLayer reference](https://docs.chia.net/docs/13cli/datalayer_cli).
+
+---
+
 # Other commands (not yet documented)
 
 ```sh

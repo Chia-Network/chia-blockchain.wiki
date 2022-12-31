@@ -1,5 +1,5 @@
 # Chia Seeder
-![Alt text](https://www.chia.net/img/chia_logo.svg)
+![Chia logo](https://www.chia.net/wp-content/uploads/2022/09/chia-logo.svg)
 
 The Chia Seeder & Crawler is a tool to keep track of the most reliable nodes on the Chia network. Each instance of the Chia Seeder maintains its own separate list of IP addresses of these nodes.
 

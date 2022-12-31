@@ -58,6 +58,7 @@ Once you have completed freeing up port 53, you will then need to allow the pyth
 ```
 sudo setcap CAP_NET_BIND_SERVICE=+eip $(readlink -f /home/{{ user }}/chia-blockchain/venv/bin/python)
 ```
+Note that anytime you change the python executable by rerunning `sh install.sh` or when `apt` upgrades python, you will need to re-run this command.
 
 ## Configuration
 

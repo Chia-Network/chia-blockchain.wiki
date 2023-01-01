@@ -92,7 +92,7 @@ In `config.yaml` the `domain_name` is `my-chia-seeder.example.com.` and the `nam
 
 ```
 $ . ./activate
-$ chia start seeder crawler
+$ chia start seeder
 ```
 will run both a crawler and a DNS server.
 Alternatively,

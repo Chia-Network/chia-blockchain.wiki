@@ -84,7 +84,7 @@ my-chia-seeder.example.com.    86400    IN    NS    vps.example.com
 
 For another example on how to set-up "A" and "NS" records for your domain using DigitalOcean, please refer to the following video, from 9:40 onward: https://www.youtube.com/watch?v=DsaxbwwVEXk&t=580s
 
-For AWS Route 53 - in the hosted zone you want to use e.g. `example.com` add a nameserver with the record name of `my-chia-seeder` and a value of `vps.example.com`. Then you will create an A/AAAA record for `vps.example.com` that corresponds to your vps's IP addressees.
+For AWS Route 53 - in the hosted zone you want to use e.g. `example.com` add a "NS"/nameserver record with the `Record name` of `my-chia-seeder` and a value of `vps.example.com`. As of January 2023, the Route 53 web user interface requires you first enter text into the `Record name` field as the Record type of MX will otherwise be greyed out in the pulldown. Then you will create an A/AAAA record for `vps.example.com` that corresponds to your vps's IP addressees.
 
 In `config.yaml` the `domain_name` is `my-chia-seeder.example.com.` and the `nameserver` is `vps.example.com.`. Note the trailing periods. The main thing to change in `soa` is adding a correct contact email in `rname` and optionally changing the `serial_number`.
 

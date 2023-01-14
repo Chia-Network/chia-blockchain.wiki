@@ -21,7 +21,7 @@ Features:
 * Stores peer IPs and peer statistics into a database, so that they are persisted across runs.
 
 ## Expectations for Chia Seeder operators
-The Chia network core developers endeavor to minimize the level of trust in the DNS servers associated with a Chia Seeder. In this regard, it is expected for each Chia Seeder to be run by an individual or organization recognized as well-intentioned within the Chia community (at the company’s discretion).
+The Chia network core developers endeavor to minimize the level of trust in the DNS servers associated with a Chia Seeder. In this regard, it is expected for each Chia Seeder to be run by an individual or organization recognized as well-intentioned within the Chia community.
 
 This entails following good host security practices, maintaining control of the underlying infrastructure, and not transferring control of the Chia Seeder they operate.
 
@@ -29,7 +29,9 @@ Logging of DNS queries must not be retained longer than necessary (as might be r
 
 Each entity maintaining a Chia Seeder DNS server is encouraged to make publicly available the details of their operating practices.
 
-In keeping with all the previous recommendations, a reachable email address must be published for inquiries regarding said operating practices.
+In keeping with all the previous recommendations, a reachable email address or Keybase account must be published for inquiries regarding said operating practices.
+
+There are additional operation considerations for inclusion in the `initial-config.yaml` outlined below.
 
 ## Installation
 

@@ -104,6 +104,23 @@ $ chia start crawler
 ```
 gives you the option to merely crawl the network so as to get a list of the connectable nodes, without having to set up a DNS server.
 
+## Testing
+
+You should test to make sure that the Chia node can connect. 
+
+On a version of chia-blockchain newer than 1.6.2, stop node then delete `peers.dat` in `~/.chia/mainnet/db/`. 
+
+Modify your `config.yaml` to include only your dns seeder. 
+
+If you tail the logs as you start up the node you should see the node connect and obtain both IPv4 and IPv6 nodes. 
+
+```
+2023-01-14T15:19:30.969 full_node chia.full_node.full_node: INFO     Received 32 peers from DNS seeder, using rdtype = A.
+2023-01-14T15:19:31.010 full_node chia.full_node.full_node: INFO     Received 32 peers from DNS seeder, using rdtype = AAAA.
+```
+
+Sometimes dns takes a moment so seeing some initial flakiness here is not cause for concern. Just stop again, delete `peers.dat` and try the test again.
+
 ## Stopping
 
 ```

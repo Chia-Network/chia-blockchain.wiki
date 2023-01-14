@@ -115,7 +115,7 @@ There are a couple of criteria we all look for when adding a seeder to the initi
 
 You must have an ICANN registered domain name. 
 
-We ask that you commit to a monthly uptime of 99.9% which is available enough to be reliable but also leaves flexibility to not need to run a cluster and reboot once in a while to keep up with things like security patches. We will be monitoring all of the seeders listed in the most recent version of `initial-config.yaml`. We highly recommend that you enable monitoring of your seeder as well. We are heavy users of [Uptime Robot](https://uptimerobot.com/) but anything similar will do.
+We ask that you commit to a monthly uptime of 99.9% which is available enough to be reliable but also leaves flexibility to not need to run a cluster and gives you time for a reboot once in a while to keep up with things like security patches. We will be monitoring all of the seeders listed in the most recent version of `initial-config.yaml`. We highly recommend that you enable monitoring of your seeder as well. We are heavy users of [Uptime Robot](https://uptimerobot.com/) but anything similar will do.
 
 Being a known community member - the better you're known (pseudonymously is fine) - the more likely you are to be added. You should be on [Keybase](https://keybase.io/team/chia_network.public) and we will need to know your Keybase handle as you will be added to a seeder operators closed channel.
 

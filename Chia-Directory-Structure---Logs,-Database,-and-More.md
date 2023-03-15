@@ -7,9 +7,9 @@ Most if not all of the Chia software's folders and data will be in your home dir
 
 |OS|Home Directory|
 |---|---|
-|Linux/Ubuntu|`~/` or `/home/yourusername`|
-|macOS|`~/` or `/Users/yourusername`|
-|Windows|`C:\Users\yourusername`|
+|Linux/Ubuntu|`~/` or `/home/<YOURUSERNAME>`|
+|macOS|`~/` or `/Users/<YOURUSERNAME>`|
+|Windows|`C:\Users\<YOURUSERNAME>`|
 
 ## Home Directory General Structure
 

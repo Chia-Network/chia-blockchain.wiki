@@ -35,3 +35,22 @@ For Linux, Windows, and macOS, the configuration files are in a hidden `.chia` f
 └── /chia-blockchain
        └─ (and more...)
 ```
+
+### Windows
+
+```
+C:\Users\<YOURUSERNAME>
+└─ .chia/
+    └── mainnet/
+       ├─ config/
+       │      ├─ config.yaml
+       │      └─ ssl/
+       │            └─ (and more...)
+       ├─ db/
+       ├─ log/
+       │      └─ debug.log
+       ├─ run/
+       │      └─ (and more...)
+       └─ wallet/
+              └─ (and more...)
+```

@@ -40,6 +40,10 @@ The CLI one is the one referred to in this document, and for version 1.1.3 it ca
 
 `~\AppData\Local\chia-blockchain\app-1.1.3\resources\app.asar.unpacked\daemon\chia.exe`
 
+This has changed location to
+
+`~\AppData\Local\Programs\Chia\resources\app.asar.unpacked\daemon\chia.exe`
+
 # [init](https://github.com/Chia-Network/chia-blockchain/blob/master/src/cmds/init.py)
 
 Command: `chia init`

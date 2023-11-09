@@ -1,1 +1,2 @@
-This content has been migrated to the new Chia Documentation website: https://docs.chia.net/docs/12rpcs/rpcs
+# Content has been migrated
+This content has been migrated to https://docs.chia.net/docs/12rpcs/rpcs
